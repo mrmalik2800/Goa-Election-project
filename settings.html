@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Admin Settings · GOVIS</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+  <div id="sidebarSlot"></div>
+
+  <div class="main">
+    <div class="header" id="headerSlot"></div>
+
+    <div class="page-body">
+
+      <div class="card-grid">
+        <div class="card blue">
+          <h3>Total Voters</h3>
+          <h1 id="adminTotal">0</h1>
+        </div>
+        <div class="card green">
+          <h3>Database Status</h3>
+          <h1 style="font-size:22px;"><i class="fa fa-circle-check"></i> ONLINE</h1>
+        </div>
+        <div class="card yellow">
+          <h3>Backup</h3>
+          <button class="btn btn-yellow" onclick="backupData()"><i class="fa fa-download"></i> Backup</button>
+        </div>
+        <div class="card red">
+          <h3>Restore</h3>
+          <input type="file" id="restoreFile" style="margin-bottom:8px;">
+          <button class="btn btn-red" onclick="restoreData()"><i class="fa fa-upload"></i> Restore</button>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Add New Voter</div>
+        <div class="filters-grid">
+          <div class="filter-item"><label>Name</label><input id="name" placeholder="Name"></div>
+          <div class="filter-item"><label>EPIC Number</label><input id="epic" placeholder="EPIC Number"></div>
+          <div class="filter-item"><label>House Number</label><input id="house" placeholder="House Number"></div>
+          <div class="filter-item"><label>Village</label><input id="village" placeholder="Village"></div>
+          <div class="filter-item"><label>Booth</label><input id="booth" placeholder="Booth"></div>
+          <div class="filter-item"><label>Age</label><input id="age" placeholder="Age"></div>
+          <div class="filter-item">
+            <label>Gender</label>
+            <select id="gender"><option>Male</option><option>Female</option></select>
+          </div>
+          <div class="filter-item">
+            <label>Support</label>
+            <select id="support"><option>With Us</option><option>Neutral</option><option>Without Us</option></select>
+          </div>
+        </div>
+        <div class="filter-actions">
+          <button class="btn btn-green" onclick="addVoter()"><i class="fa fa-user-plus"></i> Add Voter</button>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Registered App Users</div>
+        <div style="overflow:auto;">
+          <table id="appUsersTable">
+            <thead>
+              <tr>
+                <th>Name</th><th>EPIC No</th><th>Gender</th><th>Age</th>
+                <th>Mobile No</th><th>Assembly</th><th>Booth No</th><th>Registered On</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Upload Voter Database</div>
+        <div class="filters-grid" style="align-items:end;">
+          <div class="filter-item">
+            <label>Excel / CSV file</label>
+            <input type="file" id="excelFile" accept=".csv,.xlsx">
+          </div>
+        </div>
+        <div class="filter-actions">
+          <button class="btn btn-blue" onclick="uploadExcel()"><i class="fa fa-upload"></i> Upload Database</button>
+          <button class="btn btn-green" onclick="downloadExcel()"><i class="fa fa-file-excel"></i> Download Updated Excel</button>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Data Export &amp; Maintenance</div>
+        <div class="filter-actions">
+          <button class="btn btn-blue" onclick="exportJSON()"><i class="fa fa-file-code"></i> Export JSON</button>
+          <button class="btn btn-green" onclick="exportCSV()"><i class="fa fa-file-csv"></i> Export CSV</button>
+          <button class="btn btn-red" onclick="clearDatabase()"><i class="fa fa-trash"></i> Clear Database</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script>
+renderAppShell({ title: "Admin Settings", subtitle: "Manage voters, backups and app registrations" });
+</script>
+<script src="settings.js"></script>
+</body>
+</html>

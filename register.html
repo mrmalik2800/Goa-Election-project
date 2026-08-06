@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOVIS Registration</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="login-body">
+
+<div class="background">
+  <div class="circle one"></div>
+  <div class="circle two"></div>
+  <div class="circle three"></div>
+</div>
+
+<div class="login-container">
+  <div class="login-card" style="width:480px;">
+
+    <div class="logo">
+      <h1>🗳 GOVIS</h1>
+      <p>Register to Use the App</p>
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-user"></i>
+      <input type="text" id="regName" placeholder="Name" autocomplete="name">
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-id-card"></i>
+      <input type="text" id="regEpic" placeholder="EPIC No *">
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-venus-mars"></i>
+      <select id="regGender">
+        <option value="">Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-cake-candles"></i>
+      <input type="number" id="regAge" placeholder="Age" min="18">
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-mobile-screen"></i>
+      <input type="tel" id="regMobile" placeholder="Mobile No *" maxlength="10">
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-landmark"></i>
+      <input type="text" id="regAssembly" placeholder="Assembly">
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-signs-post"></i>
+      <input type="text" id="regBooth" placeholder="Booth No *">
+    </div>
+
+    <button class="login-btn" onclick="registerUser()"><i class="fa fa-user-plus"></i> Register</button>
+
+    <p id="regMsg" style="text-align:center;margin-top:15px;color:#ffc9c9;"></p>
+
+    <div class="options">
+      <a href="login.html">&larr; Back to Login</a>
+    </div>
+
+    <div class="footer">* Mandatory fields — EPIC No, Mobile No &amp; Booth No. Everything else is optional.</div>
+
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script src="register.js"></script>
+</body>
+</html>

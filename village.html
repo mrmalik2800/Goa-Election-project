@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Village Analysis · GOVIS</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app-shell">
+  <div id="sidebarSlot"></div>
+
+  <div class="main">
+    <div class="header" id="headerSlot"></div>
+
+    <div class="page-body">
+
+      <div class="card-grid">
+        <div class="card blue">
+          <h3>Total Villages</h3>
+          <h1 id="totalVillages">0</h1>
+        </div>
+        <div class="card green">
+          <h3>Total Families</h3>
+          <h1 id="familyCount">0</h1>
+        </div>
+        <div class="card yellow">
+          <h3>Neutral</h3>
+          <h1 id="neutralCount">0</h1>
+        </div>
+        <div class="card red">
+          <h3>Without Us</h3>
+          <h1 id="againstCount">0</h1>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Select Village</div>
+        <select id="villageSelect"><option value="">Choose Village</option></select>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Village Support Distribution</div>
+        <div class="chart-box"><canvas id="villageChart"></canvas></div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Village Details</div>
+        <div id="villageData">
+          <div class="empty-state"><i class="fa fa-map-location-dot"></i>Select a village above to see details.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script>
+renderAppShell({ title: "Village Analysis", subtitle: "Support breakdown by village" });
+</script>
+<script src="village.js"></script>
+</body>
+</html>

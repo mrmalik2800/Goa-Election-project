@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>GOVIS Login</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="login-body">
+
+<div class="background">
+  <div class="circle one"></div>
+  <div class="circle two"></div>
+  <div class="circle three"></div>
+</div>
+
+<div class="login-container">
+  <div class="login-card">
+
+    <div class="logo">
+      <h1>🗳 GOVIS</h1>
+      <p>Goa Voter Intelligence System</p>
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-user"></i>
+      <input type="text" id="username" placeholder="Username" autocomplete="username" aria-label="Username">
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-lock"></i>
+      <input type="password" id="password" placeholder="Password" autocomplete="current-password" aria-label="Password">
+      <button type="button" class="pw-toggle" onclick="togglePassword()" aria-label="Show password">
+        <i class="fa fa-eye" id="pwToggleIcon"></i>
+      </button>
+    </div>
+
+    <div class="input-group">
+      <i class="fa fa-user-shield"></i>
+      <select id="role" aria-label="Role">
+        <option>Admin</option>
+        <option>Booth Officer</option>
+        <option>Field Worker</option>
+      </select>
+    </div>
+
+    <div class="login-options">
+      <label><input type="checkbox" id="remember"> Remember me</label>
+      <a href="#" onclick="forgotPassword(); return false;">Forgot password?</a>
+    </div>
+
+    <button class="login-btn" onclick="login()"><i class="fa fa-right-to-bracket"></i> Login</button>
+
+    <div class="options" style="justify-content:center;margin-top:15px;">
+      <a href="register.html">New here? Register to use the app</a>
+    </div>
+
+    <p id="error" style="color:#ffc9c9;text-align:center;margin-top:15px;"></p>
+
+    <div class="demo-hint">
+      <b>Demo access:</b> admin/admin123 (Admin) · booth/booth123 (Booth Officer) · worker/worker123 (Field Worker)
+    </div>
+
+    <div class="footer">Government Election Analytics Platform</div>
+
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script src="login.js"></script>
+</body>
+</html>

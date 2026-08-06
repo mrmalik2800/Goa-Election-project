@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Family Search · GOVIS</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+  <div id="sidebarSlot"></div>
+
+  <div class="main">
+    <div class="header" id="headerSlot"></div>
+
+    <div class="page-body">
+
+      <div class="family-card">
+        <div class="family-title">Search Family</div>
+        <div class="filters-grid">
+          <div class="filter-item">
+            <label>House No</label>
+            <input type="text" id="houseNo" placeholder="e.g. 58/2">
+          </div>
+          <div class="filter-item">
+            <label>Village</label>
+            <select id="village"><option value="">All Villages</option></select>
+          </div>
+          <div class="filter-item">
+            <label>Booth</label>
+            <select id="booth"><option value="">All Booths</option></select>
+          </div>
+          <div class="filter-item" style="justify-content:flex-end;">
+            <label>&nbsp;</label>
+            <button class="btn btn-blue" onclick="searchFamily()"><i class="fa fa-search"></i> Search</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="familyResults">
+        <div class="family-card">
+          <div class="empty-state">
+            <i class="fa fa-house-user"></i>
+            Search by house number, village, or booth to see a family here.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script>
+renderAppShell({ title: "Family Search", subtitle: "Find every voter registered under a house" });
+</script>
+<script src="family.js"></script>
+</body>
+</html>

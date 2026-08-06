@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Reports · GOVIS</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+  <div id="sidebarSlot"></div>
+
+  <div class="main">
+    <div class="header" id="headerSlot"></div>
+
+    <div class="page-body">
+
+      <div class="family-card">
+        <div class="family-title">Filters</div>
+        <div class="filters-grid">
+          <div class="filter-item">
+            <label>Report Type</label>
+            <select id="reportType">
+              <option value="ALL">Complete Report</option>
+              <option value="With Us">With Us</option>
+              <option value="Without Us">Without Us</option>
+              <option value="Neutral">Neutral</option>
+              <option value="FLAG">Flagged</option>
+              <option value="FOLLOW">Follow Up</option>
+            </select>
+          </div>
+          <div class="filter-item">
+            <label>Search Name</label>
+            <input type="text" id="searchName" placeholder="Voter name">
+          </div>
+          <div class="filter-item">
+            <label>House No</label>
+            <input type="text" id="searchHouse" placeholder="e.g. 58/2">
+          </div>
+        </div>
+        <div class="filter-actions">
+          <button class="btn btn-blue" onclick="generateReport()"><i class="fa fa-magnifying-glass-chart"></i> Generate Report</button>
+          <button class="btn btn-green" onclick="exportCSV()"><i class="fa fa-file-csv"></i> Export CSV</button>
+          <button class="btn btn-blue" onclick="window.open('/api/export','_blank')"><i class="fa fa-file-excel"></i> Export Excel (Full Data)</button>
+          <button class="btn btn-ghost" onclick="window.print()"><i class="fa fa-print"></i> Print</button>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <div class="card blue">
+          <h3>Total Records</h3>
+          <h1 id="totalRecords">0</h1>
+        </div>
+        <div class="card green">
+          <h3>With Us</h3>
+          <h1 id="withCount">0</h1>
+        </div>
+        <div class="card yellow">
+          <h3>Neutral</h3>
+          <h1 id="neutralCount">0</h1>
+        </div>
+        <div class="card red">
+          <h3>Without Us</h3>
+          <h1 id="withoutCount">0</h1>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Report</div>
+        <div style="overflow:auto;">
+          <table id="reportTable">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>House</th>
+                <th>Village</th>
+                <th>Booth</th>
+                <th>Gender</th>
+                <th>Age</th>
+                <th>Support</th>
+                <th>Flag</th>
+                <th>Follow Up</th>
+                <th>Remarks</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script>
+renderAppShell({ title: "Reports", subtitle: "Filter, export and print voter reports" });
+</script>
+<script src="reports.js"></script>
+</body>
+</html>

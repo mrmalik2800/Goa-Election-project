@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>AI Prediction · GOVIS</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app-shell">
+  <div id="sidebarSlot"></div>
+
+  <div class="main">
+    <div class="header" id="headerSlot"></div>
+
+    <div class="page-body">
+
+      <div class="card-grid">
+        <div class="card blue">
+          <h3>Total Families</h3>
+          <h1 id="familyCount">0</h1>
+        </div>
+        <div class="card green">
+          <h3>Strong Support</h3>
+          <h1 id="strongSupport">0</h1>
+        </div>
+        <div class="card yellow">
+          <h3>Swing Voters</h3>
+          <h1 id="swing">0</h1>
+        </div>
+        <div class="card red">
+          <h3>High Risk</h3>
+          <h1 id="risk">0</h1>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Support Breakdown</div>
+        <div class="chart-box"><canvas id="aiChart"></canvas></div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">AI Campaign Recommendation</div>
+        <div id="recommendation" class="empty-state"><i class="fa fa-robot"></i>Loading...</div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">Priority Voters (Neutral &amp; Without Us)</div>
+        <div style="overflow:auto;">
+          <table id="priorityTable">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Village</th>
+                <th>House</th>
+                <th>Support</th>
+                <th>Priority</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <div class="family-title">AI Campaign Intelligence</div>
+        <div id="aiRecommendation" class="empty-state"><i class="fa fa-brain"></i>Loading AI analysis...</div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script>
+renderAppShell({ title: "AI Prediction", subtitle: "Priority scoring and campaign recommendations" });
+</script>
+<script src="ai.js"></script>
+<script src="ai_engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,991 @@
+Voter_ID,Villages,Booth no.,Sr No,EPIC No,Name,Father / Husband Name,Surname,Caste,Sub-Caste,House No,Age,Gender,Status,Reason,Placeholder_Mobile,Last_Voted_Year,App_Support_Status,Scheme_Beneficiary,Data_Verification_Status,Leaning
+GOAT000001,Sanquelim Test,1,1,TSTWUD4227133,Sagar Sampleton,Joel Sampleton,Sampleton,General,Sample-Gen-A,58/2,53,Male,Active,,TEST-577442,2022,Neutral,No,Verified,Neutral
+GOAT000002,Sanquelim Test,1,2,TSTGRJ3229661,Dattaram Genname,Sameer Genname,Genname,ST,Sample-ST-B,58,20,Male,Active,,TEST-022021,2022,Low,No,Verified,With Us
+GOAT000003,Sanquelim Test,1,3,TSTTNT4539147,Sandeep Sampleton,Prasad Sampleton,Sampleton,ST,Sample-ST-A,58,25,Male,Active,,TEST-248611,2017,Neutral,No,Verified,With Us
+GOAT000004,Sanquelim Test,1,4,TSTTZU5168513,Ganesh Fakewala,Rajesh Fakewala,Fakewala,OBC,Sample-OBC-B,58,43,Male,Active,,TEST-732107,2017,Low,Yes,Unreachable,Neutral
+GOAT000005,Sanquelim Test,1,5,TSTDNQ9976736,Sneha Fakewala,Prasad Fakewala,Fakewala,OBC,Sample-OBC-A,59,69,Female,Active,,TEST-895169,Never,High,No,Pending Review,Without Us
+GOAT000006,Sanquelim Test,1,6,TSTYPM7810444,Joel Sampleton,Rajesh Sampleton,Sampleton,General,Sample-Gen-C,59,54,Male,Active,,TEST-802621,2022,Neutral,No,Verified,With Us
+GOAT000007,Sanquelim Test,1,7,TSTNAC7244891,Reshma Testcar,Irfan Testcar,Testcar,SC,Sample-SC-A,59,28,Female,Active,,TEST-808806,2019,Neutral,Yes,Verified,With Us
+GOAT000008,Sanquelim Test,1,8,TSTWBB8495500,Sushmita Fictius,Ganesh Fictius,Fictius,OBC,Sample-OBC-B,59,29,Female,Active,,TEST-049505,2022,Low,No,Verified,With Us
+GOAT000009,Sanquelim Test,1,9,TSTJDW7696082,Sagar Sampleton,Prasad Sampleton,Sampleton,General,Sample-Gen-B,60,29,Male,Inactive,Not found on verification visit,TEST-022988,2022,High,No,Unreachable,Neutral
+GOAT000010,Sanquelim Test,1,10,TSTURG7540089,Sameer Synthson,Sameer Synthson,Synthson,SC,Sample-SC-A,60,34,Male,Active,,TEST-980420,2017,Neutral,No,Pending Review,With Us
+GOAT000011,Sanquelim Test,1,11,TSTWZV8073988,Anjali Mockford,Vikram Mockford,Mockford,General,Sample-Gen-B,60,65,Female,Active,,TEST-784619,2017,Low,No,Verified,Neutral
+GOAT000012,Sanquelim Test,1,12,TSTSWH0825905,Reshma Mockford,Aliston Mockford,Mockford,ST,Sample-ST-A,60,32,Female,Active,,TEST-320735,2019,Neutral,No,Pending Review,Neutral
+GOAT000013,Sanquelim Test,1,13,TSTNSH6516371,Clive Placename,Irfan Placename,Placename,ST,Sample-ST-A,61/3,31,Male,Active,,TEST-996619,2022,Neutral,No,Verified,Neutral
+GOAT000014,Sanquelim Test,1,14,TSTFEA2480461,Vaishali Fictius,Manuel Fictius,Fictius,OBC,Sample-OBC-B,61,42,Female,Active,,TEST-563876,2017,Low,No,Verified,With Us
+GOAT000015,Sanquelim Test,1,15,TSTTNV5874226,Rohan Synthson,Sameer Synthson,Synthson,SC,Sample-SC-A,61,33,Male,Active,,TEST-695986,Never,Neutral,No,Verified,Neutral
+GOAT000016,Sanquelim Test,1,16,TSTLXQ6873037,Nazia Devsurn,Rajesh Devsurn,Devsurn,SC,Sample-SC-A,61,30,Female,Active,,TEST-704542,2019,Neutral,No,Unreachable,Without Us
+GOAT000017,Sanquelim Test,1,17,TSTCLW1234382,Sandeep Placewad,Ashwin Placewad,Placewad,ST,Sample-ST-B,62,31,Male,Active,,TEST-995956,Never,Low,No,Verified,With Us
+GOAT000018,Sanquelim Test,1,18,TSTMGJ6977135,Bindiya Testcar,Sandeep Testcar,Testcar,General,Sample-Gen-B,62,26,Female,Active,,TEST-862419,2019,Not Contacted,No,Verified,With Us
+GOAT000019,Sanquelim Test,1,19,TSTVCZ6874792,Loretta Mockford,Manuel Mockford,Mockford,General,Sample-Gen-C,62/1,58,Female,Active,,TEST-343538,2022,Not Contacted,No,Verified,With Us
+GOAT000020,Sanquelim Test,1,20,TSTGQX5512452,Ganesh Exampleker,Milind Exampleker,Exampleker,General,Sample-Gen-A,62,56,Male,Active,,TEST-343432,Never,Low,No,Pending Review,With Us
+GOAT000021,Sanquelim Test,1,21,TSTTYS1725759,Rohan Placename,Nilesh Placename,Placename,General,Sample-Gen-C,63,34,Male,Active,,TEST-343273,2017,Neutral,No,Verified,With Us
+GOAT000022,Sanquelim Test,1,22,TSTMVK0601539,Nilesh Testcar,Sandeep Testcar,Testcar,General,Sample-Gen-A,63,92,Male,Shifted,Moved outside Goa,TEST-544109,2022,High,Yes,Pending Review,Neutral
+GOAT000023,Sanquelim Test,1,23,TSTBAL5227746,Devika Sampleton,Clive Sampleton,Sampleton,OBC,Sample-OBC-B,63,34,Female,Active,,TEST-922611,2022,Low,No,Pending Review,Neutral
+GOAT000024,Sanquelim Test,1,24,TSTALH2098599,Trisha Mockford,Sameer Mockford,Mockford,OBC,Sample-OBC-A,63/B,67,Female,Active,,TEST-669540,Never,Neutral,No,Verified,With Us
+GOAT000025,Sanquelim Test,1,25,TSTYVP4339459,Deepak Devsurn,Clive Devsurn,Devsurn,OBC,Sample-OBC-B,64,34,Male,Active,,TEST-368362,Never,Neutral,No,Verified,Neutral
+GOAT000026,Sanquelim Test,1,26,TSTPCZ9418475,Manuel Genname,Yusuf Genname,Genname,OBC,Sample-OBC-B,64,45,Male,Active,,TEST-196215,Never,Neutral,Yes,Pending Review,With Us
+GOAT000027,Sanquelim Test,1,27,TSTPRW4437398,Meera Devsurn,Sandeep Devsurn,Devsurn,General,Sample-Gen-A,64,73,Female,Active,,TEST-372078,Never,Neutral,No,Verified,Neutral
+GOAT000028,Sanquelim Test,1,28,TSTBUG6303659,Ganesh Testcar,Prasad Testcar,Testcar,SC,Sample-SC-A,64,37,Male,Active,,TEST-090189,Never,Not Contacted,No,Pending Review,Neutral
+GOAT000029,Sanquelim Test,1,29,TSTJDN5710862,Sandeep Testcar,Ashwin Testcar,Testcar,General,Sample-Gen-C,65,49,Male,Active,,TEST-469072,2022,Not Contacted,No,Verified,Neutral
+GOAT000030,Sanquelim Test,1,30,TSTKJH6083087,Sagar Devsurn,Sagar Devsurn,Devsurn,OBC,Sample-OBC-B,65/2,73,Male,Shifted,Moved outside Goa,TEST-643981,Never,Low,No,Unreachable,Neutral
+GOAT000031,Sanquelim Test,1,31,TSTTED5959828,Vaishali Placewad,Joel Placewad,Placewad,OBC,Sample-OBC-B,65,28,Female,Active,,TEST-345702,2022,Low,No,Pending Review,Without Us
+GOAT000032,Sanquelim Test,1,32,TSTGKR3646936,Priya Placewad,Sameer Placewad,Placewad,OBC,Sample-OBC-A,65,28,Female,Active,,TEST-032137,2017,Not Contacted,No,Verified,With Us
+GOAT000033,Sanquelim Test,1,33,TSTTXR8692624,Nilesh Testkar,Ganesh Testkar,Testkar,General,Sample-Gen-A,66,69,Male,Active,,TEST-339655,2019,Not Contacted,Yes,Verified,Without Us
+GOAT000034,Sanquelim Test,2,34,TSTFWH1908112,Ashwini Testcar,Irfan Testcar,Testcar,General,Sample-Gen-A,189/B,72,Female,Active,,TEST-215072,2017,High,Yes,Verified,Neutral
+GOAT000035,Sanquelim Test,2,35,TSTWNL9044649,Rohan Trialker,Joel Trialker,Trialker,OBC,Sample-OBC-A,189/2,25,Male,Active,,TEST-515907,2017,Neutral,Yes,Verified,Without Us
+GOAT000036,Sanquelim Test,2,36,TSTFJL4046319,Pooja Demofam,Sagar Demofam,Demofam,OBC,Sample-OBC-B,189,44,Female,Active,,TEST-867724,2022,High,Yes,Pending Review,With Us
+GOAT000037,Sanquelim Test,2,37,TSTFRF1837588,Sameer Dummyji,Yusuf Dummyji,Dummyji,ST,Sample-ST-A,189,53,Male,Active,,TEST-879635,Never,Neutral,No,Pending Review,With Us
+GOAT000038,Sanquelim Test,2,38,TSTTFL3377500,Rutuja Testcar,Ashwin Testcar,Testcar,ST,Sample-ST-B,190,20,Female,Active,,TEST-854160,2019,Neutral,Yes,Verified,Neutral
+GOAT000039,Sanquelim Test,2,39,TSTYUU2144152,Nazia Devsurn,Ganesh Devsurn,Devsurn,OBC,Sample-OBC-B,190,38,Female,Active,,TEST-532902,Never,High,No,Verified,Without Us
+GOAT000040,Sanquelim Test,2,40,TSTCWF5533331,Irfan Exampleker,Aliston Exampleker,Exampleker,OBC,Sample-OBC-B,190,70,Male,Active,,TEST-038689,Never,Neutral,No,Verified,Without Us
+GOAT000041,Sanquelim Test,2,41,TSTZHZ3446753,Ashwini Trialker,Vikram Trialker,Trialker,General,Sample-Gen-A,190,27,Female,Active,,TEST-455686,Never,High,Yes,Verified,Without Us
+GOAT000042,Sanquelim Test,2,42,TSTJTN1244513,Yusuf Exampleker,Nilesh Exampleker,Exampleker,General,Sample-Gen-A,191,53,Male,Active,,TEST-341018,2019,Neutral,Yes,Verified,With Us
+GOAT000043,Sanquelim Test,2,43,TSTCPR3179990,Ashwin Testcar,Prasad Testcar,Testcar,General,Sample-Gen-A,191,51,Male,Active,,TEST-936617,2019,Neutral,No,Verified,With Us
+GOAT000044,Sanquelim Test,2,44,TSTSQX7037967,Nilesh Demofam,Manuel Demofam,Demofam,General,Sample-Gen-B,191/1,27,Male,Active,,TEST-686511,2022,Neutral,No,Verified,Without Us
+GOAT000045,Sanquelim Test,2,45,TSTCWW2729149,Xavier Synthson,Manuel Synthson,Synthson,OBC,Sample-OBC-B,191,39,Male,Active,,TEST-812685,2019,Not Contacted,Yes,Verified,With Us
+GOAT000046,Sanquelim Test,2,46,TSTSLA0285751,Rohan Mockford,Aliston Mockford,Mockford,OBC,Sample-OBC-B,192,26,Male,Active,,TEST-712861,2017,Not Contacted,Yes,Verified,With Us
+GOAT000047,Sanquelim Test,2,47,TSTZBN5953469,Ganesh Testkar,Ashwin Testkar,Testkar,OBC,Sample-OBC-A,192,62,Male,Active,,TEST-462460,2017,Low,Yes,Verified,Without Us
+GOAT000048,Sanquelim Test,2,48,TSTAEU8333840,Ashwini Sampleton,Sameer Sampleton,Sampleton,SC,Sample-SC-A,192,30,Female,Active,,TEST-941179,Never,Not Contacted,No,Verified,With Us
+GOAT000049,Sanquelim Test,2,49,TSTBQV5306364,Fatima Exampleker,Prasad Exampleker,Exampleker,General,Sample-Gen-B,192,41,Female,Inactive,Address locked / no response,TEST-449587,2019,Neutral,No,Verified,Without Us
+GOAT000050,Sanquelim Test,2,50,TSTJYA1434013,Yusuf Fakewala,Ganesh Fakewala,Fakewala,General,Sample-Gen-A,193,23,Male,Active,,TEST-864126,2019,Not Contacted,No,Verified,Without Us
+GOAT000051,Sanquelim Test,2,51,TSTTZV9967522,Sneha Dummyji,Deepak Dummyji,Dummyji,OBC,Sample-OBC-B,193,66,Female,Active,,TEST-692101,2017,Neutral,Yes,Pending Review,Neutral
+GOAT000052,Sanquelim Test,2,52,TSTUVB9646387,Carmen Placewad,Yusuf Placewad,Placewad,OBC,Sample-OBC-A,193/2,100,Female,Active,,TEST-603975,2019,Neutral,No,Verified,Without Us
+GOAT000053,Sanquelim Test,2,53,TSTNNE9167685,Kavita Genname,Aliston Genname,Genname,ST,Sample-ST-A,193,27,Female,Active,,TEST-826513,2017,Not Contacted,No,Verified,With Us
+GOAT000054,Sanquelim Test,2,54,TSTLME6377891,Milind Fictius,Manuel Fictius,Fictius,SC,Sample-SC-A,194,45,Male,Active,,TEST-486200,2017,Low,No,Verified,Neutral
+GOAT000055,Sanquelim Test,2,55,TSTMXM0342502,Dattaram Placename,Sagar Placename,Placename,OBC,Sample-OBC-A,194,20,Male,Active,,TEST-897119,2019,Neutral,No,Pending Review,Without Us
+GOAT000056,Sanquelim Test,2,56,TSTGZS1937397,Vaishali Genname,Rohan Genname,Genname,ST,Sample-ST-B,194,29,Female,Active,,TEST-515057,2022,High,Yes,Verified,Neutral
+GOAT000057,Sanquelim Test,2,57,TSTNTH8369577,Fatima Testcar,Vikram Testcar,Testcar,SC,Sample-SC-A,194,37,Female,Active,,TEST-197238,2017,Not Contacted,No,Verified,With Us
+GOAT000058,Sanquelim Test,2,58,TSTQMW7755943,Milind Fakewala,Joel Fakewala,Fakewala,SC,Sample-SC-A,195,34,Male,Active,,TEST-144425,2022,High,No,Verified,Without Us
+GOAT000059,Sanquelim Test,2,59,TSTGPP8337109,Rutuja Trialker,Sagar Trialker,Trialker,OBC,Sample-OBC-A,195,83,Female,Active,,TEST-644597,2019,Not Contacted,Yes,Unreachable,With Us
+GOAT000060,Sanquelim Test,2,60,TSTAPY4984193,Bindiya Sampleton,Manuel Sampleton,Sampleton,ST,Sample-ST-B,195/3,69,Female,Active,,TEST-604717,2019,Neutral,No,Unreachable,Neutral
+GOAT000061,Sanquelim Test,2,61,TSTHQY3465815,Milind Sampleton,Sandeep Sampleton,Sampleton,SC,Sample-SC-A,195,67,Male,Active,,TEST-717820,Never,Not Contacted,Yes,Pending Review,Without Us
+GOAT000062,Sanquelim Test,2,62,TSTHFG2793706,Dattaram Testkar,Sagar Testkar,Testkar,SC,Sample-SC-A,196,59,Male,Active,,TEST-850611,Never,Low,No,Verified,Neutral
+GOAT000063,Sanquelim Test,2,63,TSTRFF7804705,Nilesh Demofam,Irfan Demofam,Demofam,OBC,Sample-OBC-B,196,49,Male,Active,,TEST-764545,Never,Neutral,Yes,Verified,Neutral
+GOAT000064,Sanquelim Test,2,64,TSTAGA2047508,Farheen Genname,Vikram Genname,Genname,General,Sample-Gen-C,196,38,Female,Active,,TEST-145563,Never,Not Contacted,No,Verified,Without Us
+GOAT000065,Sanquelim Test,2,65,TSTFAA2655823,Deepak Placewad,Vikram Placewad,Placewad,SC,Sample-SC-A,196,41,Male,Inactive,Address locked / no response,TEST-631557,2019,Neutral,Yes,Unreachable,Neutral
+GOAT000066,Sanquelim Test,2,66,TSTGVT3563316,Reshma Testcar,Ganesh Testcar,Testcar,OBC,Sample-OBC-A,197/A,26,Female,Active,,TEST-422805,2022,Neutral,Yes,Verified,With Us
+GOAT000067,Sanquelim Test,3,67,TSTFWD4044532,Farheen Synthson,Deepak Synthson,Synthson,OBC,Sample-OBC-B,32,45,Female,Shifted,Moved outside Goa,TEST-642152,2017,Not Contacted,No,Verified,Neutral
+GOAT000068,Sanquelim Test,3,68,TSTZCZ4262957,Yusuf Placename,Sandeep Placename,Placename,SC,Sample-SC-A,32,21,Male,Active,,TEST-483909,2019,High,No,Verified,With Us
+GOAT000069,Sanquelim Test,3,69,TSTTHE2525937,Sagar Trialker,Clive Trialker,Trialker,ST,Sample-ST-B,32,23,Male,Active,,TEST-087055,Never,Neutral,No,Pending Review,With Us
+GOAT000070,Sanquelim Test,3,70,TSTSAN3666440,Sushmita Demofam,Yusuf Demofam,Demofam,General,Sample-Gen-C,32,37,Female,Active,,TEST-967482,2022,Neutral,No,Verified,Neutral
+GOAT000071,Sanquelim Test,3,71,TSTZFS8687035,Nazia Genname,Nilesh Genname,Genname,General,Sample-Gen-C,33/A,47,Female,Active,,TEST-823345,2017,High,Yes,Verified,With Us
+GOAT000072,Sanquelim Test,3,72,TSTEWA2188925,Xavier Exampleker,Ganesh Exampleker,Exampleker,OBC,Sample-OBC-B,33,46,Male,Inactive,Not found on verification visit,TEST-296256,Never,Neutral,No,Pending Review,Without Us
+GOAT000073,Sanquelim Test,3,73,TSTAGZ4394660,Rutuja Trialker,Irfan Trialker,Trialker,SC,Sample-SC-A,33,56,Female,Shifted,Moved to another constituency,TEST-837937,2019,High,No,Pending Review,With Us
+GOAT000074,Sanquelim Test,3,74,TSTCPQ7804775,Pooja Fictius,Vikram Fictius,Fictius,OBC,Sample-OBC-A,33,60,Female,Active,,TEST-104551,2017,Neutral,No,Verified,With Us
+GOAT000075,Sanquelim Test,3,75,TSTHYH6833889,Loretta Demofam,Vikram Demofam,Demofam,General,Sample-Gen-B,34/1,36,Female,Active,,TEST-226511,2017,Not Contacted,Yes,Verified,With Us
+GOAT000076,Sanquelim Test,3,76,TSTSPY4742687,Trisha Devsurn,Prasad Devsurn,Devsurn,General,Sample-Gen-B,34,84,Female,Active,,TEST-831555,2017,Neutral,No,Verified,Without Us
+GOAT000077,Sanquelim Test,3,77,TSTRDQ5669371,Meera Fictius,Vikram Fictius,Fictius,SC,Sample-SC-A,34,22,Female,Active,,TEST-785912,2017,Neutral,Yes,Verified,Without Us
+GOAT000078,Sanquelim Test,3,78,TSTLEM4463381,Rutuja Fakewala,Milind Fakewala,Fakewala,General,Sample-Gen-B,34,44,Female,Active,,TEST-491913,2017,Neutral,No,Verified,Without Us
+GOAT000079,Sanquelim Test,3,79,TSTKSE7801813,Carmen Synthson,Joel Synthson,Synthson,OBC,Sample-OBC-A,35,31,Female,Active,,TEST-640615,2019,Low,No,Verified,Neutral
+GOAT000080,Sanquelim Test,3,80,TSTJDK5544599,Celia Testkar,Prasad Testkar,Testkar,OBC,Sample-OBC-B,35,50,Female,Active,,TEST-956321,2017,Not Contacted,Yes,Verified,Without Us
+GOAT000081,Sanquelim Test,3,81,TSTHGN1477511,Deepak Trialker,Dattaram Trialker,Trialker,OBC,Sample-OBC-B,35/2,90,Male,Shifted,Moved outside Goa,TEST-484007,Never,Neutral,No,Pending Review,With Us
+GOAT000082,Sanquelim Test,3,82,TSTTSW6467885,Aliston Placewad,Dattaram Placewad,Placewad,OBC,Sample-OBC-B,35,24,Male,Active,,TEST-808182,2017,Neutral,No,Verified,Without Us
+GOAT000083,Sanquelim Test,3,83,TSTUSM5244680,Nilesh Fictius,Milind Fictius,Fictius,General,Sample-Gen-C,36,96,Male,Active,,TEST-818278,2017,Not Contacted,No,Verified,Without Us
+GOAT000084,Sanquelim Test,3,84,TSTPPM3600741,Ashwini Devsurn,Xavier Devsurn,Devsurn,General,Sample-Gen-A,36,56,Female,Active,,TEST-242283,Never,Not Contacted,No,Verified,With Us
+GOAT000085,Sanquelim Test,3,85,TSTCFB5540318,Ganesh Sampleton,Vikram Sampleton,Sampleton,ST,Sample-ST-B,36/1,29,Male,Active,,TEST-067740,2019,Low,No,Verified,Neutral
+GOAT000086,Sanquelim Test,3,86,TSTTYQ4281173,Rajesh Dummyji,Sameer Dummyji,Dummyji,General,Sample-Gen-B,36,67,Male,Active,,TEST-056132,2019,Low,No,Pending Review,Without Us
+GOAT000087,Sanquelim Test,3,87,TSTCMQ5999185,Rajesh Sampleton,Sandeep Sampleton,Sampleton,OBC,Sample-OBC-B,37,55,Male,Active,,TEST-720894,2019,Neutral,No,Verified,Neutral
+GOAT000088,Sanquelim Test,3,88,TSTBYZ1357663,Pooja Testcar,Milind Testcar,Testcar,General,Sample-Gen-B,37,25,Female,Active,,TEST-446510,Never,Low,No,Unreachable,Neutral
+GOAT000089,Sanquelim Test,3,89,TSTEDU2870820,Joel Placename,Ganesh Placename,Placename,General,Sample-Gen-C,37,49,Male,Active,,TEST-719577,2019,High,No,Verified,Neutral
+GOAT000090,Sanquelim Test,3,90,TSTYWP9743472,Dattaram Genname,Yusuf Genname,Genname,General,Sample-Gen-C,37,27,Male,Active,,TEST-082431,2022,Neutral,Yes,Verified,With Us
+GOAT000091,Sanquelim Test,3,91,TSTQMU1972042,Fatima Demofam,Joel Demofam,Demofam,ST,Sample-ST-A,38,77,Female,Active,,TEST-025364,Never,Neutral,No,Pending Review,Neutral
+GOAT000092,Sanquelim Test,3,92,TSTJZC0180549,Priya Testcar,Irfan Testcar,Testcar,ST,Sample-ST-B,38,22,Female,Active,,TEST-709857,2019,Not Contacted,Yes,Verified,Neutral
+GOAT000093,Sanquelim Test,3,93,TSTWCV3762817,Irfan Dummyji,Prasad Dummyji,Dummyji,General,Sample-Gen-B,38/3,28,Male,Active,,TEST-313744,Never,High,No,Verified,With Us
+GOAT000094,Sanquelim Test,3,94,TSTSYC5909168,Nilesh Fictius,Deepak Fictius,Fictius,General,Sample-Gen-B,38,63,Male,Active,,TEST-107214,2019,High,Yes,Pending Review,Neutral
+GOAT000095,Sanquelim Test,3,95,TSTRMX4034672,Reshma Testcar,Dattaram Testcar,Testcar,General,Sample-Gen-C,39,41,Female,Active,,TEST-924166,2019,High,No,Verified,Neutral
+GOAT000096,Sanquelim Test,3,96,TSTQFD2257779,Irfan Placewad,Yusuf Placewad,Placewad,OBC,Sample-OBC-B,39,34,Male,Active,,TEST-082843,2019,High,No,Unreachable,With Us
+GOAT000097,Sanquelim Test,3,97,TSTBQA4368318,Deepak Demofam,Joel Demofam,Demofam,OBC,Sample-OBC-B,39,65,Male,Active,,TEST-889510,2019,Low,No,Verified,With Us
+GOAT000098,Sanquelim Test,3,98,TSTEZS9725136,Vikram Placewad,Sameer Placewad,Placewad,ST,Sample-ST-B,39,86,Male,Active,,TEST-119796,2017,Neutral,Yes,Pending Review,Without Us
+GOAT000099,Sanquelim Test,3,99,TSTRXL2202103,Farheen Mockford,Milind Mockford,Mockford,General,Sample-Gen-C,40,34,Female,Active,,TEST-291807,2022,High,No,Unreachable,Without Us
+GOAT000100,Bicholim Test,1,100,TSTTPX0564091,Loretta Trialker,Sandeep Trialker,Trialker,OBC,Sample-OBC-B,212,64,Female,Active,,TEST-239013,2022,Neutral,No,Verified,Without Us
+GOAT000101,Bicholim Test,1,101,TSTERZ4174826,Manuel Sampleton,Ganesh Sampleton,Sampleton,OBC,Sample-OBC-B,212,49,Male,Active,,TEST-008640,2017,High,No,Verified,Neutral
+GOAT000102,Bicholim Test,1,102,TSTNZS9522380,Deepak Devsurn,Aliston Devsurn,Devsurn,General,Sample-Gen-B,212,29,Male,Active,,TEST-847203,2017,High,No,Verified,Neutral
+GOAT000103,Bicholim Test,1,103,TSTXXB3332487,Devika Demofam,Sameer Demofam,Demofam,ST,Sample-ST-B,212,27,Female,Active,,TEST-949682,2022,High,No,Verified,Neutral
+GOAT000104,Bicholim Test,1,104,TSTQSA8327980,Ganesh Demofam,Vikram Demofam,Demofam,OBC,Sample-OBC-A,213,74,Male,Active,,TEST-346021,2017,Not Contacted,No,Verified,With Us
+GOAT000105,Bicholim Test,1,105,TSTVND3518801,Xavier Exampleker,Sameer Exampleker,Exampleker,ST,Sample-ST-A,213,32,Male,Active,,TEST-128778,2022,Low,No,Pending Review,Neutral
+GOAT000106,Bicholim Test,1,106,TSTDXT6231598,Dattaram Testcar,Yusuf Testcar,Testcar,SC,Sample-SC-A,213,42,Male,Active,,TEST-351853,2019,Low,No,Verified,Without Us
+GOAT000107,Bicholim Test,1,107,TSTFHN6509985,Ganesh Genname,Rohan Genname,Genname,ST,Sample-ST-A,213,37,Male,Active,,TEST-772884,2017,Neutral,No,Verified,With Us
+GOAT000108,Bicholim Test,1,108,TSTTRZ2430751,Bindiya Placename,Prasad Placename,Placename,ST,Sample-ST-B,214,59,Female,Shifted,Moved outside Goa,TEST-888666,2019,High,No,Verified,With Us
+GOAT000109,Bicholim Test,1,109,TSTLXJ5410656,Bindiya Synthson,Yusuf Synthson,Synthson,OBC,Sample-OBC-A,214/A,63,Female,Active,,TEST-986228,2019,Low,No,Verified,With Us
+GOAT000110,Bicholim Test,1,110,TSTGUE7470664,Irfan Genname,Nilesh Genname,Genname,OBC,Sample-OBC-A,214,28,Male,Deceased,Reported deceased by family,TEST-746160,2019,High,No,Verified,Without Us
+GOAT000111,Bicholim Test,1,111,TSTYLN5461947,Manuel Dummyji,Yusuf Dummyji,Dummyji,ST,Sample-ST-B,214/A,63,Male,Active,,TEST-315300,2017,Neutral,Yes,Unreachable,Without Us
+GOAT000112,Bicholim Test,1,112,TSTCWB1412726,Sneha Sampleton,Joel Sampleton,Sampleton,SC,Sample-SC-A,215,25,Female,Active,,TEST-367650,2022,Low,Yes,Verified,Without Us
+GOAT000113,Bicholim Test,1,113,TSTKDP9642001,Clive Fictius,Ashwin Fictius,Fictius,OBC,Sample-OBC-A,215,36,Male,Active,,TEST-467893,2022,High,No,Verified,With Us
+GOAT000114,Bicholim Test,1,114,TSTADR3892733,Celia Placename,Sameer Placename,Placename,ST,Sample-ST-A,215,39,Female,Active,,TEST-364188,2017,Not Contacted,Yes,Verified,With Us
+GOAT000115,Bicholim Test,1,115,TSTSWZ1914023,Irfan Dummyji,Xavier Dummyji,Dummyji,SC,Sample-SC-A,215,23,Male,Deceased,Reported deceased by family,TEST-861330,Never,High,No,Verified,Neutral
+GOAT000116,Bicholim Test,1,116,TSTQAY5441733,Farheen Dummyji,Milind Dummyji,Dummyji,General,Sample-Gen-C,216,73,Female,Active,,TEST-466188,2019,Neutral,Yes,Verified,Neutral
+GOAT000117,Bicholim Test,1,117,TSTQHN2693024,Loretta Mockford,Joel Mockford,Mockford,General,Sample-Gen-B,216/2,62,Female,Active,,TEST-145006,2022,Not Contacted,No,Verified,Without Us
+GOAT000118,Bicholim Test,1,118,TSTCQE9347714,Yusuf Dummyji,Dattaram Dummyji,Dummyji,General,Sample-Gen-C,216,30,Male,Active,,TEST-701177,2017,Neutral,No,Pending Review,With Us
+GOAT000119,Bicholim Test,1,119,TSTCRQ3846623,Sushmita Devsurn,Milind Devsurn,Devsurn,ST,Sample-ST-A,216,75,Female,Active,,TEST-979618,Never,Not Contacted,No,Verified,Neutral
+GOAT000120,Bicholim Test,1,120,TSTPRT7559768,Anjali Mockford,Ashwin Mockford,Mockford,SC,Sample-SC-A,217,63,Female,Active,,TEST-691791,2017,Neutral,No,Pending Review,Without Us
+GOAT000121,Bicholim Test,1,121,TSTWTW7527726,Rohan Genname,Sameer Genname,Genname,General,Sample-Gen-A,217/B,18,Male,Deceased,Reported deceased by family,TEST-627081,2022,High,No,Verified,Without Us
+GOAT000122,Bicholim Test,1,122,TSTENK4515237,Priya Genname,Aliston Genname,Genname,General,Sample-Gen-B,217,32,Female,Inactive,Address locked / no response,TEST-792161,2019,Not Contacted,Yes,Verified,Neutral
+GOAT000123,Bicholim Test,1,123,TSTXRH2964576,Aliston Placewad,Ashwin Placewad,Placewad,ST,Sample-ST-B,217,44,Male,Active,,TEST-571543,2019,Neutral,Yes,Verified,Without Us
+GOAT000124,Bicholim Test,1,124,TSTHRH0097562,Ashwin Synthson,Ashwin Synthson,Synthson,General,Sample-Gen-A,218,50,Male,Active,,TEST-057554,2017,Neutral,No,Verified,With Us
+GOAT000125,Bicholim Test,1,125,TSTGKR4065667,Reshma Sampleton,Sandeep Sampleton,Sampleton,ST,Sample-ST-B,218,46,Female,Active,,TEST-007552,2022,Low,No,Pending Review,Without Us
+GOAT000126,Bicholim Test,1,126,TSTZDS9773955,Clive Placename,Nilesh Placename,Placename,SC,Sample-SC-A,218,49,Male,Active,,TEST-451375,2022,Not Contacted,Yes,Verified,With Us
+GOAT000127,Bicholim Test,1,127,TSTUZP6062159,Rutuja Genname,Rajesh Genname,Genname,General,Sample-Gen-C,218,60,Female,Inactive,Not found on verification visit,TEST-621650,2019,High,No,Verified,With Us
+GOAT000128,Bicholim Test,1,128,TSTRGJ6344741,Nilesh Fakewala,Rajesh Fakewala,Fakewala,ST,Sample-ST-B,219,40,Male,Active,,TEST-891377,2017,Low,No,Verified,Neutral
+GOAT000129,Bicholim Test,1,129,TSTRDK8581503,Vikram Synthson,Sandeep Synthson,Synthson,General,Sample-Gen-C,219,66,Male,Inactive,Not found on verification visit,TEST-720285,Never,Not Contacted,Yes,Verified,Neutral
+GOAT000130,Bicholim Test,1,130,TSTSNU3980619,Devika Testkar,Deepak Testkar,Testkar,SC,Sample-SC-A,219,37,Female,Active,,TEST-907222,Never,Low,No,Verified,Neutral
+GOAT000131,Bicholim Test,1,131,TSTNDD0621371,Farheen Genname,Milind Genname,Genname,General,Sample-Gen-C,219,44,Female,Active,,TEST-538446,2019,Neutral,Yes,Pending Review,Without Us
+GOAT000132,Bicholim Test,1,132,TSTZRX7892644,Bindiya Testkar,Xavier Testkar,Testkar,OBC,Sample-OBC-A,220/A,51,Female,Active,,TEST-811954,2022,High,Yes,Verified,Neutral
+GOAT000133,Bicholim Test,2,133,TSTEXQ8570695,Carmen Fakewala,Clive Fakewala,Fakewala,General,Sample-Gen-C,74,52,Female,Active,,TEST-059686,2022,Neutral,Yes,Unreachable,Neutral
+GOAT000134,Bicholim Test,2,134,TSTPGA7055328,Kavita Genname,Ganesh Genname,Genname,OBC,Sample-OBC-A,74,51,Female,Active,,TEST-427905,2022,Neutral,No,Verified,Without Us
+GOAT000135,Bicholim Test,2,135,TSTKDW1279157,Milind Fictius,Sagar Fictius,Fictius,ST,Sample-ST-B,74,54,Male,Active,,TEST-154957,Never,Neutral,No,Verified,Neutral
+GOAT000136,Bicholim Test,2,136,TSTGZB7140895,Fatima Demofam,Irfan Demofam,Demofam,ST,Sample-ST-A,74,57,Female,Active,,TEST-367946,2019,High,Yes,Pending Review,Without Us
+GOAT000137,Bicholim Test,2,137,TSTPTP5382944,Meera Fakewala,Deepak Fakewala,Fakewala,OBC,Sample-OBC-B,75,25,Female,Active,,TEST-642079,2017,Not Contacted,Yes,Verified,Without Us
+GOAT000138,Bicholim Test,2,138,TSTQAC0696239,Rutuja Placename,Clive Placename,Placename,General,Sample-Gen-A,75,59,Female,Active,,TEST-577944,Never,Low,No,Verified,With Us
+GOAT000139,Bicholim Test,2,139,TSTFQD1966675,Meera Fictius,Rajesh Fictius,Fictius,OBC,Sample-OBC-B,75,19,Female,Active,,TEST-417822,2019,High,Yes,Verified,With Us
+GOAT000140,Bicholim Test,2,140,TSTZSM6025362,Bindiya Synthson,Milind Synthson,Synthson,ST,Sample-ST-B,75,33,Female,Active,,TEST-455361,Never,High,No,Verified,Neutral
+GOAT000141,Bicholim Test,2,141,TSTWEV7404186,Ashwin Trialker,Yusuf Trialker,Trialker,General,Sample-Gen-B,76,30,Male,Active,,TEST-968785,2019,High,No,Verified,Without Us
+GOAT000142,Bicholim Test,2,142,TSTJSQ5659235,Sagar Genname,Milind Genname,Genname,General,Sample-Gen-A,76,45,Male,Active,,TEST-235834,2017,Neutral,No,Verified,With Us
+GOAT000143,Bicholim Test,2,143,TSTKXU9754181,Ashwin Fictius,Dattaram Fictius,Fictius,OBC,Sample-OBC-A,76,60,Male,Active,,TEST-033676,2022,Not Contacted,Yes,Verified,With Us
+GOAT000144,Bicholim Test,2,144,TSTTLD5103984,Pooja Sampleton,Deepak Sampleton,Sampleton,OBC,Sample-OBC-A,76,21,Female,Active,,TEST-160932,2022,Neutral,No,Unreachable,With Us
+GOAT000145,Bicholim Test,2,145,TSTAVW3409940,Anjali Dummyji,Sandeep Dummyji,Dummyji,General,Sample-Gen-C,77,44,Female,Active,,TEST-584323,Never,Not Contacted,No,Verified,With Us
+GOAT000146,Bicholim Test,2,146,TSTRNG1011447,Rohan Genname,Yusuf Genname,Genname,General,Sample-Gen-C,77/2,38,Male,Active,,TEST-657662,Never,Neutral,No,Verified,Neutral
+GOAT000147,Bicholim Test,2,147,TSTHWY0704188,Sandeep Testcar,Deepak Testcar,Testcar,ST,Sample-ST-B,77,32,Male,Active,,TEST-337947,2019,High,No,Verified,With Us
+GOAT000148,Bicholim Test,2,148,TSTMHJ0692407,Meera Mockford,Dattaram Mockford,Mockford,General,Sample-Gen-A,77,26,Female,Deceased,Reported deceased by family,TEST-917751,2017,Neutral,No,Verified,Neutral
+GOAT000149,Bicholim Test,2,149,TSTZUU8416318,Aliston Fakewala,Xavier Fakewala,Fakewala,OBC,Sample-OBC-A,78,36,Male,Active,,TEST-067712,2022,Not Contacted,No,Verified,Without Us
+GOAT000150,Bicholim Test,2,150,TSTTXQ3630981,Xavier Sampleton,Milind Sampleton,Sampleton,General,Sample-Gen-B,78,32,Male,Active,,TEST-485475,2019,High,No,Pending Review,Neutral
+GOAT000151,Bicholim Test,2,151,TSTQBF7096984,Nilesh Trialker,Ganesh Trialker,Trialker,OBC,Sample-OBC-A,78/B,23,Male,Active,,TEST-106346,Never,Neutral,No,Verified,With Us
+GOAT000152,Bicholim Test,2,152,TSTFRE7416346,Kavita Exampleker,Yusuf Exampleker,Exampleker,SC,Sample-SC-A,78,59,Female,Active,,TEST-907515,2019,High,No,Verified,Without Us
+GOAT000153,Bicholim Test,2,153,TSTTJL9002018,Irfan Genname,Prasad Genname,Genname,OBC,Sample-OBC-B,79,70,Male,Deceased,Reported deceased by family,TEST-832535,Never,Neutral,Yes,Unreachable,Without Us
+GOAT000154,Bicholim Test,2,154,TSTTVE8659537,Prasad Testcar,Sagar Testcar,Testcar,ST,Sample-ST-A,79,21,Male,Active,,TEST-280397,2019,Not Contacted,No,Verified,Neutral
+GOAT000155,Bicholim Test,2,155,TSTDSZ9750471,Prasad Trialker,Ganesh Trialker,Trialker,OBC,Sample-OBC-A,79,58,Male,Active,,TEST-053536,Never,Low,No,Verified,Without Us
+GOAT000156,Bicholim Test,2,156,TSTSPC4313671,Rutuja Mockford,Sagar Mockford,Mockford,General,Sample-Gen-C,79,37,Female,Active,,TEST-595224,2019,Neutral,No,Pending Review,Neutral
+GOAT000157,Bicholim Test,2,157,TSTAFN2524716,Devika Demofam,Dattaram Demofam,Demofam,General,Sample-Gen-A,80/A,30,Female,Active,,TEST-880614,2019,Neutral,Yes,Verified,Without Us
+GOAT000158,Bicholim Test,2,158,TSTKZN7945019,Fatima Fictius,Deepak Fictius,Fictius,General,Sample-Gen-A,80,64,Female,Active,,TEST-693128,2017,High,No,Pending Review,Neutral
+GOAT000159,Bicholim Test,2,159,TSTPGD8603966,Clive Fictius,Prasad Fictius,Fictius,OBC,Sample-OBC-A,80,23,Male,Active,,TEST-868880,2017,Not Contacted,Yes,Verified,With Us
+GOAT000160,Bicholim Test,2,160,TSTRPD0571810,Nilesh Synthson,Ashwin Synthson,Synthson,General,Sample-Gen-C,80,27,Male,Active,,TEST-689497,2017,Not Contacted,No,Unreachable,Neutral
+GOAT000161,Bicholim Test,2,161,TSTTJW4110702,Vaishali Devsurn,Sagar Devsurn,Devsurn,General,Sample-Gen-A,81/3,19,Female,Active,,TEST-636456,2019,Low,No,Pending Review,Neutral
+GOAT000162,Bicholim Test,2,162,TSTNRS0148825,Trisha Placename,Deepak Placename,Placename,ST,Sample-ST-B,81,62,Female,Active,,TEST-687395,2022,Neutral,No,Verified,With Us
+GOAT000163,Bicholim Test,2,163,TSTXPK3048880,Aliston Sampleton,Nilesh Sampleton,Sampleton,OBC,Sample-OBC-B,81,59,Male,Active,,TEST-460515,2019,Low,No,Verified,Neutral
+GOAT000164,Bicholim Test,2,164,TSTDUB3792189,Carmen Dummyji,Sameer Dummyji,Dummyji,General,Sample-Gen-C,81/2,40,Female,Active,,TEST-013881,Never,Neutral,Yes,Pending Review,Neutral
+GOAT000165,Bicholim Test,2,165,TSTVBD6086829,Xavier Exampleker,Xavier Exampleker,Exampleker,OBC,Sample-OBC-A,82,52,Male,Active,,TEST-062565,Never,Neutral,Yes,Verified,Without Us
+GOAT000166,Bicholim Test,3,166,TSTDSG5566176,Nilesh Fakewala,Ashwin Fakewala,Fakewala,OBC,Sample-OBC-A,92,98,Male,Inactive,Not found on verification visit,TEST-330452,2017,Not Contacted,No,Verified,Neutral
+GOAT000167,Bicholim Test,3,167,TSTARC8794356,Vaishali Mockford,Ashwin Mockford,Mockford,ST,Sample-ST-B,92,44,Female,Active,,TEST-416790,Never,Neutral,Yes,Verified,Without Us
+GOAT000168,Bicholim Test,3,168,TSTMRX5374782,Rajesh Fictius,Nilesh Fictius,Fictius,OBC,Sample-OBC-B,92,56,Male,Active,,TEST-336976,2019,Not Contacted,No,Verified,With Us
+GOAT000169,Bicholim Test,3,169,TSTHAK4249231,Trisha Fakewala,Prasad Fakewala,Fakewala,SC,Sample-SC-A,92,19,Female,Active,,TEST-535877,2019,Low,No,Pending Review,Without Us
+GOAT000170,Bicholim Test,3,170,TSTTNA9650405,Sushmita Genname,Rohan Genname,Genname,SC,Sample-SC-A,93,32,Female,Active,,TEST-896174,2022,High,No,Verified,Without Us
+GOAT000171,Bicholim Test,3,171,TSTHDS2206341,Vaishali Testkar,Manuel Testkar,Testkar,General,Sample-Gen-A,93,33,Female,Active,,TEST-206523,2019,Neutral,No,Verified,With Us
+GOAT000172,Bicholim Test,3,172,TSTRUM9182319,Aliston Placename,Ganesh Placename,Placename,OBC,Sample-OBC-B,93,49,Male,Active,,TEST-508603,Never,Not Contacted,No,Pending Review,Without Us
+GOAT000173,Bicholim Test,3,173,TSTKKQ5933857,Xavier Testcar,Rajesh Testcar,Testcar,OBC,Sample-OBC-B,93,37,Male,Active,,TEST-873675,Never,Neutral,No,Pending Review,With Us
+GOAT000174,Bicholim Test,3,174,TSTRCV8960115,Meera Demofam,Rajesh Demofam,Demofam,SC,Sample-SC-A,94,22,Female,Active,,TEST-018734,Never,High,No,Verified,Neutral
+GOAT000175,Bicholim Test,3,175,TSTPZC2045674,Prasad Fictius,Milind Fictius,Fictius,SC,Sample-SC-A,94,71,Male,Inactive,Not found on verification visit,TEST-880990,Never,Low,No,Verified,Neutral
+GOAT000176,Bicholim Test,3,176,TSTDVW8696448,Vikram Sampleton,Sandeep Sampleton,Sampleton,OBC,Sample-OBC-B,94,57,Male,Active,,TEST-618691,2022,High,No,Verified,Without Us
+GOAT000177,Bicholim Test,3,177,TSTTZZ7408047,Rohan Fakewala,Xavier Fakewala,Fakewala,ST,Sample-ST-A,94,49,Male,Active,,TEST-571461,2022,High,No,Verified,Neutral
+GOAT000178,Bicholim Test,3,178,TSTTTP0410986,Farheen Fictius,Ashwin Fictius,Fictius,General,Sample-Gen-B,95,35,Female,Active,,TEST-497209,2017,Low,Yes,Verified,With Us
+GOAT000179,Bicholim Test,3,179,TSTJCD9149724,Nazia Fictius,Vikram Fictius,Fictius,OBC,Sample-OBC-B,95,55,Female,Active,,TEST-827478,2017,Low,No,Verified,Neutral
+GOAT000180,Bicholim Test,3,180,TSTSZS0969498,Ashwini Testcar,Sagar Testcar,Testcar,SC,Sample-SC-A,95,21,Female,Active,,TEST-418094,Never,Neutral,No,Verified,With Us
+GOAT000181,Bicholim Test,3,181,TSTFGE0096896,Milind Mockford,Dattaram Mockford,Mockford,SC,Sample-SC-A,95,64,Male,Active,,TEST-680014,2022,Neutral,No,Verified,Neutral
+GOAT000182,Bicholim Test,3,182,TSTGBK9281092,Anjali Mockford,Milind Mockford,Mockford,ST,Sample-ST-A,96,67,Female,Active,,TEST-766727,2017,Low,No,Verified,Without Us
+GOAT000183,Bicholim Test,3,183,TSTKDH3077447,Sandeep Placewad,Ganesh Placewad,Placewad,General,Sample-Gen-C,96,21,Male,Active,,TEST-704600,2017,High,No,Verified,Neutral
+GOAT000184,Bicholim Test,3,184,TSTEPZ6231648,Irfan Dummyji,Xavier Dummyji,Dummyji,General,Sample-Gen-C,96,70,Male,Active,,TEST-383872,2022,Low,No,Verified,Neutral
+GOAT000185,Bicholim Test,3,185,TSTSMS8159016,Rohan Dummyji,Milind Dummyji,Dummyji,General,Sample-Gen-B,96,22,Male,Active,,TEST-007018,2022,Not Contacted,No,Unreachable,Neutral
+GOAT000186,Bicholim Test,3,186,TSTWTK1653920,Vikram Testcar,Deepak Testcar,Testcar,OBC,Sample-OBC-B,97,56,Male,Active,,TEST-156023,2022,Not Contacted,Yes,Verified,With Us
+GOAT000187,Bicholim Test,3,187,TSTGSV4112421,Ganesh Demofam,Yusuf Demofam,Demofam,OBC,Sample-OBC-B,97/A,34,Male,Active,,TEST-800975,2022,Not Contacted,No,Verified,With Us
+GOAT000188,Bicholim Test,3,188,TSTWXM1903226,Devika Placename,Nilesh Placename,Placename,General,Sample-Gen-A,97/3,48,Female,Shifted,Moved outside Goa,TEST-462011,2019,Not Contacted,No,Verified,Without Us
+GOAT000189,Bicholim Test,3,189,TSTXBQ0426134,Aliston Synthson,Sandeep Synthson,Synthson,General,Sample-Gen-A,97/B,36,Male,Active,,TEST-212241,2017,Neutral,Yes,Verified,With Us
+GOAT000190,Bicholim Test,3,190,TSTZWC8495827,Prasad Demofam,Aliston Demofam,Demofam,OBC,Sample-OBC-A,98,26,Male,Active,,TEST-867661,2019,Not Contacted,No,Verified,Neutral
+GOAT000191,Bicholim Test,3,191,TSTATY1260437,Milind Sampleton,Milind Sampleton,Sampleton,ST,Sample-ST-A,98/2,35,Male,Active,,TEST-478425,Never,Neutral,No,Pending Review,Neutral
+GOAT000192,Bicholim Test,3,192,TSTQPE6639593,Dattaram Devsurn,Vikram Devsurn,Devsurn,ST,Sample-ST-B,98,30,Male,Active,,TEST-365276,2022,Not Contacted,Yes,Verified,With Us
+GOAT000193,Bicholim Test,3,193,TSTUHX5403458,Aliston Trialker,Yusuf Trialker,Trialker,General,Sample-Gen-C,98,53,Male,Active,,TEST-677877,2022,Neutral,No,Verified,Neutral
+GOAT000194,Bicholim Test,3,194,TSTRHZ5134620,Vaishali Devsurn,Ashwin Devsurn,Devsurn,OBC,Sample-OBC-A,99/2,32,Female,Inactive,Address locked / no response,TEST-126485,2022,Not Contacted,No,Verified,Without Us
+GOAT000195,Bicholim Test,3,195,TSTWDG9615117,Priya Mockford,Milind Mockford,Mockford,General,Sample-Gen-C,99,62,Female,Active,,TEST-837232,2019,Neutral,No,Pending Review,Without Us
+GOAT000196,Bicholim Test,3,196,TSTMDL3079374,Sameer Testcar,Prasad Testcar,Testcar,OBC,Sample-OBC-B,99,27,Male,Active,,TEST-351394,2019,Not Contacted,Yes,Unreachable,With Us
+GOAT000197,Bicholim Test,3,197,TSTRQF9205460,Farheen Testkar,Vikram Testkar,Testkar,SC,Sample-SC-A,99,26,Female,Inactive,Not found on verification visit,TEST-348400,2022,Low,No,Verified,With Us
+GOAT000198,Bicholim Test,3,198,TSTVGV9481502,Ashwin Genname,Aliston Genname,Genname,ST,Sample-ST-B,100,41,Male,Active,,TEST-980749,2017,Neutral,No,Pending Review,Without Us
+GOAT000199,Mapusa Test,1,199,TSTTFU1366162,Milind Placewad,Irfan Placewad,Placewad,General,Sample-Gen-B,172,49,Male,Active,,TEST-248354,Never,High,Yes,Unreachable,Without Us
+GOAT000200,Mapusa Test,1,200,TSTPDM6303690,Sneha Placename,Sagar Placename,Placename,OBC,Sample-OBC-A,172,50,Female,Active,,TEST-983702,Never,Low,Yes,Verified,With Us
+GOAT000201,Mapusa Test,1,201,TSTMJX1121868,Manuel Placewad,Deepak Placewad,Placewad,SC,Sample-SC-A,172,40,Male,Active,,TEST-058053,2017,Neutral,No,Verified,With Us
+GOAT000202,Mapusa Test,1,202,TSTVFW1211067,Reshma Mockford,Dattaram Mockford,Mockford,ST,Sample-ST-A,172,55,Female,Active,,TEST-857370,Never,High,Yes,Pending Review,With Us
+GOAT000203,Mapusa Test,1,203,TSTJCW9931572,Fatima Sampleton,Sameer Sampleton,Sampleton,General,Sample-Gen-C,173,35,Female,Inactive,Not found on verification visit,TEST-779291,2022,High,No,Verified,Neutral
+GOAT000204,Mapusa Test,1,204,TSTFCZ1117750,Sneha Genname,Manuel Genname,Genname,SC,Sample-SC-A,173/A,33,Female,Inactive,Address locked / no response,TEST-491332,2019,Neutral,No,Verified,With Us
+GOAT000205,Mapusa Test,1,205,TSTNSC3697813,Ashwin Dummyji,Nilesh Dummyji,Dummyji,OBC,Sample-OBC-B,173,31,Male,Active,,TEST-930663,Never,Not Contacted,Yes,Verified,With Us
+GOAT000206,Mapusa Test,1,206,TSTFYA7840163,Loretta Placename,Joel Placename,Placename,ST,Sample-ST-B,173,34,Female,Active,,TEST-951414,Never,Neutral,No,Verified,Neutral
+GOAT000207,Mapusa Test,1,207,TSTKMA5837417,Celia Placewad,Xavier Placewad,Placewad,SC,Sample-SC-A,174,32,Female,Active,,TEST-904933,2022,Not Contacted,No,Verified,Without Us
+GOAT000208,Mapusa Test,1,208,TSTWJT0830333,Rutuja Testkar,Sandeep Testkar,Testkar,OBC,Sample-OBC-B,174,47,Female,Active,,TEST-639300,Never,Low,No,Verified,With Us
+GOAT000209,Mapusa Test,1,209,TSTPVC6357363,Farheen Placename,Rajesh Placename,Placename,ST,Sample-ST-A,174,25,Female,Active,,TEST-265933,Never,Low,No,Verified,Neutral
+GOAT000210,Mapusa Test,1,210,TSTBVN2634256,Pooja Exampleker,Sandeep Exampleker,Exampleker,General,Sample-Gen-B,174,22,Female,Active,,TEST-525543,2022,Low,No,Pending Review,With Us
+GOAT000211,Mapusa Test,1,211,TSTLHV0248626,Celia Exampleker,Deepak Exampleker,Exampleker,OBC,Sample-OBC-A,175,52,Female,Active,,TEST-531163,2022,Not Contacted,No,Verified,With Us
+GOAT000212,Mapusa Test,1,212,TSTWCQ8943609,Joel Placewad,Nilesh Placewad,Placewad,OBC,Sample-OBC-B,175,35,Male,Active,,TEST-618940,2017,Neutral,No,Verified,Neutral
+GOAT000213,Mapusa Test,1,213,TSTGKW0561542,Clive Synthson,Sameer Synthson,Synthson,OBC,Sample-OBC-B,175,36,Male,Active,,TEST-879212,Never,Neutral,Yes,Pending Review,Without Us
+GOAT000214,Mapusa Test,1,214,TSTWKX3920822,Xavier Dummyji,Yusuf Dummyji,Dummyji,ST,Sample-ST-A,175/A,54,Male,Active,,TEST-393818,Never,Neutral,No,Unreachable,Neutral
+GOAT000215,Mapusa Test,1,215,TSTTLA0667146,Kavita Placewad,Aliston Placewad,Placewad,General,Sample-Gen-A,176,62,Female,Active,,TEST-865368,2022,Low,No,Verified,With Us
+GOAT000216,Mapusa Test,1,216,TSTXFY9669917,Clive Dummyji,Vikram Dummyji,Dummyji,ST,Sample-ST-B,176,60,Male,Active,,TEST-714189,2017,Neutral,Yes,Verified,Without Us
+GOAT000217,Mapusa Test,1,217,TSTMDW6926441,Sagar Demofam,Rajesh Demofam,Demofam,ST,Sample-ST-A,176/3,66,Male,Active,,TEST-171872,Never,Not Contacted,Yes,Verified,Neutral
+GOAT000218,Mapusa Test,1,218,TSTFXZ9957026,Meera Trialker,Milind Trialker,Trialker,OBC,Sample-OBC-B,176/1,21,Female,Shifted,Moved outside Goa,TEST-772003,Never,Low,No,Verified,Neutral
+GOAT000219,Mapusa Test,1,219,TSTTYG8672383,Sandeep Testcar,Milind Testcar,Testcar,General,Sample-Gen-A,177,40,Male,Active,,TEST-110188,Never,Low,No,Pending Review,Without Us
+GOAT000220,Mapusa Test,1,220,TSTWCC8115285,Dattaram Testcar,Manuel Testcar,Testcar,General,Sample-Gen-A,177,32,Male,Active,,TEST-037448,Never,High,No,Unreachable,With Us
+GOAT000221,Mapusa Test,1,221,TSTYQA9693779,Farheen Demofam,Ganesh Demofam,Demofam,ST,Sample-ST-A,177,56,Female,Active,,TEST-810864,2022,Neutral,No,Verified,Neutral
+GOAT000222,Mapusa Test,1,222,TSTVHS1685484,Nilesh Trialker,Aliston Trialker,Trialker,SC,Sample-SC-A,177/2,20,Male,Active,,TEST-276144,Never,High,No,Verified,Neutral
+GOAT000223,Mapusa Test,1,223,TSTVHZ6324559,Ashwini Fakewala,Deepak Fakewala,Fakewala,OBC,Sample-OBC-B,178,22,Female,Active,,TEST-956040,2019,Low,No,Verified,Neutral
+GOAT000224,Mapusa Test,1,224,TSTULV3982092,Dattaram Testkar,Milind Testkar,Testkar,ST,Sample-ST-B,178,26,Male,Active,,TEST-804737,2019,High,No,Verified,With Us
+GOAT000225,Mapusa Test,1,225,TSTEVS1041288,Irfan Placename,Rohan Placename,Placename,General,Sample-Gen-B,178,41,Male,Shifted,Moved outside Goa,TEST-696801,2017,Neutral,No,Verified,Neutral
+GOAT000226,Mapusa Test,1,226,TSTLKM5790357,Anjali Devsurn,Ganesh Devsurn,Devsurn,General,Sample-Gen-A,178,72,Female,Active,,TEST-283318,2019,Low,No,Unreachable,Without Us
+GOAT000227,Mapusa Test,1,227,TSTNQS9874873,Meera Dummyji,Aliston Dummyji,Dummyji,OBC,Sample-OBC-B,179/2,53,Female,Inactive,Not found on verification visit,TEST-441744,2017,Neutral,No,Unreachable,Without Us
+GOAT000228,Mapusa Test,1,228,TSTPZJ2618583,Ashwini Placewad,Xavier Placewad,Placewad,SC,Sample-SC-A,179,49,Female,Active,,TEST-147942,2019,High,Yes,Verified,Neutral
+GOAT000229,Mapusa Test,1,229,TSTWCP5112377,Bindiya Fictius,Prasad Fictius,Fictius,SC,Sample-SC-A,179,63,Female,Active,,TEST-797976,Never,Low,No,Verified,Neutral
+GOAT000230,Mapusa Test,1,230,TSTRDU4284448,Anjali Testkar,Yusuf Testkar,Testkar,General,Sample-Gen-A,179,19,Female,Active,,TEST-350373,Never,Neutral,No,Verified,Without Us
+GOAT000231,Mapusa Test,1,231,TSTRNH4653790,Vikram Placewad,Rohan Placewad,Placewad,SC,Sample-SC-A,180,20,Male,Active,,TEST-669067,2022,High,Yes,Verified,Without Us
+GOAT000232,Mapusa Test,2,232,TSTNHJ6085283,Sushmita Testkar,Manuel Testkar,Testkar,ST,Sample-ST-B,76,51,Female,Inactive,Not found on verification visit,TEST-378552,2017,High,No,Verified,Neutral
+GOAT000233,Mapusa Test,2,233,TSTQJG7767523,Ashwini Fictius,Clive Fictius,Fictius,OBC,Sample-OBC-A,76,56,Female,Active,,TEST-895865,2019,Neutral,No,Pending Review,Without Us
+GOAT000234,Mapusa Test,2,234,TSTLYM9811717,Sameer Demofam,Ganesh Demofam,Demofam,ST,Sample-ST-A,76,21,Male,Active,,TEST-553244,Never,High,No,Verified,With Us
+GOAT000235,Mapusa Test,2,235,TSTUDQ0882841,Xavier Testcar,Deepak Testcar,Testcar,ST,Sample-ST-B,76,66,Male,Active,,TEST-013934,2017,Neutral,No,Pending Review,With Us
+GOAT000236,Mapusa Test,2,236,TSTQKX3064201,Milind Fictius,Milind Fictius,Fictius,OBC,Sample-OBC-B,77,62,Male,Active,,TEST-761706,Never,Not Contacted,Yes,Verified,With Us
+GOAT000237,Mapusa Test,2,237,TSTSXL8640804,Vaishali Genname,Sameer Genname,Genname,OBC,Sample-OBC-A,77,34,Female,Active,,TEST-191072,2022,Not Contacted,No,Pending Review,With Us
+GOAT000238,Mapusa Test,2,238,TSTDXG9802525,Sagar Placename,Sameer Placename,Placename,ST,Sample-ST-A,77,27,Male,Active,,TEST-091720,2019,Not Contacted,No,Unreachable,Without Us
+GOAT000239,Mapusa Test,2,239,TSTREZ3975494,Prasad Devsurn,Sandeep Devsurn,Devsurn,OBC,Sample-OBC-B,77,23,Male,Inactive,Address locked / no response,TEST-257340,2022,Low,Yes,Verified,With Us
+GOAT000240,Mapusa Test,2,240,TSTKCD5246936,Vaishali Testkar,Deepak Testkar,Testkar,General,Sample-Gen-B,78,29,Female,Active,,TEST-550753,2019,Not Contacted,No,Verified,Neutral
+GOAT000241,Mapusa Test,2,241,TSTMKB8658841,Sushmita Fictius,Joel Fictius,Fictius,OBC,Sample-OBC-B,78,32,Female,Active,,TEST-600156,2022,Low,No,Verified,Neutral
+GOAT000242,Mapusa Test,2,242,TSTSQA9612511,Loretta Demofam,Rohan Demofam,Demofam,General,Sample-Gen-B,78/A,72,Female,Active,,TEST-829904,2017,High,No,Verified,With Us
+GOAT000243,Mapusa Test,2,243,TSTYRY0949264,Carmen Placename,Milind Placename,Placename,General,Sample-Gen-A,78,22,Female,Inactive,Address locked / no response,TEST-965254,2022,High,No,Pending Review,Neutral
+GOAT000244,Mapusa Test,2,244,TSTRCM8563212,Meera Testcar,Sagar Testcar,Testcar,ST,Sample-ST-B,79/A,31,Female,Inactive,Not found on verification visit,TEST-940213,2019,Not Contacted,No,Verified,With Us
+GOAT000245,Mapusa Test,2,245,TSTCBB8464876,Joel Placename,Ashwin Placename,Placename,OBC,Sample-OBC-A,79/A,54,Male,Inactive,Address locked / no response,TEST-708064,2022,Neutral,No,Verified,With Us
+GOAT000246,Mapusa Test,2,246,TSTMQE1015563,Ashwin Fakewala,Sameer Fakewala,Fakewala,General,Sample-Gen-C,79,62,Male,Active,,TEST-589153,2022,High,No,Verified,With Us
+GOAT000247,Mapusa Test,2,247,TSTSSZ5359641,Xavier Fictius,Ashwin Fictius,Fictius,General,Sample-Gen-B,79,91,Male,Active,,TEST-412973,2022,Neutral,No,Pending Review,Neutral
+GOAT000248,Mapusa Test,2,248,TSTCGE5700118,Joel Synthson,Rohan Synthson,Synthson,OBC,Sample-OBC-A,80,38,Male,Active,,TEST-219300,Never,Not Contacted,No,Verified,Neutral
+GOAT000249,Mapusa Test,2,249,TSTZXX0197133,Carmen Sampleton,Rohan Sampleton,Sampleton,General,Sample-Gen-B,80,65,Female,Active,,TEST-328699,2019,Neutral,No,Unreachable,With Us
+GOAT000250,Mapusa Test,2,250,TSTURN4433674,Aliston Placewad,Ashwin Placewad,Placewad,OBC,Sample-OBC-B,80,60,Male,Active,,TEST-204605,Never,Not Contacted,Yes,Verified,With Us
+GOAT000251,Mapusa Test,2,251,TSTANJ4434204,Farheen Testkar,Aliston Testkar,Testkar,General,Sample-Gen-A,80,38,Female,Active,,TEST-207252,2017,Low,Yes,Verified,With Us
+GOAT000252,Mapusa Test,2,252,TSTDWT5272399,Vaishali Exampleker,Clive Exampleker,Exampleker,OBC,Sample-OBC-A,81/A,58,Female,Active,,TEST-277816,2017,Neutral,No,Pending Review,With Us
+GOAT000253,Mapusa Test,2,253,TSTLWA1837463,Clive Placewad,Vikram Placewad,Placewad,ST,Sample-ST-A,81,28,Male,Active,,TEST-308494,Never,Low,Yes,Verified,Without Us
+GOAT000254,Mapusa Test,2,254,TSTRHE6186019,Rutuja Fictius,Prasad Fictius,Fictius,OBC,Sample-OBC-A,81,67,Female,Deceased,Reported deceased by family,TEST-903439,2019,Not Contacted,No,Verified,With Us
+GOAT000255,Mapusa Test,2,255,TSTELT4695562,Clive Placename,Dattaram Placename,Placename,General,Sample-Gen-C,81,20,Male,Active,,TEST-540981,2019,Not Contacted,Yes,Verified,Neutral
+GOAT000256,Mapusa Test,2,256,TSTLKR6060818,Irfan Fakewala,Joel Fakewala,Fakewala,OBC,Sample-OBC-B,82/A,44,Male,Active,,TEST-388416,2017,Neutral,No,Verified,With Us
+GOAT000257,Mapusa Test,2,257,TSTKTW3019374,Manuel Synthson,Xavier Synthson,Synthson,OBC,Sample-OBC-A,82,77,Male,Active,,TEST-254067,2019,Neutral,Yes,Verified,Without Us
+GOAT000258,Mapusa Test,2,258,TSTTXN4065661,Dattaram Demofam,Xavier Demofam,Demofam,ST,Sample-ST-A,82,25,Male,Active,,TEST-160241,Never,Neutral,No,Verified,Neutral
+GOAT000259,Mapusa Test,2,259,TSTTBN8366934,Fatima Placewad,Irfan Placewad,Placewad,SC,Sample-SC-A,82/A,38,Female,Active,,TEST-609086,2019,Neutral,Yes,Verified,Without Us
+GOAT000260,Mapusa Test,2,260,TSTYPG0363971,Rohan Mockford,Prasad Mockford,Mockford,General,Sample-Gen-A,83,36,Male,Active,,TEST-474977,2019,High,Yes,Pending Review,With Us
+GOAT000261,Mapusa Test,2,261,TSTHDE0959732,Bindiya Placename,Prasad Placename,Placename,General,Sample-Gen-C,83,43,Female,Active,,TEST-377603,2022,Neutral,No,Pending Review,Neutral
+GOAT000262,Mapusa Test,2,262,TSTRBM9099115,Kavita Testkar,Nilesh Testkar,Testkar,SC,Sample-SC-A,83,60,Female,Active,,TEST-862851,2019,Not Contacted,No,Verified,With Us
+GOAT000263,Mapusa Test,2,263,TSTLNT7870387,Kavita Dummyji,Dattaram Dummyji,Dummyji,General,Sample-Gen-C,83/B,31,Female,Active,,TEST-270931,2019,Not Contacted,No,Verified,Neutral
+GOAT000264,Mapusa Test,2,264,TSTYYZ3465409,Deepak Fictius,Irfan Fictius,Fictius,OBC,Sample-OBC-B,84,33,Male,Active,,TEST-110574,2019,Low,No,Verified,Neutral
+GOAT000265,Mapusa Test,3,265,TSTDQY1256110,Nazia Placewad,Yusuf Placewad,Placewad,OBC,Sample-OBC-B,100,50,Female,Active,,TEST-493706,2019,Low,No,Verified,Neutral
+GOAT000266,Mapusa Test,3,266,TSTVGF7601407,Pooja Genname,Manuel Genname,Genname,ST,Sample-ST-A,100,59,Female,Active,,TEST-798157,Never,Low,No,Verified,Without Us
+GOAT000267,Mapusa Test,3,267,TSTXCR0010024,Ganesh Demofam,Deepak Demofam,Demofam,OBC,Sample-OBC-A,100,27,Male,Active,,TEST-781984,2022,High,No,Verified,With Us
+GOAT000268,Mapusa Test,3,268,TSTFJK6988084,Rohan Testkar,Milind Testkar,Testkar,SC,Sample-SC-A,100,22,Male,Active,,TEST-763633,Never,Not Contacted,No,Unreachable,Without Us
+GOAT000269,Mapusa Test,3,269,TSTZTS2477399,Sameer Exampleker,Clive Exampleker,Exampleker,General,Sample-Gen-C,101,58,Male,Active,,TEST-069368,2019,Neutral,No,Verified,Without Us
+GOAT000270,Mapusa Test,3,270,TSTCRF2760471,Reshma Dummyji,Irfan Dummyji,Dummyji,General,Sample-Gen-A,101,53,Female,Active,,TEST-365814,2022,High,No,Unreachable,With Us
+GOAT000271,Mapusa Test,3,271,TSTPWV2100797,Meera Dummyji,Sagar Dummyji,Dummyji,OBC,Sample-OBC-A,101,53,Female,Active,,TEST-637736,2022,Not Contacted,Yes,Verified,With Us
+GOAT000272,Mapusa Test,3,272,TSTDYW4461687,Loretta Fakewala,Rohan Fakewala,Fakewala,General,Sample-Gen-C,101,41,Female,Active,,TEST-562354,2019,Not Contacted,No,Verified,With Us
+GOAT000273,Mapusa Test,3,273,TSTZRW9536973,Alex Test Fictius,Milind Fictius,Fictius,OBC,Sample-OBC-A,102/1,41,Third Gender,Active,,TEST-708143,2019,Not Contacted,No,Verified,Neutral
+GOAT000274,Mapusa Test,3,274,TSTERJ8178396,Trisha Dummyji,Sandeep Dummyji,Dummyji,OBC,Sample-OBC-A,102,34,Female,Active,,TEST-544828,2019,Neutral,Yes,Verified,Without Us
+GOAT000275,Mapusa Test,3,275,TSTSVR7862631,Xavier Demofam,Aliston Demofam,Demofam,General,Sample-Gen-C,102,54,Male,Active,,TEST-246963,2022,Neutral,Yes,Verified,Without Us
+GOAT000276,Mapusa Test,3,276,TSTKSK8750858,Celia Sampleton,Rohan Sampleton,Sampleton,OBC,Sample-OBC-B,102,26,Female,Active,,TEST-213785,Never,Not Contacted,No,Pending Review,Without Us
+GOAT000277,Mapusa Test,3,277,TSTLYA3957645,Sameer Demofam,Ashwin Demofam,Demofam,OBC,Sample-OBC-A,103/B,50,Male,Active,,TEST-809535,2017,High,No,Verified,Without Us
+GOAT000278,Mapusa Test,3,278,TSTBGK9402465,Ashwini Fakewala,Sandeep Fakewala,Fakewala,OBC,Sample-OBC-A,103,45,Female,Active,,TEST-962316,2019,Not Contacted,Yes,Pending Review,Without Us
+GOAT000279,Mapusa Test,3,279,TSTJJG8203931,Sam Test Dummyji,Yusuf Dummyji,Dummyji,OBC,Sample-OBC-A,103,37,Third Gender,Active,,TEST-011506,2019,High,No,Verified,Neutral
+GOAT000280,Mapusa Test,3,280,TSTKQG6761529,Vaishali Fakewala,Xavier Fakewala,Fakewala,General,Sample-Gen-B,103,49,Female,Active,,TEST-186758,Never,High,No,Verified,With Us
+GOAT000281,Mapusa Test,3,281,TSTYDB7548945,Devika Mockford,Dattaram Mockford,Mockford,General,Sample-Gen-B,104,63,Female,Shifted,Moved to another constituency,TEST-943007,2022,Neutral,No,Verified,Neutral
+GOAT000282,Mapusa Test,3,282,TSTBWN9433192,Rutuja Dummyji,Sameer Dummyji,Dummyji,OBC,Sample-OBC-A,104,65,Female,Active,,TEST-696852,2022,Neutral,No,Pending Review,Neutral
+GOAT000283,Mapusa Test,3,283,TSTTKA4158490,Nilesh Devsurn,Nilesh Devsurn,Devsurn,General,Sample-Gen-A,104,64,Male,Inactive,Not found on verification visit,TEST-004213,Never,Not Contacted,No,Verified,Neutral
+GOAT000284,Mapusa Test,3,284,TSTDLH0699914,Yusuf Fictius,Yusuf Fictius,Fictius,OBC,Sample-OBC-A,104/2,39,Male,Active,,TEST-708712,2017,High,No,Verified,With Us
+GOAT000285,Mapusa Test,3,285,TSTLQT1212764,Irfan Genname,Irfan Genname,Genname,General,Sample-Gen-A,105/3,57,Male,Active,,TEST-450420,2017,High,No,Pending Review,With Us
+GOAT000286,Mapusa Test,3,286,TSTHRF3456322,Clive Fakewala,Deepak Fakewala,Fakewala,General,Sample-Gen-C,105,47,Male,Active,,TEST-946004,2019,Neutral,No,Verified,Without Us
+GOAT000287,Mapusa Test,3,287,TSTWHT3753623,Aliston Demofam,Aliston Demofam,Demofam,General,Sample-Gen-C,105,58,Male,Active,,TEST-933005,2017,Neutral,No,Verified,Neutral
+GOAT000288,Mapusa Test,3,288,TSTGXW9984790,Reshma Testcar,Milind Testcar,Testcar,ST,Sample-ST-A,105,32,Female,Active,,TEST-927015,Never,Neutral,No,Unreachable,Without Us
+GOAT000289,Mapusa Test,3,289,TSTEDF6874753,Sneha Demofam,Ashwin Demofam,Demofam,General,Sample-Gen-A,106/B,34,Female,Active,,TEST-173742,2022,Neutral,Yes,Pending Review,With Us
+GOAT000290,Mapusa Test,3,290,TSTQJB7574630,Carmen Sampleton,Aliston Sampleton,Sampleton,OBC,Sample-OBC-B,106,19,Female,Active,,TEST-628503,2022,Neutral,No,Pending Review,With Us
+GOAT000291,Mapusa Test,3,291,TSTTLD4448159,Sagar Demofam,Sagar Demofam,Demofam,ST,Sample-ST-A,106,51,Male,Active,,TEST-326834,2019,Not Contacted,Yes,Verified,With Us
+GOAT000292,Mapusa Test,3,292,TSTURB2016099,Deepak Exampleker,Irfan Exampleker,Exampleker,OBC,Sample-OBC-A,106,18,Male,Active,,TEST-786308,2019,High,Yes,Pending Review,With Us
+GOAT000293,Mapusa Test,3,293,TSTWDX0416283,Rajesh Sampleton,Vikram Sampleton,Sampleton,OBC,Sample-OBC-B,107,59,Male,Active,,TEST-618125,2017,Neutral,No,Pending Review,Neutral
+GOAT000294,Mapusa Test,3,294,TSTHVJ1969870,Deepak Placename,Joel Placename,Placename,General,Sample-Gen-B,107,44,Male,Active,,TEST-155616,2019,Not Contacted,Yes,Unreachable,Without Us
+GOAT000295,Mapusa Test,3,295,TSTKVJ8624455,Vikram Trialker,Vikram Trialker,Trialker,OBC,Sample-OBC-B,107,56,Male,Shifted,Moved outside Goa,TEST-913346,2017,High,No,Verified,With Us
+GOAT000296,Mapusa Test,3,296,TSTVHD8992801,Kavita Genname,Milind Genname,Genname,SC,Sample-SC-A,107,48,Female,Active,,TEST-990388,Never,Neutral,No,Pending Review,Without Us
+GOAT000297,Mapusa Test,3,297,TSTMDN9474601,Rohan Dummyji,Ganesh Dummyji,Dummyji,OBC,Sample-OBC-A,108,46,Male,Active,,TEST-120847,2017,High,Yes,Verified,With Us
+GOAT000298,Pernem Test,1,298,TSTBKV9606464,Sneha Mockford,Ganesh Mockford,Mockford,OBC,Sample-OBC-B,89,49,Female,Active,,TEST-203974,2019,Neutral,No,Verified,Without Us
+GOAT000299,Pernem Test,1,299,TSTZPP7039032,Ganesh Sampleton,Sagar Sampleton,Sampleton,General,Sample-Gen-A,89/1,40,Male,Active,,TEST-735602,2022,High,No,Verified,Without Us
+GOAT000300,Pernem Test,1,300,TSTXVR7195769,Ashwini Demofam,Sameer Demofam,Demofam,General,Sample-Gen-C,89,43,Female,Active,,TEST-214807,2022,Neutral,No,Pending Review,With Us
+GOAT000301,Pernem Test,1,301,TSTXML1205307,Yusuf Fakewala,Ganesh Fakewala,Fakewala,General,Sample-Gen-C,89,61,Male,Deceased,Reported deceased by family,TEST-007387,Never,Not Contacted,No,Unreachable,With Us
+GOAT000302,Pernem Test,1,302,TSTQRT2808213,Sushmita Testkar,Vikram Testkar,Testkar,ST,Sample-ST-B,90,24,Female,Active,,TEST-365286,2017,Neutral,Yes,Verified,Without Us
+GOAT000303,Pernem Test,1,303,TSTCLP9125970,Rajesh Trialker,Dattaram Trialker,Trialker,OBC,Sample-OBC-B,90,19,Male,Inactive,Address locked / no response,TEST-403627,2019,Not Contacted,No,Pending Review,Neutral
+GOAT000304,Pernem Test,1,304,TSTXJU1344616,Trisha Testcar,Manuel Testcar,Testcar,ST,Sample-ST-B,90/A,27,Female,Active,,TEST-856280,Never,Neutral,No,Verified,With Us
+GOAT000305,Pernem Test,1,305,TSTLVD4902945,Rohan Genname,Ashwin Genname,Genname,General,Sample-Gen-C,90/1,54,Male,Active,,TEST-819450,Never,Not Contacted,Yes,Verified,With Us
+GOAT000306,Pernem Test,1,306,TSTYMJ5142666,Manuel Testkar,Milind Testkar,Testkar,ST,Sample-ST-B,91,55,Male,Active,,TEST-438493,Never,Low,No,Unreachable,Neutral
+GOAT000307,Pernem Test,1,307,TSTWYJ7496739,Reshma Placename,Sameer Placename,Placename,General,Sample-Gen-A,91/3,51,Female,Inactive,Not found on verification visit,TEST-682751,2022,Low,No,Verified,Neutral
+GOAT000308,Pernem Test,1,308,TSTRVV5169195,Sagar Fictius,Ganesh Fictius,Fictius,OBC,Sample-OBC-A,91/A,71,Male,Active,,TEST-399291,2017,Not Contacted,No,Verified,With Us
+GOAT000309,Pernem Test,1,309,TSTKTD4632825,Celia Placename,Milind Placename,Placename,SC,Sample-SC-A,91,57,Female,Active,,TEST-650790,2022,High,Yes,Pending Review,With Us
+GOAT000310,Pernem Test,1,310,TSTCVK4624864,Nazia Testkar,Aliston Testkar,Testkar,General,Sample-Gen-A,92,54,Female,Active,,TEST-210892,2017,High,Yes,Verified,With Us
+GOAT000311,Pernem Test,1,311,TSTWCF3279249,Farheen Testkar,Ashwin Testkar,Testkar,ST,Sample-ST-A,92,86,Female,Active,,TEST-910051,2017,High,No,Verified,With Us
+GOAT000312,Pernem Test,1,312,TSTXLT8664536,Xavier Mockford,Clive Mockford,Mockford,ST,Sample-ST-A,92,28,Male,Inactive,Address locked / no response,TEST-573794,2022,Not Contacted,Yes,Verified,Without Us
+GOAT000313,Pernem Test,1,313,TSTTFP3202225,Clive Fictius,Milind Fictius,Fictius,OBC,Sample-OBC-B,92/1,36,Male,Active,,TEST-231306,2022,Neutral,No,Unreachable,Without Us
+GOAT000314,Pernem Test,1,314,TSTGRW9928489,Pooja Fakewala,Ganesh Fakewala,Fakewala,OBC,Sample-OBC-B,93/A,30,Female,Active,,TEST-411335,2017,High,Yes,Verified,Without Us
+GOAT000315,Pernem Test,1,315,TSTJQA0013641,Sameer Exampleker,Ganesh Exampleker,Exampleker,SC,Sample-SC-A,93,30,Male,Active,,TEST-364891,2022,Neutral,Yes,Unreachable,With Us
+GOAT000316,Pernem Test,1,316,TSTWXR6524427,Sandeep Testcar,Aliston Testcar,Testcar,General,Sample-Gen-A,93/1,20,Male,Active,,TEST-951315,2019,Neutral,No,Verified,Without Us
+GOAT000317,Pernem Test,1,317,TSTUNH9768119,Pooja Trialker,Sandeep Trialker,Trialker,ST,Sample-ST-A,93,48,Female,Active,,TEST-643438,2022,High,No,Verified,With Us
+GOAT000318,Pernem Test,1,318,TSTLGY0415502,Trisha Placewad,Irfan Placewad,Placewad,General,Sample-Gen-B,94,39,Female,Active,,TEST-728106,2022,High,Yes,Verified,With Us
+GOAT000319,Pernem Test,1,319,TSTCFQ7317822,Kavita Sampleton,Nilesh Sampleton,Sampleton,General,Sample-Gen-A,94,53,Female,Active,,TEST-920020,2019,Low,No,Verified,Without Us
+GOAT000320,Pernem Test,1,320,TSTAZX1703408,Ashwin Fictius,Rohan Fictius,Fictius,General,Sample-Gen-C,94,74,Male,Active,,TEST-134964,2022,High,No,Verified,With Us
+GOAT000321,Pernem Test,1,321,TSTNRW8425614,Nilesh Exampleker,Joel Exampleker,Exampleker,OBC,Sample-OBC-A,94/1,56,Male,Active,,TEST-624833,2017,Not Contacted,Yes,Unreachable,Without Us
+GOAT000322,Pernem Test,1,322,TSTQYG1578175,Rohan Sampleton,Milind Sampleton,Sampleton,SC,Sample-SC-A,95/2,36,Male,Active,,TEST-981933,Never,Not Contacted,No,Verified,Without Us
+GOAT000323,Pernem Test,1,323,TSTHLR0232867,Rohan Devsurn,Vikram Devsurn,Devsurn,OBC,Sample-OBC-A,95,39,Male,Active,,TEST-700250,2022,Neutral,Yes,Verified,Without Us
+GOAT000324,Pernem Test,1,324,TSTVDU2413294,Manuel Mockford,Milind Mockford,Mockford,ST,Sample-ST-B,95,32,Male,Active,,TEST-895148,2022,Neutral,Yes,Pending Review,Without Us
+GOAT000325,Pernem Test,1,325,TSTHFN1552734,Reshma Demofam,Clive Demofam,Demofam,OBC,Sample-OBC-B,95,40,Female,Active,,TEST-059476,Never,Not Contacted,Yes,Pending Review,Without Us
+GOAT000326,Pernem Test,1,326,TSTNPZ1861679,Sushmita Exampleker,Aliston Exampleker,Exampleker,General,Sample-Gen-B,96,56,Female,Active,,TEST-815577,2017,Low,No,Verified,Neutral
+GOAT000327,Pernem Test,1,327,TSTQLR1101725,Rajesh Testcar,Vikram Testcar,Testcar,OBC,Sample-OBC-A,96,38,Male,Active,,TEST-241282,2022,Neutral,No,Verified,Neutral
+GOAT000328,Pernem Test,1,328,TSTRRL9318401,Nilesh Testkar,Sameer Testkar,Testkar,ST,Sample-ST-B,96,39,Male,Active,,TEST-121350,Never,Neutral,No,Pending Review,Neutral
+GOAT000329,Pernem Test,1,329,TSTETN6265558,Clive Mockford,Clive Mockford,Mockford,General,Sample-Gen-C,96,34,Male,Active,,TEST-908496,2017,Neutral,Yes,Verified,Neutral
+GOAT000330,Pernem Test,1,330,TSTATL3601141,Meera Placename,Sameer Placename,Placename,OBC,Sample-OBC-B,97,28,Female,Active,,TEST-739902,2019,High,No,Verified,Neutral
+GOAT000331,Pernem Test,2,331,TSTBET9648543,Dattaram Testkar,Nilesh Testkar,Testkar,General,Sample-Gen-C,101,33,Male,Active,,TEST-288345,2022,Low,No,Verified,Without Us
+GOAT000332,Pernem Test,2,332,TSTSBW9058953,Rajesh Devsurn,Ganesh Devsurn,Devsurn,OBC,Sample-OBC-A,101,47,Male,Active,,TEST-632992,2022,Neutral,Yes,Verified,With Us
+GOAT000333,Pernem Test,2,333,TSTXSU0995605,Xavier Synthson,Sagar Synthson,Synthson,OBC,Sample-OBC-A,101,29,Male,Inactive,Not found on verification visit,TEST-968209,2017,High,No,Verified,With Us
+GOAT000334,Pernem Test,2,334,TSTAMK3175116,Aliston Devsurn,Clive Devsurn,Devsurn,General,Sample-Gen-B,101,39,Male,Active,,TEST-071636,2022,High,No,Verified,Without Us
+GOAT000335,Pernem Test,2,335,TSTRFH6410254,Aliston Sampleton,Joel Sampleton,Sampleton,General,Sample-Gen-A,102,33,Male,Deceased,Reported deceased by family,TEST-801103,2019,Not Contacted,No,Verified,With Us
+GOAT000336,Pernem Test,2,336,TSTFTF3819664,Meera Devsurn,Nilesh Devsurn,Devsurn,ST,Sample-ST-B,102,58,Female,Active,,TEST-762219,Never,High,Yes,Verified,With Us
+GOAT000337,Pernem Test,2,337,TSTUYX7382720,Sagar Fakewala,Irfan Fakewala,Fakewala,General,Sample-Gen-A,102,24,Male,Active,,TEST-236560,2022,Neutral,No,Verified,Neutral
+GOAT000338,Pernem Test,2,338,TSTGZU2502226,Fatima Placewad,Sameer Placewad,Placewad,OBC,Sample-OBC-B,102,63,Female,Active,,TEST-492926,Never,High,No,Verified,Neutral
+GOAT000339,Pernem Test,2,339,TSTLGU2421862,Prasad Exampleker,Sagar Exampleker,Exampleker,ST,Sample-ST-B,103/A,42,Male,Shifted,Moved outside Goa,TEST-450859,2019,Low,No,Verified,Neutral
+GOAT000340,Pernem Test,2,340,TSTHJV4681373,Sushmita Fakewala,Prasad Fakewala,Fakewala,General,Sample-Gen-C,103,29,Female,Active,,TEST-630452,2022,Neutral,No,Verified,With Us
+GOAT000341,Pernem Test,2,341,TSTRYZ9596751,Nilesh Fakewala,Rohan Fakewala,Fakewala,General,Sample-Gen-A,103,27,Male,Active,,TEST-935617,2017,Not Contacted,No,Pending Review,Neutral
+GOAT000342,Pernem Test,2,342,TSTJNX6644581,Celia Genname,Dattaram Genname,Genname,General,Sample-Gen-A,103,59,Female,Active,,TEST-712783,2017,Neutral,No,Pending Review,Without Us
+GOAT000343,Pernem Test,2,343,TSTYTD0469189,Milind Testkar,Vikram Testkar,Testkar,OBC,Sample-OBC-B,104/2,26,Male,Active,,TEST-880125,2019,Low,No,Verified,With Us
+GOAT000344,Pernem Test,2,344,TSTTQV5105643,Sandeep Sampleton,Nilesh Sampleton,Sampleton,General,Sample-Gen-B,104/A,54,Male,Active,,TEST-674777,Never,Not Contacted,Yes,Pending Review,With Us
+GOAT000345,Pernem Test,2,345,TSTFNP6021248,Sameer Sampleton,Nilesh Sampleton,Sampleton,OBC,Sample-OBC-A,104,53,Male,Active,,TEST-311879,Never,Neutral,Yes,Unreachable,Neutral
+GOAT000346,Pernem Test,2,346,TSTEYP7582178,Reshma Synthson,Joel Synthson,Synthson,OBC,Sample-OBC-A,104,22,Female,Active,,TEST-957080,2022,Low,No,Verified,Without Us
+GOAT000347,Pernem Test,2,347,TSTHWR8060139,Vikram Fictius,Sameer Fictius,Fictius,ST,Sample-ST-A,105,58,Male,Active,,TEST-739497,2022,Neutral,No,Verified,Neutral
+GOAT000348,Pernem Test,2,348,TSTRFJ5988864,Deepak Dummyji,Xavier Dummyji,Dummyji,General,Sample-Gen-A,105,46,Male,Active,,TEST-467066,2022,High,No,Verified,Neutral
+GOAT000349,Pernem Test,2,349,TSTWQS0228453,Vaishali Placename,Joel Placename,Placename,General,Sample-Gen-B,105,42,Female,Active,,TEST-633188,2017,High,No,Verified,With Us
+GOAT000350,Pernem Test,2,350,TSTHQA7807975,Kavita Mockford,Sagar Mockford,Mockford,ST,Sample-ST-B,105,38,Female,Active,,TEST-512696,2019,Neutral,No,Verified,With Us
+GOAT000351,Pernem Test,2,351,TSTMDH2722176,Manuel Demofam,Sandeep Demofam,Demofam,OBC,Sample-OBC-A,106,27,Male,Active,,TEST-900913,2019,Low,Yes,Pending Review,Neutral
+GOAT000352,Pernem Test,2,352,TSTGEG6420954,Rajesh Placename,Rajesh Placename,Placename,OBC,Sample-OBC-B,106,23,Male,Active,,TEST-163350,Never,High,No,Verified,With Us
+GOAT000353,Pernem Test,2,353,TSTEWM2164752,Rohan Devsurn,Irfan Devsurn,Devsurn,ST,Sample-ST-A,106,44,Male,Active,,TEST-563890,Never,Neutral,No,Verified,With Us
+GOAT000354,Pernem Test,2,354,TSTWZB1637171,Prasad Exampleker,Vikram Exampleker,Exampleker,General,Sample-Gen-C,106,51,Male,Active,,TEST-536375,Never,Not Contacted,No,Unreachable,With Us
+GOAT000355,Pernem Test,2,355,TSTDGS8936423,Ganesh Devsurn,Deepak Devsurn,Devsurn,OBC,Sample-OBC-B,107,33,Male,Active,,TEST-782385,2017,Neutral,No,Unreachable,Neutral
+GOAT000356,Pernem Test,2,356,TSTPFR9288536,Carmen Genname,Xavier Genname,Genname,General,Sample-Gen-B,107/A,32,Female,Active,,TEST-530413,2022,High,No,Verified,With Us
+GOAT000357,Pernem Test,2,357,TSTFFY6140091,Trisha Placename,Milind Placename,Placename,General,Sample-Gen-C,107,27,Female,Active,,TEST-976920,2017,Neutral,No,Verified,Neutral
+GOAT000358,Pernem Test,2,358,TSTMUS5430346,Nilesh Genname,Sameer Genname,Genname,General,Sample-Gen-B,107,41,Male,Active,,TEST-998785,2019,Neutral,No,Verified,With Us
+GOAT000359,Pernem Test,2,359,TSTGMB6269889,Trisha Mockford,Yusuf Mockford,Mockford,General,Sample-Gen-C,108,81,Female,Active,,TEST-032960,2017,Low,No,Verified,Without Us
+GOAT000360,Pernem Test,2,360,TSTWGW6736881,Bindiya Dummyji,Sandeep Dummyji,Dummyji,ST,Sample-ST-A,108,44,Female,Active,,TEST-081473,2019,Not Contacted,No,Pending Review,With Us
+GOAT000361,Pernem Test,2,361,TSTYHP1480909,Rohan Testkar,Irfan Testkar,Testkar,OBC,Sample-OBC-A,108,24,Male,Active,,TEST-066468,Never,High,Yes,Verified,Neutral
+GOAT000362,Pernem Test,2,362,TSTWGE9240337,Rohan Placewad,Deepak Placewad,Placewad,SC,Sample-SC-A,108/B,52,Male,Active,,TEST-332254,2019,Low,No,Pending Review,With Us
+GOAT000363,Pernem Test,2,363,TSTRED5335076,Carmen Testcar,Milind Testcar,Testcar,OBC,Sample-OBC-A,109,88,Female,Active,,TEST-072401,2017,Neutral,No,Verified,Neutral
+GOAT000364,Pernem Test,3,364,TSTQMK0929914,Prasad Testkar,Sameer Testkar,Testkar,General,Sample-Gen-B,216,32,Male,Active,,TEST-567427,Never,Not Contacted,Yes,Verified,Neutral
+GOAT000365,Pernem Test,3,365,TSTADX3022026,Carmen Genname,Deepak Genname,Genname,ST,Sample-ST-A,216,93,Female,Active,,TEST-937841,2022,Not Contacted,No,Verified,With Us
+GOAT000366,Pernem Test,3,366,TSTSWQ5369081,Yusuf Placename,Xavier Placename,Placename,OBC,Sample-OBC-B,216,52,Male,Active,,TEST-339332,2022,Not Contacted,Yes,Verified,Neutral
+GOAT000367,Pernem Test,3,367,TSTGYE3518376,Sneha Fakewala,Ashwin Fakewala,Fakewala,SC,Sample-SC-A,216,47,Female,Active,,TEST-311364,2017,Neutral,No,Pending Review,With Us
+GOAT000368,Pernem Test,3,368,TSTTWZ1147800,Vikram Fakewala,Clive Fakewala,Fakewala,OBC,Sample-OBC-B,217,23,Male,Active,,TEST-718957,2017,Neutral,No,Pending Review,Without Us
+GOAT000369,Pernem Test,3,369,TSTPEJ0365307,Clive Exampleker,Ashwin Exampleker,Exampleker,SC,Sample-SC-A,217,42,Male,Active,,TEST-862328,2022,Neutral,Yes,Verified,Neutral
+GOAT000370,Pernem Test,3,370,TSTZBY7409268,Vikram Testkar,Xavier Testkar,Testkar,OBC,Sample-OBC-B,217,32,Male,Active,,TEST-319683,2017,High,No,Verified,Neutral
+GOAT000371,Pernem Test,3,371,TSTKAK1259320,Manuel Fakewala,Sagar Fakewala,Fakewala,ST,Sample-ST-A,217,45,Male,Active,,TEST-266962,2019,Neutral,No,Verified,Neutral
+GOAT000372,Pernem Test,3,372,TSTKRP0490753,Ashwin Exampleker,Dattaram Exampleker,Exampleker,OBC,Sample-OBC-B,218,42,Male,Active,,TEST-184513,Never,Neutral,No,Verified,Neutral
+GOAT000373,Pernem Test,3,373,TSTKFC2879953,Vikram Fakewala,Milind Fakewala,Fakewala,General,Sample-Gen-B,218,51,Male,Active,,TEST-935391,Never,Low,Yes,Unreachable,Without Us
+GOAT000374,Pernem Test,3,374,TSTJME9369466,Yusuf Testkar,Sameer Testkar,Testkar,OBC,Sample-OBC-B,218,43,Male,Active,,TEST-849125,2017,Not Contacted,Yes,Verified,Without Us
+GOAT000375,Pernem Test,3,375,TSTEYY3282426,Kiran Test Testcar,Prasad Testcar,Testcar,OBC,Sample-OBC-A,218,52,Third Gender,Shifted,Moved to another constituency,TEST-588138,Never,Low,No,Pending Review,With Us
+GOAT000376,Pernem Test,3,376,TSTYXN7697480,Celia Testkar,Sameer Testkar,Testkar,ST,Sample-ST-B,219,67,Female,Active,,TEST-645437,2022,High,No,Pending Review,Neutral
+GOAT000377,Pernem Test,3,377,TSTRBX4222476,Fatima Trialker,Irfan Trialker,Trialker,SC,Sample-SC-A,219/1,36,Female,Active,,TEST-439720,2017,Low,No,Verified,Neutral
+GOAT000378,Pernem Test,3,378,TSTGFW5103585,Anjali Genname,Nilesh Genname,Genname,General,Sample-Gen-B,219,49,Female,Active,,TEST-618168,Never,Neutral,No,Unreachable,Without Us
+GOAT000379,Pernem Test,3,379,TSTUUR3499887,Anjali Fakewala,Clive Fakewala,Fakewala,General,Sample-Gen-B,219,42,Female,Active,,TEST-093322,Never,High,No,Verified,With Us
+GOAT000380,Pernem Test,3,380,TSTWFT1922779,Aliston Mockford,Sameer Mockford,Mockford,ST,Sample-ST-A,220,33,Male,Active,,TEST-452719,2022,Not Contacted,No,Verified,Without Us
+GOAT000381,Pernem Test,3,381,TSTALX7465679,Manuel Sampleton,Joel Sampleton,Sampleton,OBC,Sample-OBC-B,220,43,Male,Active,,TEST-440552,2022,High,Yes,Verified,Without Us
+GOAT000382,Pernem Test,3,382,TSTNME7608368,Deepak Trialker,Clive Trialker,Trialker,OBC,Sample-OBC-B,220,84,Male,Active,,TEST-617108,2017,Neutral,Yes,Verified,With Us
+GOAT000383,Pernem Test,3,383,TSTZRU7294831,Nilesh Genname,Nilesh Genname,Genname,General,Sample-Gen-C,220,39,Male,Active,,TEST-778619,2019,Neutral,No,Verified,Neutral
+GOAT000384,Pernem Test,3,384,TSTHUH5125812,Sushmita Fictius,Ganesh Fictius,Fictius,OBC,Sample-OBC-B,221/2,21,Female,Active,,TEST-072723,2017,Not Contacted,No,Verified,Neutral
+GOAT000385,Pernem Test,3,385,TSTZTV8555435,Bindiya Testcar,Irfan Testcar,Testcar,OBC,Sample-OBC-B,221,34,Female,Active,,TEST-542480,2017,Low,No,Verified,Without Us
+GOAT000386,Pernem Test,3,386,TSTYDR4878093,Sneha Demofam,Rajesh Demofam,Demofam,ST,Sample-ST-B,221,86,Female,Active,,TEST-231926,Never,High,No,Unreachable,Without Us
+GOAT000387,Pernem Test,3,387,TSTVMX9131547,Priya Placewad,Sandeep Placewad,Placewad,OBC,Sample-OBC-B,221,46,Female,Shifted,Moved to another constituency,TEST-546106,2022,Neutral,No,Unreachable,Without Us
+GOAT000388,Pernem Test,3,388,TSTTPE1315901,Loretta Fakewala,Nilesh Fakewala,Fakewala,General,Sample-Gen-B,222,19,Female,Active,,TEST-562898,2017,Low,No,Verified,With Us
+GOAT000389,Pernem Test,3,389,TSTBLE7519555,Meera Testkar,Manuel Testkar,Testkar,General,Sample-Gen-A,222,39,Female,Inactive,Address locked / no response,TEST-190882,Never,High,Yes,Verified,With Us
+GOAT000390,Pernem Test,3,390,TSTWLW3906349,Devika Trialker,Prasad Trialker,Trialker,OBC,Sample-OBC-A,222,100,Female,Active,,TEST-084839,2022,Not Contacted,Yes,Verified,Without Us
+GOAT000391,Pernem Test,3,391,TSTYZT8181143,Vikram Exampleker,Joel Exampleker,Exampleker,General,Sample-Gen-A,222/2,19,Male,Active,,TEST-863411,2019,Low,No,Unreachable,Neutral
+GOAT000392,Pernem Test,3,392,TSTMZW5166349,Prasad Testcar,Rohan Testcar,Testcar,General,Sample-Gen-B,223/2,24,Male,Active,,TEST-108091,2019,Not Contacted,Yes,Verified,Neutral
+GOAT000393,Pernem Test,3,393,TSTTMQ5928331,Ashwin Testkar,Sameer Testkar,Testkar,OBC,Sample-OBC-A,223/B,22,Male,Active,,TEST-262273,Never,Low,No,Pending Review,With Us
+GOAT000394,Pernem Test,3,394,TSTFQP1279382,Loretta Testkar,Aliston Testkar,Testkar,SC,Sample-SC-A,223/B,23,Female,Active,,TEST-436854,Never,High,No,Verified,With Us
+GOAT000395,Pernem Test,3,395,TSTPYZ9188516,Reshma Testkar,Prasad Testkar,Testkar,SC,Sample-SC-A,223,20,Female,Active,,TEST-817134,Never,High,No,Verified,Neutral
+GOAT000396,Pernem Test,3,396,TSTNYL2094354,Celia Fakewala,Vikram Fakewala,Fakewala,OBC,Sample-OBC-A,224,60,Female,Active,,TEST-668297,2022,Neutral,No,Verified,With Us
+GOAT000397,Valpoi Test,1,397,TSTRKE8092817,Sagar Dummyji,Sandeep Dummyji,Dummyji,OBC,Sample-OBC-A,154,74,Male,Active,,TEST-878927,Never,High,No,Verified,Neutral
+GOAT000398,Valpoi Test,1,398,TSTXYA8264178,Sagar Placewad,Prasad Placewad,Placewad,General,Sample-Gen-A,154/3,43,Male,Active,,TEST-561877,2022,Neutral,No,Verified,Without Us
+GOAT000399,Valpoi Test,1,399,TSTLWZ0182456,Pooja Dummyji,Ashwin Dummyji,Dummyji,ST,Sample-ST-B,154,32,Female,Shifted,Moved outside Goa,TEST-827225,2022,High,Yes,Pending Review,With Us
+GOAT000400,Valpoi Test,1,400,TSTTAR4480387,Rutuja Fakewala,Milind Fakewala,Fakewala,OBC,Sample-OBC-B,154,18,Female,Active,,TEST-925768,2022,Low,No,Unreachable,Without Us
+GOAT000401,Valpoi Test,1,401,TSTDPW6777140,Deepak Testcar,Prasad Testcar,Testcar,General,Sample-Gen-B,155,62,Male,Active,,TEST-273667,2019,Neutral,No,Verified,With Us
+GOAT000402,Valpoi Test,1,402,TSTZHC5975753,Meera Trialker,Nilesh Trialker,Trialker,General,Sample-Gen-C,155,21,Female,Active,,TEST-273887,2019,Not Contacted,No,Verified,With Us
+GOAT000403,Valpoi Test,1,403,TSTDZA2628481,Ashwin Synthson,Irfan Synthson,Synthson,ST,Sample-ST-A,155,53,Male,Active,,TEST-693282,2017,High,Yes,Unreachable,Without Us
+GOAT000404,Valpoi Test,1,404,TSTJYD8925197,Bindiya Exampleker,Dattaram Exampleker,Exampleker,OBC,Sample-OBC-A,155,43,Female,Active,,TEST-823993,2017,Low,No,Verified,Without Us
+GOAT000405,Valpoi Test,1,405,TSTMSB3922805,Ashwin Sampleton,Yusuf Sampleton,Sampleton,SC,Sample-SC-A,156,44,Male,Active,,TEST-090468,Never,Neutral,No,Pending Review,With Us
+GOAT000406,Valpoi Test,1,406,TSTBBK1197980,Irfan Sampleton,Dattaram Sampleton,Sampleton,General,Sample-Gen-C,156,50,Male,Active,,TEST-890757,2017,High,No,Pending Review,Without Us
+GOAT000407,Valpoi Test,1,407,TSTFZR3750690,Sameer Mockford,Milind Mockford,Mockford,SC,Sample-SC-A,156,61,Male,Active,,TEST-378414,2017,High,No,Verified,Neutral
+GOAT000408,Valpoi Test,1,408,TSTPXS8118005,Celia Testcar,Rohan Testcar,Testcar,General,Sample-Gen-B,156,22,Female,Active,,TEST-123895,Never,High,No,Unreachable,Neutral
+GOAT000409,Valpoi Test,1,409,TSTPJJ2814399,Vaishali Synthson,Nilesh Synthson,Synthson,General,Sample-Gen-C,157/A,33,Female,Active,,TEST-995341,2017,Not Contacted,No,Unreachable,Without Us
+GOAT000410,Valpoi Test,1,410,TSTKMM3434726,Farheen Placename,Clive Placename,Placename,General,Sample-Gen-C,157,33,Female,Active,,TEST-217264,2019,Not Contacted,Yes,Pending Review,Neutral
+GOAT000411,Valpoi Test,1,411,TSTEJS9098702,Rajesh Fictius,Milind Fictius,Fictius,SC,Sample-SC-A,157,45,Male,Active,,TEST-908875,2017,Neutral,Yes,Verified,Neutral
+GOAT000412,Valpoi Test,1,412,TSTPWR2872644,Irfan Sampleton,Sameer Sampleton,Sampleton,ST,Sample-ST-A,157,70,Male,Deceased,Reported deceased by family,TEST-012684,Never,Neutral,Yes,Unreachable,Neutral
+GOAT000413,Valpoi Test,1,413,TSTSGG8273820,Bindiya Fictius,Ashwin Fictius,Fictius,General,Sample-Gen-C,158/B,42,Female,Active,,TEST-051797,Never,High,No,Verified,With Us
+GOAT000414,Valpoi Test,1,414,TSTTBA1821490,Fatima Devsurn,Xavier Devsurn,Devsurn,General,Sample-Gen-A,158/A,21,Female,Active,,TEST-476597,2019,Neutral,No,Unreachable,Neutral
+GOAT000415,Valpoi Test,1,415,TSTTTH0960003,Meera Demofam,Manuel Demofam,Demofam,General,Sample-Gen-C,158/B,42,Female,Active,,TEST-531050,2019,Low,No,Pending Review,Neutral
+GOAT000416,Valpoi Test,1,416,TSTLYD5316199,Fatima Fakewala,Sandeep Fakewala,Fakewala,General,Sample-Gen-C,158,62,Female,Active,,TEST-476639,Never,Low,No,Verified,Without Us
+GOAT000417,Valpoi Test,1,417,TSTDNF7597734,Nilesh Demofam,Aliston Demofam,Demofam,OBC,Sample-OBC-A,159,79,Male,Active,,TEST-449436,Never,Neutral,No,Pending Review,Neutral
+GOAT000418,Valpoi Test,1,418,TSTAEP1967658,Nilesh Sampleton,Irfan Sampleton,Sampleton,General,Sample-Gen-A,159,42,Male,Active,,TEST-386949,2019,High,Yes,Verified,With Us
+GOAT000419,Valpoi Test,1,419,TSTHBQ3943138,Vikram Placewad,Xavier Placewad,Placewad,General,Sample-Gen-C,159,35,Male,Active,,TEST-309379,2022,High,Yes,Pending Review,With Us
+GOAT000420,Valpoi Test,1,420,TSTUQZ3454046,Sameer Genname,Ashwin Genname,Genname,OBC,Sample-OBC-B,159,49,Male,Inactive,Not found on verification visit,TEST-900844,2019,Low,No,Verified,Without Us
+GOAT000421,Valpoi Test,1,421,TSTJGN9903167,Yusuf Placename,Deepak Placename,Placename,General,Sample-Gen-B,160/B,47,Male,Shifted,Moved outside Goa,TEST-394659,2022,Neutral,Yes,Unreachable,With Us
+GOAT000422,Valpoi Test,1,422,TSTKJN9471321,Sagar Dummyji,Dattaram Dummyji,Dummyji,OBC,Sample-OBC-B,160,47,Male,Inactive,Not found on verification visit,TEST-314362,2022,Low,Yes,Verified,With Us
+GOAT000423,Valpoi Test,1,423,TSTVWQ1684871,Rajesh Placewad,Prasad Placewad,Placewad,ST,Sample-ST-A,160,19,Male,Active,,TEST-187800,2022,High,Yes,Pending Review,Neutral
+GOAT000424,Valpoi Test,1,424,TSTSWB1011159,Rajesh Demofam,Rajesh Demofam,Demofam,SC,Sample-SC-A,160,24,Male,Active,,TEST-419612,2019,Neutral,No,Pending Review,Neutral
+GOAT000425,Valpoi Test,1,425,TSTUBB3768077,Deepak Exampleker,Prasad Exampleker,Exampleker,SC,Sample-SC-A,161,34,Male,Active,,TEST-875692,2017,Neutral,Yes,Pending Review,With Us
+GOAT000426,Valpoi Test,1,426,TSTJMM9894841,Milind Placewad,Yusuf Placewad,Placewad,OBC,Sample-OBC-A,161,50,Male,Active,,TEST-739150,2017,Neutral,No,Verified,Without Us
+GOAT000427,Valpoi Test,1,427,TSTDVW2164484,Vikram Placewad,Prasad Placewad,Placewad,OBC,Sample-OBC-A,161,35,Male,Active,,TEST-204214,2019,High,No,Verified,Without Us
+GOAT000428,Valpoi Test,1,428,TSTJJS1540329,Prasad Dummyji,Xavier Dummyji,Dummyji,OBC,Sample-OBC-A,161,32,Male,Active,,TEST-336655,2019,Not Contacted,No,Unreachable,Neutral
+GOAT000429,Valpoi Test,1,429,TSTKDH5499703,Bindiya Placewad,Sagar Placewad,Placewad,OBC,Sample-OBC-B,162,47,Female,Active,,TEST-825838,2019,Low,Yes,Pending Review,With Us
+GOAT000430,Valpoi Test,2,430,TSTQCT7172748,Aliston Devsurn,Joel Devsurn,Devsurn,General,Sample-Gen-A,74,34,Male,Active,,TEST-965869,Never,Not Contacted,Yes,Verified,Neutral
+GOAT000431,Valpoi Test,2,431,TSTDYC8533756,Rohan Testcar,Ganesh Testcar,Testcar,General,Sample-Gen-B,74,57,Male,Active,,TEST-122741,2017,Low,No,Verified,Without Us
+GOAT000432,Valpoi Test,2,432,TSTKUM5563188,Aliston Testkar,Nilesh Testkar,Testkar,General,Sample-Gen-C,74/B,22,Male,Active,,TEST-592793,2022,High,No,Verified,With Us
+GOAT000433,Valpoi Test,2,433,TSTRKN2074020,Nazia Sampleton,Joel Sampleton,Sampleton,General,Sample-Gen-C,74,45,Female,Active,,TEST-799133,2019,High,Yes,Verified,Neutral
+GOAT000434,Valpoi Test,2,434,TSTGCG0665410,Rajesh Fakewala,Yusuf Fakewala,Fakewala,OBC,Sample-OBC-A,75,37,Male,Inactive,Address locked / no response,TEST-512633,2017,Neutral,No,Pending Review,Neutral
+GOAT000435,Valpoi Test,2,435,TSTEJM7743794,Trisha Placewad,Milind Placewad,Placewad,SC,Sample-SC-A,75,58,Female,Active,,TEST-582532,2019,Neutral,No,Pending Review,Without Us
+GOAT000436,Valpoi Test,2,436,TSTTJG6201149,Meera Placename,Ashwin Placename,Placename,General,Sample-Gen-A,75/A,64,Female,Shifted,Moved to another constituency,TEST-790369,Never,Neutral,No,Unreachable,Neutral
+GOAT000437,Valpoi Test,2,437,TSTLME0869877,Rohan Synthson,Xavier Synthson,Synthson,General,Sample-Gen-A,75,19,Male,Inactive,Address locked / no response,TEST-062330,Never,Neutral,Yes,Verified,Without Us
+GOAT000438,Valpoi Test,2,438,TSTXTN3645397,Trisha Sampleton,Dattaram Sampleton,Sampleton,ST,Sample-ST-A,76,71,Female,Active,,TEST-203853,2022,Low,Yes,Verified,Without Us
+GOAT000439,Valpoi Test,2,439,TSTRTW5978388,Rutuja Mockford,Yusuf Mockford,Mockford,ST,Sample-ST-A,76,47,Female,Active,,TEST-839913,2019,Neutral,No,Verified,With Us
+GOAT000440,Valpoi Test,2,440,TSTCRL8810751,Farheen Testcar,Sagar Testcar,Testcar,ST,Sample-ST-A,76,60,Female,Active,,TEST-582347,Never,Neutral,Yes,Verified,With Us
+GOAT000441,Valpoi Test,2,441,TSTYRA5333696,Meera Placewad,Irfan Placewad,Placewad,General,Sample-Gen-A,76,36,Female,Active,,TEST-286041,2022,High,No,Verified,Neutral
+GOAT000442,Valpoi Test,2,442,TSTCGC2860336,Bindiya Trialker,Yusuf Trialker,Trialker,General,Sample-Gen-C,77,41,Female,Active,,TEST-969397,2017,Low,No,Verified,Without Us
+GOAT000443,Valpoi Test,2,443,TSTQSM9212311,Sushmita Sampleton,Ashwin Sampleton,Sampleton,OBC,Sample-OBC-A,77,54,Female,Active,,TEST-463960,2019,High,No,Verified,Without Us
+GOAT000444,Valpoi Test,2,444,TSTQAM7478354,Rohan Mockford,Deepak Mockford,Mockford,SC,Sample-SC-A,77,28,Male,Active,,TEST-891119,Never,Neutral,Yes,Verified,With Us
+GOAT000445,Valpoi Test,2,445,TSTMZR5102373,Pooja Placename,Rajesh Placename,Placename,General,Sample-Gen-C,77,41,Female,Active,,TEST-011655,2019,High,No,Verified,With Us
+GOAT000446,Valpoi Test,2,446,TSTWBS8174901,Clive Testkar,Sagar Testkar,Testkar,OBC,Sample-OBC-A,78,27,Male,Active,,TEST-642156,2019,Not Contacted,No,Verified,Without Us
+GOAT000447,Valpoi Test,2,447,TSTUDQ2740008,Meera Exampleker,Sagar Exampleker,Exampleker,OBC,Sample-OBC-B,78,20,Female,Active,,TEST-716786,2019,Neutral,Yes,Verified,With Us
+GOAT000448,Valpoi Test,2,448,TSTUDJ6956069,Irfan Fictius,Dattaram Fictius,Fictius,OBC,Sample-OBC-B,78,33,Male,Inactive,Address locked / no response,TEST-785565,Never,Neutral,No,Verified,Neutral
+GOAT000449,Valpoi Test,2,449,TSTEST5245172,Prasad Synthson,Joel Synthson,Synthson,OBC,Sample-OBC-B,78,81,Male,Active,,TEST-616786,Never,Neutral,Yes,Verified,Without Us
+GOAT000450,Valpoi Test,2,450,TSTYYL9525104,Priya Demofam,Xavier Demofam,Demofam,OBC,Sample-OBC-B,79,39,Female,Active,,TEST-298901,2022,High,No,Verified,With Us
+GOAT000451,Valpoi Test,2,451,TSTJQG4265258,Irfan Trialker,Sameer Trialker,Trialker,General,Sample-Gen-A,79/A,35,Male,Active,,TEST-962850,2022,High,Yes,Verified,Neutral
+GOAT000452,Valpoi Test,2,452,TSTFCF3553210,Joel Demofam,Irfan Demofam,Demofam,General,Sample-Gen-C,79/3,19,Male,Shifted,Moved outside Goa,TEST-082411,2022,Not Contacted,No,Verified,Without Us
+GOAT000453,Valpoi Test,2,453,TSTSQS3723422,Loretta Exampleker,Ashwin Exampleker,Exampleker,SC,Sample-SC-A,79,39,Female,Active,,TEST-346863,2017,Not Contacted,Yes,Verified,Neutral
+GOAT000454,Valpoi Test,2,454,TSTJZM1865889,Rohan Testkar,Milind Testkar,Testkar,General,Sample-Gen-C,80,23,Male,Active,,TEST-479022,2022,Neutral,No,Pending Review,Neutral
+GOAT000455,Valpoi Test,2,455,TSTCBR7991598,Deepak Placename,Ashwin Placename,Placename,OBC,Sample-OBC-A,80,33,Male,Active,,TEST-292352,Never,High,Yes,Pending Review,Without Us
+GOAT000456,Valpoi Test,2,456,TSTNBD0118852,Rajesh Placename,Sameer Placename,Placename,General,Sample-Gen-A,80,42,Male,Active,,TEST-208750,2019,High,Yes,Verified,Neutral
+GOAT000457,Valpoi Test,2,457,TSTUPW4291810,Joel Demofam,Ashwin Demofam,Demofam,SC,Sample-SC-A,80/2,79,Male,Active,,TEST-578465,Never,Low,Yes,Unreachable,With Us
+GOAT000458,Valpoi Test,2,458,TSTDXX2373219,Reshma Fakewala,Ganesh Fakewala,Fakewala,OBC,Sample-OBC-B,81,40,Female,Active,,TEST-457173,2019,Neutral,Yes,Verified,With Us
+GOAT000459,Valpoi Test,2,459,TSTTPB5634363,Reshma Fictius,Yusuf Fictius,Fictius,General,Sample-Gen-B,81/1,71,Female,Active,,TEST-033501,Never,High,No,Verified,With Us
+GOAT000460,Valpoi Test,2,460,TSTDXC3303915,Farheen Placename,Dattaram Placename,Placename,SC,Sample-SC-A,81,55,Female,Active,,TEST-936472,2019,Not Contacted,No,Pending Review,Neutral
+GOAT000461,Valpoi Test,2,461,TSTXQZ8925883,Sandeep Fakewala,Sagar Fakewala,Fakewala,ST,Sample-ST-A,81/A,18,Male,Active,,TEST-499404,2019,Not Contacted,No,Verified,With Us
+GOAT000462,Valpoi Test,2,462,TSTWFY4105374,Farheen Genname,Sagar Genname,Genname,ST,Sample-ST-A,82,25,Female,Active,,TEST-058285,Never,Neutral,No,Verified,Neutral
+GOAT000463,Valpoi Test,3,463,TSTLFF8355810,Pooja Placewad,Prasad Placewad,Placewad,ST,Sample-ST-A,84/2,41,Female,Shifted,Moved outside Goa,TEST-349932,2022,Not Contacted,No,Verified,With Us
+GOAT000464,Valpoi Test,3,464,TSTQVE1391565,Rajesh Synthson,Vikram Synthson,Synthson,ST,Sample-ST-A,84/1,35,Male,Active,,TEST-083059,2022,Low,No,Verified,Without Us
+GOAT000465,Valpoi Test,3,465,TSTSKV2933211,Ashwin Exampleker,Sagar Exampleker,Exampleker,General,Sample-Gen-C,84,42,Male,Active,,TEST-668352,2017,Neutral,Yes,Verified,Neutral
+GOAT000466,Valpoi Test,3,466,TSTXRJ3308838,Sameer Devsurn,Vikram Devsurn,Devsurn,General,Sample-Gen-A,84,30,Male,Active,,TEST-966737,2022,Neutral,No,Unreachable,Neutral
+GOAT000467,Valpoi Test,3,467,TSTMGE1003363,Priya Devsurn,Vikram Devsurn,Devsurn,ST,Sample-ST-B,85,54,Female,Active,,TEST-083015,Never,Not Contacted,Yes,Pending Review,With Us
+GOAT000468,Valpoi Test,3,468,TSTHKR7489962,Trisha Sampleton,Vikram Sampleton,Sampleton,General,Sample-Gen-C,85,63,Female,Active,,TEST-475570,2022,Neutral,No,Verified,Without Us
+GOAT000469,Valpoi Test,3,469,TSTLNY7636092,Nilesh Synthson,Aliston Synthson,Synthson,ST,Sample-ST-B,85,35,Male,Active,,TEST-498285,2022,Neutral,No,Verified,With Us
+GOAT000470,Valpoi Test,3,470,TSTDLT3729660,Joel Synthson,Irfan Synthson,Synthson,OBC,Sample-OBC-B,85/2,28,Male,Active,,TEST-097122,2022,Not Contacted,Yes,Verified,With Us
+GOAT000471,Valpoi Test,3,471,TSTGAX8700118,Meera Placename,Sagar Placename,Placename,ST,Sample-ST-A,86/3,60,Female,Active,,TEST-730185,2017,Neutral,No,Verified,Without Us
+GOAT000472,Valpoi Test,3,472,TSTXMU3610403,Ashwini Testcar,Prasad Testcar,Testcar,ST,Sample-ST-B,86,22,Female,Active,,TEST-770926,Never,High,No,Unreachable,Without Us
+GOAT000473,Valpoi Test,3,473,TSTWHH8280391,Kavita Dummyji,Rohan Dummyji,Dummyji,ST,Sample-ST-B,86/3,24,Female,Active,,TEST-497360,Never,Low,Yes,Verified,With Us
+GOAT000474,Valpoi Test,3,474,TSTCZU3155003,Prasad Exampleker,Ganesh Exampleker,Exampleker,ST,Sample-ST-B,86,20,Male,Active,,TEST-101551,2017,Not Contacted,No,Pending Review,Without Us
+GOAT000475,Valpoi Test,3,475,TSTAXB8411982,Pooja Placewad,Sandeep Placewad,Placewad,ST,Sample-ST-B,87/2,69,Female,Active,,TEST-037109,Never,Neutral,No,Verified,With Us
+GOAT000476,Valpoi Test,3,476,TSTHDZ4526872,Reshma Testkar,Rohan Testkar,Testkar,OBC,Sample-OBC-A,87,33,Female,Active,,TEST-424638,2019,Low,No,Verified,Neutral
+GOAT000477,Valpoi Test,3,477,TSTPRT8012177,Milind Sampleton,Sagar Sampleton,Sampleton,OBC,Sample-OBC-A,87/B,64,Male,Active,,TEST-776129,2019,Neutral,No,Verified,With Us
+GOAT000478,Valpoi Test,3,478,TSTTNE1221747,Clive Testkar,Sagar Testkar,Testkar,OBC,Sample-OBC-A,87,57,Male,Active,,TEST-424178,2017,Neutral,Yes,Verified,Neutral
+GOAT000479,Valpoi Test,3,479,TSTDGJ2085340,Joel Devsurn,Manuel Devsurn,Devsurn,OBC,Sample-OBC-B,88,61,Male,Active,,TEST-763956,2022,Not Contacted,No,Verified,With Us
+GOAT000480,Valpoi Test,3,480,TSTGEK8650412,Nazia Placewad,Joel Placewad,Placewad,SC,Sample-SC-A,88/A,53,Female,Active,,TEST-417746,2022,Low,Yes,Verified,Without Us
+GOAT000481,Valpoi Test,3,481,TSTLDT2029496,Joel Genname,Prasad Genname,Genname,OBC,Sample-OBC-B,88,75,Male,Active,,TEST-249069,2022,Neutral,No,Pending Review,Neutral
+GOAT000482,Valpoi Test,3,482,TSTFKH0592433,Joel Fakewala,Sameer Fakewala,Fakewala,General,Sample-Gen-B,88,63,Male,Inactive,Not found on verification visit,TEST-566088,2017,High,No,Verified,Without Us
+GOAT000483,Valpoi Test,3,483,TSTTTJ7784681,Sameer Testkar,Milind Testkar,Testkar,General,Sample-Gen-B,89,27,Male,Active,,TEST-120460,2019,High,No,Verified,Neutral
+GOAT000484,Valpoi Test,3,484,TSTLQV2227704,Deepak Testkar,Ganesh Testkar,Testkar,General,Sample-Gen-A,89,27,Male,Active,,TEST-819559,2017,Neutral,No,Verified,Neutral
+GOAT000485,Valpoi Test,3,485,TSTWPB5050258,Farheen Placename,Vikram Placename,Placename,ST,Sample-ST-A,89,63,Female,Active,,TEST-018720,2019,Neutral,Yes,Verified,With Us
+GOAT000486,Valpoi Test,3,486,TSTARA8037850,Anjali Placewad,Joel Placewad,Placewad,OBC,Sample-OBC-A,89,44,Female,Active,,TEST-469300,2017,Low,Yes,Unreachable,With Us
+GOAT000487,Valpoi Test,3,487,TSTDSN2571826,Sandeep Testkar,Yusuf Testkar,Testkar,General,Sample-Gen-C,90/B,64,Male,Deceased,Reported deceased by family,TEST-752215,2022,Neutral,Yes,Verified,With Us
+GOAT000488,Valpoi Test,3,488,TSTFHR3873076,Ganesh Devsurn,Rohan Devsurn,Devsurn,General,Sample-Gen-A,90,20,Male,Active,,TEST-545212,2017,High,Yes,Verified,With Us
+GOAT000489,Valpoi Test,3,489,TSTTZR5482171,Ashwin Genname,Dattaram Genname,Genname,OBC,Sample-OBC-A,90/A,63,Male,Active,,TEST-258972,Never,Not Contacted,No,Verified,Without Us
+GOAT000490,Valpoi Test,3,490,TSTLCZ2403961,Rajesh Demofam,Irfan Demofam,Demofam,OBC,Sample-OBC-B,90,53,Male,Active,,TEST-087178,2019,Neutral,No,Verified,With Us
+GOAT000491,Valpoi Test,3,491,TSTNYU7355193,Aliston Demofam,Irfan Demofam,Demofam,SC,Sample-SC-A,91,27,Male,Shifted,Moved to another constituency,TEST-342258,Never,Low,No,Verified,With Us
+GOAT000492,Valpoi Test,3,492,TSTVVC7448109,Fatima Testkar,Prasad Testkar,Testkar,General,Sample-Gen-C,91,49,Female,Inactive,Not found on verification visit,TEST-155817,2017,Not Contacted,Yes,Verified,Neutral
+GOAT000493,Valpoi Test,3,493,TSTPWX0189017,Bindiya Sampleton,Vikram Sampleton,Sampleton,OBC,Sample-OBC-B,91,76,Female,Active,,TEST-733454,Never,Not Contacted,Yes,Verified,Without Us
+GOAT000494,Valpoi Test,3,494,TSTXBQ8865122,Sneha Sampleton,Irfan Sampleton,Sampleton,General,Sample-Gen-C,91,49,Female,Active,,TEST-986363,Never,Not Contacted,No,Verified,Without Us
+GOAT000495,Valpoi Test,3,495,TSTHNK7867343,Vikram Placewad,Ganesh Placewad,Placewad,General,Sample-Gen-C,92,28,Male,Active,,TEST-340968,2017,Neutral,No,Pending Review,Neutral
+GOAT000496,Margao Test,1,496,TSTHTC1283851,Reshma Placename,Vikram Placename,Placename,OBC,Sample-OBC-A,24,68,Female,Active,,TEST-808014,Never,Neutral,No,Verified,Neutral
+GOAT000497,Margao Test,1,497,TSTMSP8102370,Kavita Placewad,Sandeep Placewad,Placewad,OBC,Sample-OBC-A,24,53,Female,Active,,TEST-805412,2017,High,No,Verified,With Us
+GOAT000498,Margao Test,1,498,TSTVWR8677678,Devika Exampleker,Aliston Exampleker,Exampleker,OBC,Sample-OBC-A,24,59,Female,Inactive,Address locked / no response,TEST-455946,2019,Not Contacted,Yes,Verified,Without Us
+GOAT000499,Margao Test,1,499,TSTUUL5906051,Yusuf Fakewala,Irfan Fakewala,Fakewala,OBC,Sample-OBC-A,24/A,34,Male,Active,,TEST-981882,2019,Low,No,Verified,With Us
+GOAT000500,Margao Test,1,500,TSTJKR9954087,Rohan Testkar,Dattaram Testkar,Testkar,General,Sample-Gen-A,25,28,Male,Active,,TEST-650820,2019,Low,No,Pending Review,Neutral
+GOAT000501,Margao Test,1,501,TSTHJY1873157,Anjali Mockford,Sagar Mockford,Mockford,General,Sample-Gen-C,25,41,Female,Active,,TEST-808878,Never,High,No,Verified,With Us
+GOAT000502,Margao Test,1,502,TSTSVJ9800562,Sneha Exampleker,Deepak Exampleker,Exampleker,OBC,Sample-OBC-A,25,23,Female,Active,,TEST-008750,Never,Not Contacted,Yes,Verified,Without Us
+GOAT000503,Margao Test,1,503,TSTGDT4148653,Priya Testcar,Dattaram Testcar,Testcar,OBC,Sample-OBC-A,25/3,63,Female,Shifted,Moved outside Goa,TEST-722044,2022,Low,No,Verified,With Us
+GOAT000504,Margao Test,1,504,TSTYEX4494299,Bindiya Synthson,Irfan Synthson,Synthson,ST,Sample-ST-A,26/1,54,Female,Active,,TEST-140193,2019,High,No,Verified,Without Us
+GOAT000505,Margao Test,1,505,TSTZWH1359029,Irfan Placename,Joel Placename,Placename,SC,Sample-SC-A,26/2,60,Male,Active,,TEST-206220,2019,Neutral,Yes,Verified,With Us
+GOAT000506,Margao Test,1,506,TSTENZ1574762,Sameer Mockford,Xavier Mockford,Mockford,OBC,Sample-OBC-A,26,72,Male,Active,,TEST-688581,2019,High,No,Pending Review,With Us
+GOAT000507,Margao Test,1,507,TSTCMB8495880,Rutuja Sampleton,Sameer Sampleton,Sampleton,ST,Sample-ST-A,26,40,Female,Active,,TEST-475649,2022,Not Contacted,No,Verified,Without Us
+GOAT000508,Margao Test,1,508,TSTNUE9159795,Deepak Demofam,Joel Demofam,Demofam,OBC,Sample-OBC-B,27,46,Male,Active,,TEST-541257,2017,High,No,Verified,Without Us
+GOAT000509,Margao Test,1,509,TSTHDX3756624,Ashwin Fakewala,Sandeep Fakewala,Fakewala,General,Sample-Gen-C,27/A,57,Male,Active,,TEST-659565,2019,Not Contacted,No,Verified,Without Us
+GOAT000510,Margao Test,1,510,TSTRZM5316957,Fatima Dummyji,Dattaram Dummyji,Dummyji,General,Sample-Gen-A,27,33,Female,Active,,TEST-062790,2019,Neutral,Yes,Pending Review,With Us
+GOAT000511,Margao Test,1,511,TSTKTH4061817,Milind Sampleton,Xavier Sampleton,Sampleton,ST,Sample-ST-A,27,63,Male,Active,,TEST-368687,2019,Low,No,Verified,With Us
+GOAT000512,Margao Test,1,512,TSTPCK2691779,Clive Mockford,Dattaram Mockford,Mockford,OBC,Sample-OBC-A,28,34,Male,Active,,TEST-782959,2017,Low,Yes,Unreachable,With Us
+GOAT000513,Margao Test,1,513,TSTKWH6772203,Milind Demofam,Irfan Demofam,Demofam,ST,Sample-ST-A,28,58,Male,Active,,TEST-533942,2022,High,No,Pending Review,Neutral
+GOAT000514,Margao Test,1,514,TSTVEF1624790,Farheen Placename,Sameer Placename,Placename,ST,Sample-ST-B,28,28,Female,Active,,TEST-033021,2022,Neutral,No,Verified,With Us
+GOAT000515,Margao Test,1,515,TSTPQW7032557,Rohan Fakewala,Sagar Fakewala,Fakewala,ST,Sample-ST-A,28,46,Male,Active,,TEST-135965,2017,High,No,Pending Review,Without Us
+GOAT000516,Margao Test,1,516,TSTSNJ5973761,Rutuja Placewad,Ganesh Placewad,Placewad,OBC,Sample-OBC-B,29,64,Female,Active,,TEST-214337,2017,Neutral,Yes,Unreachable,Without Us
+GOAT000517,Margao Test,1,517,TSTZCH3234564,Pooja Placewad,Ganesh Placewad,Placewad,ST,Sample-ST-A,29,25,Female,Active,,TEST-580268,2019,Neutral,No,Verified,Without Us
+GOAT000518,Margao Test,1,518,TSTTDW9792902,Nilesh Exampleker,Clive Exampleker,Exampleker,OBC,Sample-OBC-B,29,44,Male,Active,,TEST-487724,2019,Not Contacted,No,Pending Review,With Us
+GOAT000519,Margao Test,1,519,TSTJNU4761134,Reshma Dummyji,Vikram Dummyji,Dummyji,General,Sample-Gen-A,29/A,22,Female,Active,,TEST-854425,2022,High,Yes,Unreachable,Without Us
+GOAT000520,Margao Test,1,520,TSTLFL7255180,Nazia Devsurn,Vikram Devsurn,Devsurn,OBC,Sample-OBC-A,30/2,34,Female,Active,,TEST-087961,Never,Low,Yes,Verified,Without Us
+GOAT000521,Margao Test,1,521,TSTXEP3446782,Devika Sampleton,Ganesh Sampleton,Sampleton,ST,Sample-ST-A,30,60,Female,Active,,TEST-216725,2019,Neutral,No,Verified,Neutral
+GOAT000522,Margao Test,1,522,TSTXTF7819951,Farheen Trialker,Sagar Trialker,Trialker,ST,Sample-ST-B,30/2,46,Female,Active,,TEST-413657,2019,High,Yes,Verified,Neutral
+GOAT000523,Margao Test,1,523,TSTSJN1630879,Anjali Placewad,Yusuf Placewad,Placewad,OBC,Sample-OBC-A,30/A,37,Female,Active,,TEST-555327,Never,Low,No,Verified,Without Us
+GOAT000524,Margao Test,1,524,TSTJAH4671610,Nilesh Sampleton,Irfan Sampleton,Sampleton,OBC,Sample-OBC-B,31,18,Male,Active,,TEST-015775,2022,Not Contacted,No,Verified,Neutral
+GOAT000525,Margao Test,1,525,TSTCUS1319060,Milind Devsurn,Rajesh Devsurn,Devsurn,OBC,Sample-OBC-A,31,25,Male,Active,,TEST-899471,2022,Neutral,Yes,Verified,Neutral
+GOAT000526,Margao Test,1,526,TSTUGC2766130,Celia Placewad,Dattaram Placewad,Placewad,ST,Sample-ST-A,31/3,68,Female,Active,,TEST-648871,2022,Neutral,No,Unreachable,Without Us
+GOAT000527,Margao Test,1,527,TSTJUQ8724119,Nilesh Mockford,Vikram Mockford,Mockford,General,Sample-Gen-C,31,30,Male,Active,,TEST-870975,2022,Not Contacted,No,Verified,With Us
+GOAT000528,Margao Test,1,528,TSTTCL5418591,Vikram Sampleton,Rohan Sampleton,Sampleton,General,Sample-Gen-A,32/2,67,Male,Inactive,Address locked / no response,TEST-452164,2019,High,No,Unreachable,With Us
+GOAT000529,Margao Test,2,529,TSTZJL1241824,Sneha Sampleton,Nilesh Sampleton,Sampleton,General,Sample-Gen-A,82,22,Female,Inactive,Address locked / no response,TEST-383046,Never,Low,Yes,Verified,Without Us
+GOAT000530,Margao Test,2,530,TSTJCQ8130054,Celia Placename,Aliston Placename,Placename,General,Sample-Gen-C,82,63,Female,Active,,TEST-440007,2022,Not Contacted,Yes,Verified,With Us
+GOAT000531,Margao Test,2,531,TSTSLS5425398,Priya Placename,Aliston Placename,Placename,ST,Sample-ST-B,82,43,Female,Active,,TEST-110438,2019,Not Contacted,No,Verified,Neutral
+GOAT000532,Margao Test,2,532,TSTRAB1444907,Dattaram Synthson,Sagar Synthson,Synthson,ST,Sample-ST-B,82/3,37,Male,Active,,TEST-002419,Never,Not Contacted,Yes,Verified,Without Us
+GOAT000533,Margao Test,2,533,TSTVYK6966156,Rutuja Placename,Milind Placename,Placename,SC,Sample-SC-A,83,50,Female,Deceased,Reported deceased by family,TEST-065828,2019,Neutral,No,Verified,With Us
+GOAT000534,Margao Test,2,534,TSTSQP9940791,Vaishali Placename,Ganesh Placename,Placename,ST,Sample-ST-A,83,32,Female,Active,,TEST-213179,2019,Low,No,Unreachable,With Us
+GOAT000535,Margao Test,2,535,TSTXPZ0376559,Sneha Sampleton,Dattaram Sampleton,Sampleton,General,Sample-Gen-B,83,63,Female,Active,,TEST-666628,2019,High,No,Unreachable,Neutral
+GOAT000536,Margao Test,2,536,TSTTFZ9395005,Pooja Devsurn,Rohan Devsurn,Devsurn,SC,Sample-SC-A,83/A,73,Female,Shifted,Moved outside Goa,TEST-511985,2017,Not Contacted,No,Verified,Without Us
+GOAT000537,Margao Test,2,537,TSTKYS8600372,Carmen Exampleker,Manuel Exampleker,Exampleker,OBC,Sample-OBC-A,84/A,31,Female,Inactive,Address locked / no response,TEST-754917,2017,Low,No,Pending Review,Without Us
+GOAT000538,Margao Test,2,538,TSTKHB6468357,Yusuf Mockford,Aliston Mockford,Mockford,OBC,Sample-OBC-A,84,29,Male,Active,,TEST-374786,Never,Neutral,No,Verified,Neutral
+GOAT000539,Margao Test,2,539,TSTUFN5568124,Clive Fictius,Vikram Fictius,Fictius,General,Sample-Gen-A,84/B,30,Male,Active,,TEST-845155,2019,Low,No,Pending Review,Without Us
+GOAT000540,Margao Test,2,540,TSTXJZ0250380,Milind Placename,Ganesh Placename,Placename,General,Sample-Gen-A,84,18,Male,Active,,TEST-987127,2019,Neutral,Yes,Unreachable,Without Us
+GOAT000541,Margao Test,2,541,TSTUDG5765978,Nilesh Devsurn,Vikram Devsurn,Devsurn,General,Sample-Gen-C,85,20,Male,Active,,TEST-407497,Never,Neutral,No,Verified,Neutral
+GOAT000542,Margao Test,2,542,TSTQLY3380323,Rajesh Devsurn,Sagar Devsurn,Devsurn,OBC,Sample-OBC-A,85,60,Male,Inactive,Address locked / no response,TEST-658293,Never,Not Contacted,No,Verified,Neutral
+GOAT000543,Margao Test,2,543,TSTPKL2961535,Devika Testkar,Deepak Testkar,Testkar,General,Sample-Gen-C,85,60,Female,Inactive,Not found on verification visit,TEST-447257,2022,Neutral,No,Verified,With Us
+GOAT000544,Margao Test,2,544,TSTUGA7343738,Milind Fictius,Vikram Fictius,Fictius,General,Sample-Gen-C,85,25,Male,Active,,TEST-775440,2017,Low,No,Pending Review,Without Us
+GOAT000545,Margao Test,2,545,TSTJQF0661112,Prasad Sampleton,Manuel Sampleton,Sampleton,SC,Sample-SC-A,86,38,Male,Active,,TEST-814703,2019,Not Contacted,No,Pending Review,Neutral
+GOAT000546,Margao Test,2,546,TSTRZA9515944,Xavier Dummyji,Xavier Dummyji,Dummyji,General,Sample-Gen-A,86/A,64,Male,Active,,TEST-098827,2022,Neutral,No,Verified,With Us
+GOAT000547,Margao Test,2,547,TSTGTX3467854,Milind Fakewala,Yusuf Fakewala,Fakewala,OBC,Sample-OBC-A,86,69,Male,Deceased,Reported deceased by family,TEST-641112,2019,Not Contacted,No,Pending Review,Without Us
+GOAT000548,Margao Test,2,548,TSTJDE8191747,Sagar Genname,Deepak Genname,Genname,General,Sample-Gen-A,86,48,Male,Active,,TEST-064336,2017,Not Contacted,No,Pending Review,With Us
+GOAT000549,Margao Test,2,549,TSTJAP8079827,Devika Dummyji,Rajesh Dummyji,Dummyji,OBC,Sample-OBC-B,87,58,Female,Active,,TEST-185688,2022,Neutral,Yes,Verified,Neutral
+GOAT000550,Margao Test,2,550,TSTWJE2992482,Sam Test Trialker,Sandeep Trialker,Trialker,OBC,Sample-OBC-A,87,28,Third Gender,Active,,TEST-573429,2022,High,No,Verified,Without Us
+GOAT000551,Margao Test,2,551,TSTVPL5518609,Ashwin Fakewala,Manuel Fakewala,Fakewala,OBC,Sample-OBC-A,87,23,Male,Inactive,Address locked / no response,TEST-145687,2022,Neutral,No,Verified,With Us
+GOAT000552,Margao Test,2,552,TSTFPC9964389,Xavier Placename,Sagar Placename,Placename,ST,Sample-ST-A,87/A,28,Male,Active,,TEST-298651,2019,Low,No,Unreachable,Neutral
+GOAT000553,Margao Test,2,553,TSTNRS5843002,Celia Synthson,Aliston Synthson,Synthson,SC,Sample-SC-A,88/A,26,Female,Active,,TEST-063419,2022,High,No,Pending Review,Neutral
+GOAT000554,Margao Test,2,554,TSTAEU0841389,Joel Synthson,Sandeep Synthson,Synthson,General,Sample-Gen-B,88,46,Male,Active,,TEST-138587,2019,Neutral,No,Verified,Neutral
+GOAT000555,Margao Test,2,555,TSTFGV5169574,Rajesh Trialker,Rohan Trialker,Trialker,ST,Sample-ST-A,88,41,Male,Active,,TEST-920089,Never,Not Contacted,No,Verified,Neutral
+GOAT000556,Margao Test,2,556,TSTCNS6700843,Trisha Mockford,Ganesh Mockford,Mockford,OBC,Sample-OBC-B,88,51,Female,Active,,TEST-755556,Never,High,No,Verified,Neutral
+GOAT000557,Margao Test,2,557,TSTPYY7359142,Sneha Dummyji,Ashwin Dummyji,Dummyji,General,Sample-Gen-A,89,67,Female,Active,,TEST-330879,2019,Neutral,Yes,Pending Review,Neutral
+GOAT000558,Margao Test,2,558,TSTBSZ8739156,Irfan Fakewala,Deepak Fakewala,Fakewala,SC,Sample-SC-A,89/A,43,Male,Active,,TEST-216450,Never,Not Contacted,No,Pending Review,Neutral
+GOAT000559,Margao Test,2,559,TSTMFD8411537,Ganesh Placewad,Clive Placewad,Placewad,General,Sample-Gen-C,89,30,Male,Active,,TEST-039849,2022,Not Contacted,No,Verified,With Us
+GOAT000560,Margao Test,2,560,TSTBCJ0148963,Clive Testkar,Clive Testkar,Testkar,General,Sample-Gen-C,89,32,Male,Active,,TEST-007967,2017,High,No,Pending Review,Without Us
+GOAT000561,Margao Test,2,561,TSTUPH2815455,Yusuf Sampleton,Dattaram Sampleton,Sampleton,General,Sample-Gen-C,90/A,25,Male,Active,,TEST-927905,2022,Low,No,Verified,Without Us
+GOAT000562,Margao Test,3,562,TSTBJP6214297,Nazia Devsurn,Sameer Devsurn,Devsurn,OBC,Sample-OBC-A,68,100,Female,Inactive,Address locked / no response,TEST-809702,2017,Neutral,No,Verified,With Us
+GOAT000563,Margao Test,3,563,TSTZHF9768410,Meera Trialker,Vikram Trialker,Trialker,OBC,Sample-OBC-A,68,39,Female,Active,,TEST-998955,2019,Neutral,No,Verified,Neutral
+GOAT000564,Margao Test,3,564,TSTSTR6800179,Sagar Dummyji,Aliston Dummyji,Dummyji,OBC,Sample-OBC-B,68/2,50,Male,Active,,TEST-553714,2022,Low,Yes,Unreachable,Without Us
+GOAT000565,Margao Test,3,565,TSTZXS1979390,Prasad Placewad,Nilesh Placewad,Placewad,SC,Sample-SC-A,68,45,Male,Active,,TEST-939296,2017,Neutral,No,Pending Review,Neutral
+GOAT000566,Margao Test,3,566,TSTWMP9753027,Fatima Placename,Prasad Placename,Placename,General,Sample-Gen-A,69,57,Female,Active,,TEST-029477,2017,Neutral,Yes,Verified,Without Us
+GOAT000567,Margao Test,3,567,TSTQCF6861537,Ashwin Sampleton,Nilesh Sampleton,Sampleton,SC,Sample-SC-A,69/1,34,Male,Active,,TEST-069202,Never,Not Contacted,No,Verified,Neutral
+GOAT000568,Margao Test,3,568,TSTGUX9561821,Aliston Trialker,Irfan Trialker,Trialker,General,Sample-Gen-A,69,42,Male,Active,,TEST-995034,Never,Neutral,No,Verified,With Us
+GOAT000569,Margao Test,3,569,TSTDKG4256657,Ashwini Exampleker,Joel Exampleker,Exampleker,General,Sample-Gen-B,69,41,Female,Active,,TEST-130493,2019,Neutral,Yes,Verified,Neutral
+GOAT000570,Margao Test,3,570,TSTFDY2699479,Sameer Placename,Rohan Placename,Placename,SC,Sample-SC-A,70,51,Male,Active,,TEST-521903,Never,High,No,Unreachable,Without Us
+GOAT000571,Margao Test,3,571,TSTJEG9861918,Milind Exampleker,Deepak Exampleker,Exampleker,General,Sample-Gen-C,70,61,Male,Active,,TEST-481064,2019,Not Contacted,No,Verified,Neutral
+GOAT000572,Margao Test,3,572,TSTUNF3505376,Sneha Demofam,Manuel Demofam,Demofam,OBC,Sample-OBC-A,70,24,Female,Active,,TEST-597654,2022,Neutral,No,Pending Review,Without Us
+GOAT000573,Margao Test,3,573,TSTHXW6917401,Sandeep Genname,Aliston Genname,Genname,SC,Sample-SC-A,70,72,Male,Active,,TEST-619415,Never,High,Yes,Verified,Neutral
+GOAT000574,Margao Test,3,574,TSTSTT1692718,Joel Demofam,Vikram Demofam,Demofam,General,Sample-Gen-A,71,32,Male,Active,,TEST-099577,2022,Not Contacted,Yes,Verified,Without Us
+GOAT000575,Margao Test,3,575,TSTVLJ9051001,Vikram Dummyji,Sameer Dummyji,Dummyji,General,Sample-Gen-C,71,27,Male,Active,,TEST-168372,Never,Neutral,No,Verified,Without Us
+GOAT000576,Margao Test,3,576,TSTDPV2145353,Pooja Devsurn,Nilesh Devsurn,Devsurn,OBC,Sample-OBC-A,71,57,Female,Shifted,Moved to another constituency,TEST-287803,2022,High,No,Pending Review,Without Us
+GOAT000577,Margao Test,3,577,TSTKEH7753361,Sushmita Placewad,Aliston Placewad,Placewad,OBC,Sample-OBC-B,71,66,Female,Active,,TEST-577309,2017,Neutral,Yes,Pending Review,Neutral
+GOAT000578,Margao Test,3,578,TSTNMZ9679123,Ganesh Synthson,Sameer Synthson,Synthson,General,Sample-Gen-A,72,31,Male,Inactive,Address locked / no response,TEST-216869,2017,Not Contacted,No,Verified,Without Us
+GOAT000579,Margao Test,3,579,TSTYAS0736409,Loretta Fictius,Joel Fictius,Fictius,General,Sample-Gen-B,72,57,Female,Shifted,Moved outside Goa,TEST-863229,2019,Not Contacted,Yes,Pending Review,Neutral
+GOAT000580,Margao Test,3,580,TSTKYQ5902203,Loretta Synthson,Milind Synthson,Synthson,OBC,Sample-OBC-B,72,32,Female,Active,,TEST-932348,2017,Low,No,Verified,With Us
+GOAT000581,Margao Test,3,581,TSTLZD3792392,Farheen Trialker,Ashwin Trialker,Trialker,ST,Sample-ST-B,72/2,40,Female,Active,,TEST-538182,2017,Not Contacted,No,Unreachable,With Us
+GOAT000582,Margao Test,3,582,TSTXAR7453190,Farheen Sampleton,Joel Sampleton,Sampleton,SC,Sample-SC-A,73,66,Female,Active,,TEST-446419,2022,Neutral,No,Verified,Without Us
+GOAT000583,Margao Test,3,583,TSTANV8824454,Rutuja Fictius,Prasad Fictius,Fictius,General,Sample-Gen-B,73,59,Female,Active,,TEST-046168,Never,Neutral,No,Verified,Neutral
+GOAT000584,Margao Test,3,584,TSTSTB1481462,Sameer Fictius,Aliston Fictius,Fictius,OBC,Sample-OBC-A,73,70,Male,Active,,TEST-359094,2017,High,No,Pending Review,Without Us
+GOAT000585,Margao Test,3,585,TSTETW7379386,Trisha Placewad,Irfan Placewad,Placewad,OBC,Sample-OBC-A,73,37,Female,Active,,TEST-317176,2017,Neutral,Yes,Verified,Neutral
+GOAT000586,Margao Test,3,586,TSTXPM5349788,Dattaram Sampleton,Ashwin Sampleton,Sampleton,General,Sample-Gen-C,74/1,47,Male,Active,,TEST-140303,2019,Not Contacted,Yes,Verified,Neutral
+GOAT000587,Margao Test,3,587,TSTUMH7129261,Sameer Demofam,Irfan Demofam,Demofam,General,Sample-Gen-C,74,63,Male,Shifted,Moved to another constituency,TEST-684728,Never,Low,No,Unreachable,With Us
+GOAT000588,Margao Test,3,588,TSTKVR7828103,Reshma Placewad,Ashwin Placewad,Placewad,General,Sample-Gen-A,74/B,34,Female,Active,,TEST-189330,Never,Neutral,No,Verified,Neutral
+GOAT000589,Margao Test,3,589,TSTFVM3077035,Sneha Devsurn,Prasad Devsurn,Devsurn,General,Sample-Gen-C,74,66,Female,Active,,TEST-234076,2022,Not Contacted,No,Unreachable,Neutral
+GOAT000590,Margao Test,3,590,TSTLMV0880196,Ashwini Placename,Ganesh Placename,Placename,ST,Sample-ST-B,75,22,Female,Active,,TEST-565395,2022,Neutral,Yes,Pending Review,Without Us
+GOAT000591,Margao Test,3,591,TSTMBQ7166096,Anjali Dummyji,Rajesh Dummyji,Dummyji,General,Sample-Gen-A,75,74,Female,Active,,TEST-455214,Never,Neutral,No,Verified,Without Us
+GOAT000592,Margao Test,3,592,TSTPJF1153038,Sandeep Mockford,Yusuf Mockford,Mockford,General,Sample-Gen-C,75,74,Male,Active,,TEST-633057,2022,Neutral,Yes,Verified,Neutral
+GOAT000593,Margao Test,3,593,TSTKJS0804364,Vaishali Devsurn,Rohan Devsurn,Devsurn,SC,Sample-SC-A,75,33,Female,Active,,TEST-559808,2017,Neutral,Yes,Pending Review,With Us
+GOAT000594,Margao Test,3,594,TSTJDD4229869,Farheen Mockford,Ashwin Mockford,Mockford,General,Sample-Gen-B,76,36,Female,Active,,TEST-226571,Never,High,No,Verified,Without Us
+GOAT000595,Vasco Test,1,595,TSTKYQ7278242,Devika Mockford,Yusuf Mockford,Mockford,ST,Sample-ST-B,292,48,Female,Active,,TEST-732086,2017,Not Contacted,No,Pending Review,Without Us
+GOAT000596,Vasco Test,1,596,TSTGFC0851614,Clive Placewad,Sandeep Placewad,Placewad,General,Sample-Gen-A,292,20,Male,Active,,TEST-965758,2019,Low,Yes,Verified,With Us
+GOAT000597,Vasco Test,1,597,TSTBTF0088172,Celia Trialker,Manuel Trialker,Trialker,General,Sample-Gen-C,292,60,Female,Active,,TEST-003583,2019,Not Contacted,No,Verified,Without Us
+GOAT000598,Vasco Test,1,598,TSTGHK0253821,Yusuf Genname,Ashwin Genname,Genname,OBC,Sample-OBC-B,292,52,Male,Active,,TEST-969232,2022,Not Contacted,No,Verified,Neutral
+GOAT000599,Vasco Test,1,599,TSTNAP9937183,Anjali Testcar,Joel Testcar,Testcar,General,Sample-Gen-B,293,29,Female,Active,,TEST-747667,Never,Neutral,No,Verified,Neutral
+GOAT000600,Vasco Test,1,600,TSTYLJ4389125,Pooja Testkar,Xavier Testkar,Testkar,OBC,Sample-OBC-B,293/A,20,Female,Active,,TEST-573015,2019,High,Yes,Pending Review,Neutral
+GOAT000601,Vasco Test,1,601,TSTAWD4673802,Rohan Demofam,Prasad Demofam,Demofam,OBC,Sample-OBC-A,293,25,Male,Active,,TEST-066449,Never,Neutral,No,Verified,Without Us
+GOAT000602,Vasco Test,1,602,TSTALD1728087,Carmen Synthson,Joel Synthson,Synthson,SC,Sample-SC-A,293,57,Female,Active,,TEST-497879,2017,High,No,Verified,Without Us
+GOAT000603,Vasco Test,1,603,TSTDSR3801585,Sushmita Dummyji,Sameer Dummyji,Dummyji,ST,Sample-ST-B,294,52,Female,Active,,TEST-903559,2019,Low,No,Verified,Without Us
+GOAT000604,Vasco Test,1,604,TSTSZP8709908,Vaishali Dummyji,Sagar Dummyji,Dummyji,ST,Sample-ST-A,294,72,Female,Active,,TEST-100590,2022,Not Contacted,No,Verified,Without Us
+GOAT000605,Vasco Test,1,605,TSTEAW1116628,Meera Fakewala,Vikram Fakewala,Fakewala,OBC,Sample-OBC-B,294,47,Female,Active,,TEST-199725,2019,Neutral,No,Unreachable,Neutral
+GOAT000606,Vasco Test,1,606,TSTWQK5368164,Sneha Dummyji,Sandeep Dummyji,Dummyji,ST,Sample-ST-A,294,84,Female,Active,,TEST-553201,Never,Neutral,No,Unreachable,With Us
+GOAT000607,Vasco Test,1,607,TSTDQA3715138,Manuel Demofam,Ashwin Demofam,Demofam,SC,Sample-SC-A,295,27,Male,Active,,TEST-950035,2019,Not Contacted,No,Verified,Neutral
+GOAT000608,Vasco Test,1,608,TSTJGN6502167,Milind Trialker,Prasad Trialker,Trialker,SC,Sample-SC-A,295,28,Male,Active,,TEST-876903,2019,Low,Yes,Verified,Without Us
+GOAT000609,Vasco Test,1,609,TSTHAU1350331,Meera Dummyji,Deepak Dummyji,Dummyji,General,Sample-Gen-C,295/B,24,Female,Active,,TEST-758559,2022,Low,No,Verified,Neutral
+GOAT000610,Vasco Test,1,610,TSTLDH1674101,Carmen Fakewala,Clive Fakewala,Fakewala,ST,Sample-ST-B,295,43,Female,Active,,TEST-628771,Never,Not Contacted,No,Verified,With Us
+GOAT000611,Vasco Test,1,611,TSTNRN1702447,Ashwin Fictius,Sandeep Fictius,Fictius,General,Sample-Gen-A,296,32,Male,Inactive,Not found on verification visit,TEST-175565,Never,High,No,Pending Review,Neutral
+GOAT000612,Vasco Test,1,612,TSTSYW6656036,Yusuf Synthson,Manuel Synthson,Synthson,SC,Sample-SC-A,296/A,31,Male,Active,,TEST-288503,2019,Neutral,Yes,Verified,With Us
+GOAT000613,Vasco Test,1,613,TSTRPV8431437,Joel Exampleker,Joel Exampleker,Exampleker,General,Sample-Gen-C,296,81,Male,Active,,TEST-249031,2019,Low,Yes,Verified,Without Us
+GOAT000614,Vasco Test,1,614,TSTTSK8400778,Clive Placewad,Deepak Placewad,Placewad,General,Sample-Gen-A,296/3,47,Male,Active,,TEST-468539,2019,Neutral,Yes,Verified,Neutral
+GOAT000615,Vasco Test,1,615,TSTJMT0777368,Celia Placename,Sagar Placename,Placename,General,Sample-Gen-A,297,52,Female,Shifted,Moved to another constituency,TEST-355526,2022,Neutral,No,Pending Review,Neutral
+GOAT000616,Vasco Test,1,616,TSTDWA2474590,Ashwini Fakewala,Sameer Fakewala,Fakewala,General,Sample-Gen-B,297,34,Female,Active,,TEST-666042,2019,Neutral,No,Verified,Neutral
+GOAT000617,Vasco Test,1,617,TSTFWN6275592,Sandeep Testcar,Sandeep Testcar,Testcar,SC,Sample-SC-A,297,32,Male,Active,,TEST-916534,2022,Neutral,No,Verified,Neutral
+GOAT000618,Vasco Test,1,618,TSTBWE5257085,Rohan Placewad,Ashwin Placewad,Placewad,General,Sample-Gen-C,297,41,Male,Active,,TEST-114326,2022,High,Yes,Verified,Without Us
+GOAT000619,Vasco Test,1,619,TSTUKQ8560932,Xavier Fictius,Sandeep Fictius,Fictius,OBC,Sample-OBC-B,298,26,Male,Active,,TEST-790267,Never,High,No,Pending Review,With Us
+GOAT000620,Vasco Test,1,620,TSTXCF9391504,Dattaram Genname,Nilesh Genname,Genname,OBC,Sample-OBC-A,298,42,Male,Inactive,Not found on verification visit,TEST-460174,2019,Neutral,No,Unreachable,With Us
+GOAT000621,Vasco Test,1,621,TSTHFR6404435,Loretta Exampleker,Yusuf Exampleker,Exampleker,General,Sample-Gen-A,298/1,37,Female,Active,,TEST-341916,2019,Not Contacted,No,Verified,Neutral
+GOAT000622,Vasco Test,1,622,TSTKRY9074966,Devika Mockford,Prasad Mockford,Mockford,General,Sample-Gen-A,298/A,40,Female,Shifted,Moved outside Goa,TEST-218807,2017,Neutral,No,Verified,Without Us
+GOAT000623,Vasco Test,1,623,TSTQLB9563524,Rutuja Testkar,Sandeep Testkar,Testkar,SC,Sample-SC-A,299,50,Female,Active,,TEST-181154,2017,High,Yes,Verified,With Us
+GOAT000624,Vasco Test,1,624,TSTNFC2076269,Manuel Trialker,Vikram Trialker,Trialker,General,Sample-Gen-C,299/2,59,Male,Active,,TEST-129234,Never,Low,No,Verified,With Us
+GOAT000625,Vasco Test,1,625,TSTVFH2870583,Xavier Genname,Sandeep Genname,Genname,ST,Sample-ST-A,299,37,Male,Active,,TEST-163164,Never,Neutral,No,Verified,With Us
+GOAT000626,Vasco Test,1,626,TSTLZJ6576155,Irfan Devsurn,Rajesh Devsurn,Devsurn,SC,Sample-SC-A,299,57,Male,Active,,TEST-235586,2019,Not Contacted,No,Verified,With Us
+GOAT000627,Vasco Test,1,627,TSTWQL3193746,Meera Exampleker,Prasad Exampleker,Exampleker,General,Sample-Gen-C,300,22,Female,Active,,TEST-375569,2017,High,No,Pending Review,With Us
+GOAT000628,Vasco Test,2,628,TSTYUN9230294,Reshma Exampleker,Milind Exampleker,Exampleker,General,Sample-Gen-A,65,23,Female,Active,,TEST-516884,2017,Not Contacted,No,Verified,With Us
+GOAT000629,Vasco Test,2,629,TSTAVT6997611,Alex Test Placename,Deepak Placename,Placename,SC,Sample-SC-A,65,33,Third Gender,Active,,TEST-698093,2019,Not Contacted,No,Verified,Without Us
+GOAT000630,Vasco Test,2,630,TSTTCP7028154,Sandeep Exampleker,Ganesh Exampleker,Exampleker,ST,Sample-ST-A,65/1,30,Male,Active,,TEST-908313,Never,Not Contacted,Yes,Pending Review,Neutral
+GOAT000631,Vasco Test,2,631,TSTYVN2714237,Joel Dummyji,Ganesh Dummyji,Dummyji,General,Sample-Gen-A,65,50,Male,Active,,TEST-012449,2017,High,No,Verified,With Us
+GOAT000632,Vasco Test,2,632,TSTMEJ8123601,Ashwin Testcar,Rohan Testcar,Testcar,OBC,Sample-OBC-B,66,99,Male,Active,,TEST-426882,2017,Low,No,Verified,Without Us
+GOAT000633,Vasco Test,2,633,TSTCZM9625894,Dattaram Testcar,Deepak Testcar,Testcar,OBC,Sample-OBC-B,66,95,Male,Active,,TEST-320740,2022,Neutral,Yes,Unreachable,Without Us
+GOAT000634,Vasco Test,2,634,TSTHFA4744686,Fatima Sampleton,Sandeep Sampleton,Sampleton,OBC,Sample-OBC-A,66/B,38,Female,Active,,TEST-222172,2022,Neutral,No,Unreachable,Neutral
+GOAT000635,Vasco Test,2,635,TSTDML8098997,Farheen Demofam,Deepak Demofam,Demofam,OBC,Sample-OBC-B,66,73,Female,Active,,TEST-178758,2017,Not Contacted,No,Pending Review,Neutral
+GOAT000636,Vasco Test,2,636,TSTFAA9935640,Fatima Sampleton,Nilesh Sampleton,Sampleton,ST,Sample-ST-A,67,38,Female,Active,,TEST-722402,2019,Not Contacted,No,Verified,With Us
+GOAT000637,Vasco Test,2,637,TSTWGP1378604,Deepak Testcar,Sagar Testcar,Testcar,General,Sample-Gen-A,67,58,Male,Active,,TEST-070066,2019,Neutral,No,Verified,Neutral
+GOAT000638,Vasco Test,2,638,TSTGGX6241801,Anjali Demofam,Sagar Demofam,Demofam,OBC,Sample-OBC-B,67,23,Female,Active,,TEST-210421,Never,Not Contacted,No,Verified,Neutral
+GOAT000639,Vasco Test,2,639,TSTPAJ4304195,Trisha Testcar,Xavier Testcar,Testcar,General,Sample-Gen-C,67/B,37,Female,Active,,TEST-387034,2019,Low,Yes,Pending Review,Without Us
+GOAT000640,Vasco Test,2,640,TSTHYU7791189,Dattaram Placename,Manuel Placename,Placename,SC,Sample-SC-A,68/A,47,Male,Active,,TEST-864108,Never,Low,No,Verified,Without Us
+GOAT000641,Vasco Test,2,641,TSTBYX6027488,Joel Mockford,Aliston Mockford,Mockford,ST,Sample-ST-A,68,59,Male,Active,,TEST-031192,2019,High,No,Verified,Without Us
+GOAT000642,Vasco Test,2,642,TSTJKD1639581,Kavita Testkar,Yusuf Testkar,Testkar,General,Sample-Gen-A,68,72,Female,Active,,TEST-962365,2022,Low,No,Pending Review,With Us
+GOAT000643,Vasco Test,2,643,TSTNFV5055465,Riya Test Dummyji,Ashwin Dummyji,Dummyji,ST,Sample-ST-B,68,33,Third Gender,Active,,TEST-300532,Never,High,Yes,Verified,With Us
+GOAT000644,Vasco Test,2,644,TSTZKG1700174,Milind Dummyji,Clive Dummyji,Dummyji,ST,Sample-ST-A,69,37,Male,Active,,TEST-529012,2017,Neutral,No,Verified,Neutral
+GOAT000645,Vasco Test,2,645,TSTPCG4058057,Prasad Testcar,Manuel Testcar,Testcar,SC,Sample-SC-A,69,18,Male,Active,,TEST-456057,Never,Low,Yes,Verified,Neutral
+GOAT000646,Vasco Test,2,646,TSTBYV9562108,Trisha Synthson,Dattaram Synthson,Synthson,SC,Sample-SC-A,69/A,64,Female,Active,,TEST-985422,2022,Neutral,No,Verified,With Us
+GOAT000647,Vasco Test,2,647,TSTFKA3962578,Rajesh Trialker,Rajesh Trialker,Trialker,OBC,Sample-OBC-B,69,50,Male,Active,,TEST-128033,2022,High,No,Verified,With Us
+GOAT000648,Vasco Test,2,648,TSTDXD5502312,Aliston Genname,Vikram Genname,Genname,General,Sample-Gen-C,70,47,Male,Active,,TEST-965579,2019,Low,No,Verified,Without Us
+GOAT000649,Vasco Test,2,649,TSTHPG8380622,Nilesh Demofam,Joel Demofam,Demofam,General,Sample-Gen-B,70/3,20,Male,Active,,TEST-114016,2017,Low,No,Verified,With Us
+GOAT000650,Vasco Test,2,650,TSTATL3977923,Joel Genname,Vikram Genname,Genname,OBC,Sample-OBC-A,70,23,Male,Active,,TEST-000997,Never,Low,Yes,Pending Review,With Us
+GOAT000651,Vasco Test,2,651,TSTBZN1316861,Anjali Devsurn,Ganesh Devsurn,Devsurn,ST,Sample-ST-B,70/A,35,Female,Active,,TEST-938239,2019,Neutral,No,Verified,Neutral
+GOAT000652,Vasco Test,2,652,TSTVRP6309155,Ganesh Dummyji,Irfan Dummyji,Dummyji,ST,Sample-ST-B,71,79,Male,Active,,TEST-848264,Never,Not Contacted,No,Verified,Neutral
+GOAT000653,Vasco Test,2,653,TSTDGU0368601,Joel Trialker,Sagar Trialker,Trialker,ST,Sample-ST-B,71,23,Male,Active,,TEST-136867,2022,Neutral,No,Verified,Without Us
+GOAT000654,Vasco Test,2,654,TSTKWA8891183,Rutuja Genname,Rajesh Genname,Genname,OBC,Sample-OBC-B,71,31,Female,Active,,TEST-752859,2019,Neutral,No,Verified,With Us
+GOAT000655,Vasco Test,2,655,TSTEBS1486900,Carmen Sampleton,Rohan Sampleton,Sampleton,General,Sample-Gen-B,71,22,Female,Active,,TEST-417839,2019,Not Contacted,Yes,Unreachable,Neutral
+GOAT000656,Vasco Test,2,656,TSTTZZ7252945,Xavier Exampleker,Sameer Exampleker,Exampleker,General,Sample-Gen-C,72,36,Male,Active,,TEST-878193,2022,High,No,Unreachable,With Us
+GOAT000657,Vasco Test,2,657,TSTKLP5748125,Pooja Sampleton,Dattaram Sampleton,Sampleton,General,Sample-Gen-B,72/B,36,Female,Active,,TEST-475021,2022,Neutral,No,Verified,With Us
+GOAT000658,Vasco Test,2,658,TSTMZA1281723,Xavier Devsurn,Sameer Devsurn,Devsurn,OBC,Sample-OBC-B,72/2,28,Male,Active,,TEST-120757,2022,Not Contacted,Yes,Unreachable,Without Us
+GOAT000659,Vasco Test,2,659,TSTXJT8137888,Milind Testcar,Irfan Testcar,Testcar,OBC,Sample-OBC-B,72,52,Male,Active,,TEST-634628,Never,Neutral,No,Verified,With Us
+GOAT000660,Vasco Test,2,660,TSTFAX7688321,Trisha Sampleton,Yusuf Sampleton,Sampleton,General,Sample-Gen-C,73,39,Female,Active,,TEST-685285,2022,Low,No,Verified,Without Us
+GOAT000661,Vasco Test,3,661,TSTDNV7814537,Rutuja Mockford,Nilesh Mockford,Mockford,OBC,Sample-OBC-A,244,34,Female,Active,,TEST-017947,2017,High,No,Verified,Neutral
+GOAT000662,Vasco Test,3,662,TSTFKD7479744,Sushmita Synthson,Xavier Synthson,Synthson,General,Sample-Gen-A,244,34,Female,Active,,TEST-186784,2017,Neutral,Yes,Verified,Neutral
+GOAT000663,Vasco Test,3,663,TSTAEL8853410,Rohan Devsurn,Manuel Devsurn,Devsurn,General,Sample-Gen-C,244,40,Male,Active,,TEST-472432,2019,Neutral,No,Verified,Neutral
+GOAT000664,Vasco Test,3,664,TSTBWE3794416,Loretta Testkar,Clive Testkar,Testkar,OBC,Sample-OBC-A,244,67,Female,Active,,TEST-206324,Never,Neutral,Yes,Verified,Neutral
+GOAT000665,Vasco Test,3,665,TSTANW7457938,Bindiya Fakewala,Aliston Fakewala,Fakewala,OBC,Sample-OBC-A,245,63,Female,Active,,TEST-167723,2019,Low,No,Verified,Without Us
+GOAT000666,Vasco Test,3,666,TSTDEF4842019,Manuel Testkar,Prasad Testkar,Testkar,OBC,Sample-OBC-A,245,63,Male,Active,,TEST-407085,2019,Neutral,Yes,Verified,Without Us
+GOAT000667,Vasco Test,3,667,TSTPAE1452810,Sushmita Exampleker,Yusuf Exampleker,Exampleker,OBC,Sample-OBC-B,245,36,Female,Active,,TEST-183284,2017,High,Yes,Verified,Neutral
+GOAT000668,Vasco Test,3,668,TSTBYL7869211,Farheen Placewad,Sandeep Placewad,Placewad,General,Sample-Gen-B,245,31,Female,Active,,TEST-848798,2022,Neutral,No,Verified,Neutral
+GOAT000669,Vasco Test,3,669,TSTDJT8516724,Loretta Fakewala,Joel Fakewala,Fakewala,ST,Sample-ST-B,246,29,Female,Active,,TEST-590392,2022,Not Contacted,Yes,Pending Review,Neutral
+GOAT000670,Vasco Test,3,670,TSTRJE4663408,Rajesh Demofam,Milind Demofam,Demofam,General,Sample-Gen-B,246,25,Male,Active,,TEST-746841,Never,High,No,Pending Review,Without Us
+GOAT000671,Vasco Test,3,671,TSTQGP9511921,Xavier Trialker,Ganesh Trialker,Trialker,ST,Sample-ST-A,246/A,33,Male,Active,,TEST-103828,2019,Low,No,Verified,Neutral
+GOAT000672,Vasco Test,3,672,TSTEEU1183140,Vikram Placewad,Yusuf Placewad,Placewad,ST,Sample-ST-B,246/B,25,Male,Deceased,Reported deceased by family,TEST-245556,2022,Neutral,No,Verified,Without Us
+GOAT000673,Vasco Test,3,673,TSTZKB4520017,Rutuja Testkar,Joel Testkar,Testkar,General,Sample-Gen-B,247/3,56,Female,Active,,TEST-386101,Never,Not Contacted,Yes,Verified,With Us
+GOAT000674,Vasco Test,3,674,TSTSNY2197844,Dattaram Trialker,Ashwin Trialker,Trialker,ST,Sample-ST-A,247,47,Male,Active,,TEST-249823,2017,High,No,Verified,Neutral
+GOAT000675,Vasco Test,3,675,TSTPCF8549414,Carmen Testkar,Sandeep Testkar,Testkar,ST,Sample-ST-B,247/B,69,Female,Active,,TEST-833271,2019,Neutral,No,Verified,Without Us
+GOAT000676,Vasco Test,3,676,TSTEFF1553360,Anjali Demofam,Rajesh Demofam,Demofam,OBC,Sample-OBC-A,247,49,Female,Active,,TEST-354468,2022,Low,No,Pending Review,Without Us
+GOAT000677,Vasco Test,3,677,TSTGMR7398633,Kavita Fictius,Aliston Fictius,Fictius,ST,Sample-ST-B,248,50,Female,Active,,TEST-674417,2017,Not Contacted,No,Verified,Without Us
+GOAT000678,Vasco Test,3,678,TSTCYV2225576,Carmen Demofam,Yusuf Demofam,Demofam,General,Sample-Gen-A,248,40,Female,Active,,TEST-451786,2017,High,No,Verified,With Us
+GOAT000679,Vasco Test,3,679,TSTTCF3261240,Sushmita Testcar,Vikram Testcar,Testcar,OBC,Sample-OBC-A,248,30,Female,Active,,TEST-086020,2019,Neutral,No,Verified,Neutral
+GOAT000680,Vasco Test,3,680,TSTNYA5212086,Aliston Mockford,Rohan Mockford,Mockford,ST,Sample-ST-A,248,35,Male,Active,,TEST-809832,Never,Not Contacted,No,Verified,Without Us
+GOAT000681,Vasco Test,3,681,TSTMMR3398746,Manuel Placewad,Ganesh Placewad,Placewad,General,Sample-Gen-C,249,74,Male,Active,,TEST-732817,2019,Neutral,No,Verified,Neutral
+GOAT000682,Vasco Test,3,682,TSTPLG2712431,Aliston Exampleker,Sagar Exampleker,Exampleker,ST,Sample-ST-A,249/3,40,Male,Active,,TEST-651601,Never,Not Contacted,No,Verified,Without Us
+GOAT000683,Vasco Test,3,683,TSTAJN3849132,Rohan Demofam,Yusuf Demofam,Demofam,ST,Sample-ST-B,249,61,Male,Active,,TEST-157269,Never,Neutral,No,Verified,Neutral
+GOAT000684,Vasco Test,3,684,TSTTBU8934881,Aliston Fakewala,Joel Fakewala,Fakewala,OBC,Sample-OBC-A,249/2,31,Male,Active,,TEST-259220,2017,Low,No,Pending Review,With Us
+GOAT000685,Vasco Test,3,685,TSTSRW3224808,Rajesh Trialker,Nilesh Trialker,Trialker,ST,Sample-ST-A,250,43,Male,Active,,TEST-918053,Never,High,Yes,Verified,Without Us
+GOAT000686,Vasco Test,3,686,TSTPGB0555353,Ganesh Fakewala,Clive Fakewala,Fakewala,General,Sample-Gen-A,250,42,Male,Active,,TEST-517484,2022,Neutral,No,Pending Review,Without Us
+GOAT000687,Vasco Test,3,687,TSTHDV6065775,Manuel Fakewala,Ganesh Fakewala,Fakewala,General,Sample-Gen-C,250,63,Male,Active,,TEST-739306,2022,Not Contacted,No,Pending Review,With Us
+GOAT000688,Vasco Test,3,688,TSTDCD7977207,Irfan Sampleton,Deepak Sampleton,Sampleton,ST,Sample-ST-A,250,37,Male,Shifted,Moved to another constituency,TEST-756655,2019,Neutral,No,Verified,Neutral
+GOAT000689,Vasco Test,3,689,TSTCJP9495035,Vaishali Fakewala,Sagar Fakewala,Fakewala,General,Sample-Gen-C,251,25,Female,Active,,TEST-623666,2022,Not Contacted,Yes,Verified,Without Us
+GOAT000690,Vasco Test,3,690,TSTRSJ6579038,Sam Test Fictius,Joel Fictius,Fictius,OBC,Sample-OBC-B,251,48,Third Gender,Active,,TEST-459336,2022,Neutral,No,Verified,With Us
+GOAT000691,Vasco Test,3,691,TSTARW8445641,Anjali Synthson,Clive Synthson,Synthson,General,Sample-Gen-A,251,32,Female,Active,,TEST-424006,2019,Not Contacted,No,Verified,Without Us
+GOAT000692,Vasco Test,3,692,TSTQCQ8814300,Clive Trialker,Rohan Trialker,Trialker,OBC,Sample-OBC-A,251,43,Male,Active,,TEST-642054,2019,Not Contacted,Yes,Verified,Without Us
+GOAT000693,Vasco Test,3,693,TSTETH6626340,Sushmita Testcar,Deepak Testcar,Testcar,ST,Sample-ST-B,252,29,Female,Active,,TEST-635840,2019,Low,Yes,Unreachable,Without Us
+GOAT000694,Quepem Test,1,694,TSTWXH3272768,Joel Testcar,Deepak Testcar,Testcar,OBC,Sample-OBC-B,115,51,Male,Inactive,Not found on verification visit,TEST-641723,Never,Neutral,No,Pending Review,Neutral
+GOAT000695,Quepem Test,1,695,TSTFAK4794515,Rohan Sampleton,Irfan Sampleton,Sampleton,ST,Sample-ST-B,115,63,Male,Active,,TEST-527499,2019,Not Contacted,No,Verified,With Us
+GOAT000696,Quepem Test,1,696,TSTJQQ8685777,Carmen Demofam,Aliston Demofam,Demofam,ST,Sample-ST-A,115/2,51,Female,Active,,TEST-399541,Never,High,Yes,Verified,With Us
+GOAT000697,Quepem Test,1,697,TSTVCE5170940,Bindiya Exampleker,Irfan Exampleker,Exampleker,OBC,Sample-OBC-B,115,52,Female,Active,,TEST-250988,2022,High,No,Verified,With Us
+GOAT000698,Quepem Test,1,698,TSTMDR5155683,Dattaram Synthson,Irfan Synthson,Synthson,General,Sample-Gen-C,116,46,Male,Active,,TEST-752128,2017,Not Contacted,Yes,Pending Review,With Us
+GOAT000699,Quepem Test,1,699,TSTQDY9859868,Anjali Fictius,Rohan Fictius,Fictius,General,Sample-Gen-C,116,45,Female,Active,,TEST-949195,Never,High,No,Verified,Without Us
+GOAT000700,Quepem Test,1,700,TSTAFY4112016,Xavier Testkar,Yusuf Testkar,Testkar,General,Sample-Gen-A,116,41,Male,Inactive,Address locked / no response,TEST-179678,Never,Low,No,Verified,Neutral
+GOAT000701,Quepem Test,1,701,TSTNEM1788382,Xavier Devsurn,Xavier Devsurn,Devsurn,General,Sample-Gen-A,116/2,20,Male,Active,,TEST-687575,2019,Not Contacted,No,Pending Review,With Us
+GOAT000702,Quepem Test,1,702,TSTYPU3426850,Sneha Devsurn,Sandeep Devsurn,Devsurn,OBC,Sample-OBC-A,117,60,Female,Inactive,Not found on verification visit,TEST-407040,Never,Low,No,Verified,Neutral
+GOAT000703,Quepem Test,1,703,TSTYBM4002803,Ashwin Exampleker,Rajesh Exampleker,Exampleker,OBC,Sample-OBC-B,117,40,Male,Active,,TEST-276626,Never,Neutral,No,Verified,With Us
+GOAT000704,Quepem Test,1,704,TSTZTR5031609,Rohan Placewad,Joel Placewad,Placewad,OBC,Sample-OBC-A,117/B,33,Male,Active,,TEST-238562,2022,Not Contacted,Yes,Verified,With Us
+GOAT000705,Quepem Test,1,705,TSTTQM9506160,Trisha Dummyji,Joel Dummyji,Dummyji,General,Sample-Gen-B,117,25,Female,Active,,TEST-550740,2022,Neutral,No,Pending Review,Without Us
+GOAT000706,Quepem Test,1,706,TSTCRA9761029,Vaishali Exampleker,Joel Exampleker,Exampleker,General,Sample-Gen-A,118,47,Female,Active,,TEST-553826,2017,Neutral,No,Verified,Without Us
+GOAT000707,Quepem Test,1,707,TSTTPL7891427,Ashwini Dummyji,Sagar Dummyji,Dummyji,General,Sample-Gen-C,118,45,Female,Active,,TEST-072785,2019,Not Contacted,No,Unreachable,Without Us
+GOAT000708,Quepem Test,1,708,TSTFVJ1566486,Rohan Demofam,Irfan Demofam,Demofam,General,Sample-Gen-C,118,27,Male,Active,,TEST-509023,Never,High,No,Verified,Neutral
+GOAT000709,Quepem Test,1,709,TSTQFC6130741,Aliston Fakewala,Sameer Fakewala,Fakewala,ST,Sample-ST-A,118,58,Male,Active,,TEST-367434,2017,High,No,Verified,Without Us
+GOAT000710,Quepem Test,1,710,TSTCPK6528239,Bindiya Synthson,Nilesh Synthson,Synthson,OBC,Sample-OBC-B,119,64,Female,Active,,TEST-692056,2017,Low,Yes,Verified,Without Us
+GOAT000711,Quepem Test,1,711,TSTDLY0170503,Ashwini Demofam,Sameer Demofam,Demofam,OBC,Sample-OBC-B,119,23,Female,Active,,TEST-834428,Never,High,Yes,Verified,With Us
+GOAT000712,Quepem Test,1,712,TSTKGT2639953,Rajesh Mockford,Xavier Mockford,Mockford,ST,Sample-ST-B,119,40,Male,Active,,TEST-325350,2017,High,No,Verified,With Us
+GOAT000713,Quepem Test,1,713,TSTSMP0601274,Celia Testkar,Milind Testkar,Testkar,OBC,Sample-OBC-B,119,84,Female,Active,,TEST-851362,Never,Neutral,No,Pending Review,Without Us
+GOAT000714,Quepem Test,1,714,TSTWGA8937898,Meera Exampleker,Rohan Exampleker,Exampleker,ST,Sample-ST-A,120/1,47,Female,Active,,TEST-664715,2019,Neutral,No,Verified,Without Us
+GOAT000715,Quepem Test,1,715,TSTLEU1219405,Carmen Fictius,Deepak Fictius,Fictius,OBC,Sample-OBC-A,120,47,Female,Active,,TEST-160060,2022,Low,Yes,Verified,Neutral
+GOAT000716,Quepem Test,1,716,TSTZFD7467944,Bindiya Trialker,Prasad Trialker,Trialker,ST,Sample-ST-B,120/2,60,Female,Active,,TEST-291087,2022,Neutral,Yes,Unreachable,Neutral
+GOAT000717,Quepem Test,1,717,TSTGTA4771406,Clive Dummyji,Aliston Dummyji,Dummyji,ST,Sample-ST-B,120/2,72,Male,Active,,TEST-733671,Never,High,No,Pending Review,With Us
+GOAT000718,Quepem Test,1,718,TSTVKY2405256,Deepak Mockford,Dattaram Mockford,Mockford,OBC,Sample-OBC-B,121,45,Male,Active,,TEST-248638,2022,High,Yes,Verified,Neutral
+GOAT000719,Quepem Test,1,719,TSTLWH1792311,Milind Dummyji,Milind Dummyji,Dummyji,OBC,Sample-OBC-B,121,64,Male,Active,,TEST-802761,2017,High,No,Pending Review,Without Us
+GOAT000720,Quepem Test,1,720,TSTZSH4186377,Pooja Testkar,Sameer Testkar,Testkar,General,Sample-Gen-B,121,50,Female,Active,,TEST-469198,Never,High,No,Verified,Without Us
+GOAT000721,Quepem Test,1,721,TSTGRK4959937,Celia Genname,Vikram Genname,Genname,ST,Sample-ST-A,121,33,Female,Active,,TEST-053076,2017,Neutral,No,Verified,With Us
+GOAT000722,Quepem Test,1,722,TSTKAL3345936,Sagar Fakewala,Irfan Fakewala,Fakewala,General,Sample-Gen-C,122,35,Male,Active,,TEST-805510,Never,High,No,Verified,Without Us
+GOAT000723,Quepem Test,1,723,TSTBKG1123056,Yusuf Synthson,Xavier Synthson,Synthson,OBC,Sample-OBC-A,122,31,Male,Active,,TEST-588820,2017,Neutral,No,Verified,Without Us
+GOAT000724,Quepem Test,1,724,TSTGXN4173065,Trisha Sampleton,Clive Sampleton,Sampleton,OBC,Sample-OBC-B,122,24,Female,Active,,TEST-494068,2022,Not Contacted,Yes,Verified,Without Us
+GOAT000725,Quepem Test,1,725,TSTQNH9437749,Pooja Sampleton,Sagar Sampleton,Sampleton,OBC,Sample-OBC-A,122,51,Female,Active,,TEST-129513,Never,Low,No,Verified,Without Us
+GOAT000726,Quepem Test,1,726,TSTNQW4812544,Joel Fakewala,Sagar Fakewala,Fakewala,OBC,Sample-OBC-B,123/2,53,Male,Active,,TEST-893591,2022,Neutral,Yes,Verified,Neutral
+GOAT000727,Quepem Test,2,727,TSTLFU1806736,Reshma Testkar,Nilesh Testkar,Testkar,General,Sample-Gen-B,186,63,Female,Active,,TEST-753591,2017,Not Contacted,Yes,Verified,Neutral
+GOAT000728,Quepem Test,2,728,TSTNHD3333650,Vaishali Synthson,Clive Synthson,Synthson,General,Sample-Gen-B,186,25,Female,Active,,TEST-395874,2022,Low,No,Verified,Neutral
+GOAT000729,Quepem Test,2,729,TSTTRL6589570,Vikram Sampleton,Xavier Sampleton,Sampleton,General,Sample-Gen-C,186/B,44,Male,Inactive,Not found on verification visit,TEST-087488,2022,Neutral,No,Verified,Neutral
+GOAT000730,Quepem Test,2,730,TSTQTK4555420,Manuel Fakewala,Clive Fakewala,Fakewala,General,Sample-Gen-C,186,35,Male,Active,,TEST-536535,2017,Neutral,Yes,Verified,Neutral
+GOAT000731,Quepem Test,2,731,TSTVAK7858052,Rajesh Demofam,Joel Demofam,Demofam,OBC,Sample-OBC-A,187/1,34,Male,Active,,TEST-870780,Never,High,No,Verified,With Us
+GOAT000732,Quepem Test,2,732,TSTUWZ1348477,Sandeep Fakewala,Joel Fakewala,Fakewala,General,Sample-Gen-C,187,41,Male,Active,,TEST-704468,2019,Not Contacted,No,Verified,Without Us
+GOAT000733,Quepem Test,2,733,TSTGBJ5293340,Reshma Trialker,Prasad Trialker,Trialker,General,Sample-Gen-A,187,50,Female,Inactive,Address locked / no response,TEST-566757,2022,High,No,Verified,With Us
+GOAT000734,Quepem Test,2,734,TSTZVR3529529,Joel Testkar,Prasad Testkar,Testkar,ST,Sample-ST-A,187/2,42,Male,Active,,TEST-844082,Never,Low,No,Pending Review,Without Us
+GOAT000735,Quepem Test,2,735,TSTXSR2597205,Ganesh Fictius,Rohan Fictius,Fictius,General,Sample-Gen-A,188,74,Male,Active,,TEST-839371,2019,Neutral,Yes,Verified,Without Us
+GOAT000736,Quepem Test,2,736,TSTGKM2117556,Vaishali Testkar,Deepak Testkar,Testkar,ST,Sample-ST-A,188/1,29,Female,Active,,TEST-557042,2017,Low,No,Verified,Without Us
+GOAT000737,Quepem Test,2,737,TSTGMS0582440,Devika Placename,Ganesh Placename,Placename,General,Sample-Gen-A,188,27,Female,Active,,TEST-698072,2022,Neutral,No,Verified,With Us
+GOAT000738,Quepem Test,2,738,TSTCXK4179490,Anjali Genname,Irfan Genname,Genname,General,Sample-Gen-C,188,81,Female,Active,,TEST-975638,2017,Neutral,No,Pending Review,Without Us
+GOAT000739,Quepem Test,2,739,TSTAML0138126,Nazia Demofam,Aliston Demofam,Demofam,General,Sample-Gen-A,189,28,Female,Active,,TEST-795846,2019,High,Yes,Pending Review,Without Us
+GOAT000740,Quepem Test,2,740,TSTTRX6376448,Dattaram Fictius,Irfan Fictius,Fictius,ST,Sample-ST-B,189,67,Male,Active,,TEST-273057,Never,High,Yes,Verified,Neutral
+GOAT000741,Quepem Test,2,741,TSTXFA4222337,Sneha Sampleton,Sandeep Sampleton,Sampleton,General,Sample-Gen-A,189,60,Female,Active,,TEST-792541,2017,Not Contacted,Yes,Verified,Neutral
+GOAT000742,Quepem Test,2,742,TSTLCE6850759,Manuel Demofam,Yusuf Demofam,Demofam,General,Sample-Gen-B,189,54,Male,Active,,TEST-800324,2019,Neutral,Yes,Verified,Without Us
+GOAT000743,Quepem Test,2,743,TSTDUW4581451,Rajesh Placename,Sagar Placename,Placename,General,Sample-Gen-B,190,37,Male,Shifted,Moved to another constituency,TEST-506454,2022,Neutral,No,Pending Review,Neutral
+GOAT000744,Quepem Test,2,744,TSTCUA4032750,Sagar Demofam,Manuel Demofam,Demofam,General,Sample-Gen-A,190/3,19,Male,Active,,TEST-903817,2017,Not Contacted,No,Verified,With Us
+GOAT000745,Quepem Test,2,745,TSTBBU2321211,Trisha Exampleker,Clive Exampleker,Exampleker,General,Sample-Gen-A,190/1,59,Female,Active,,TEST-036066,2019,High,No,Unreachable,Without Us
+GOAT000746,Quepem Test,2,746,TSTGTT5344668,Carmen Sampleton,Ashwin Sampleton,Sampleton,General,Sample-Gen-B,190/1,50,Female,Active,,TEST-640254,2017,Neutral,Yes,Verified,With Us
+GOAT000747,Quepem Test,2,747,TSTDUW5643273,Ashwini Demofam,Ashwin Demofam,Demofam,OBC,Sample-OBC-A,191,36,Female,Active,,TEST-338273,Never,Not Contacted,Yes,Pending Review,Neutral
+GOAT000748,Quepem Test,2,748,TSTGXS9452306,Carmen Fictius,Dattaram Fictius,Fictius,SC,Sample-SC-A,191,71,Female,Active,,TEST-167532,Never,Neutral,No,Verified,Neutral
+GOAT000749,Quepem Test,2,749,TSTFQX5643290,Manuel Dummyji,Sandeep Dummyji,Dummyji,ST,Sample-ST-B,191,29,Male,Active,,TEST-417155,2022,Neutral,No,Pending Review,With Us
+GOAT000750,Quepem Test,2,750,TSTAXK2211275,Sushmita Placename,Rohan Placename,Placename,General,Sample-Gen-B,191/A,62,Female,Active,,TEST-926899,2022,Not Contacted,Yes,Pending Review,Without Us
+GOAT000751,Quepem Test,2,751,TSTKPN6916732,Prasad Testkar,Sagar Testkar,Testkar,ST,Sample-ST-A,192,39,Male,Active,,TEST-198580,Never,Low,No,Verified,Neutral
+GOAT000752,Quepem Test,2,752,TSTUEF9294489,Rohan Mockford,Sandeep Mockford,Mockford,General,Sample-Gen-B,192/2,26,Male,Active,,TEST-172670,2022,Not Contacted,Yes,Pending Review,Neutral
+GOAT000753,Quepem Test,2,753,TSTUBH8191588,Milind Genname,Sagar Genname,Genname,General,Sample-Gen-A,192,88,Male,Active,,TEST-102656,2022,Not Contacted,No,Verified,Neutral
+GOAT000754,Quepem Test,2,754,TSTPSM9525034,Fatima Dummyji,Rajesh Dummyji,Dummyji,ST,Sample-ST-A,192/B,27,Female,Active,,TEST-892146,2017,Neutral,No,Pending Review,With Us
+GOAT000755,Quepem Test,2,755,TSTCDN8214676,Reshma Sampleton,Vikram Sampleton,Sampleton,SC,Sample-SC-A,193,49,Female,Active,,TEST-609580,Never,Neutral,No,Verified,With Us
+GOAT000756,Quepem Test,2,756,TSTERC2070334,Bindiya Mockford,Nilesh Mockford,Mockford,ST,Sample-ST-A,193,48,Female,Shifted,Moved to another constituency,TEST-396379,Never,Not Contacted,No,Unreachable,Neutral
+GOAT000757,Quepem Test,2,757,TSTQNX3325920,Rajesh Mockford,Sandeep Mockford,Mockford,General,Sample-Gen-B,193/2,30,Male,Active,,TEST-270755,2017,High,No,Verified,Without Us
+GOAT000758,Quepem Test,2,758,TSTKAK0002991,Priya Mockford,Dattaram Mockford,Mockford,General,Sample-Gen-C,193,68,Female,Active,,TEST-474316,2019,Not Contacted,Yes,Unreachable,With Us
+GOAT000759,Quepem Test,2,759,TSTMEN1371251,Ganesh Exampleker,Deepak Exampleker,Exampleker,General,Sample-Gen-C,194,36,Male,Active,,TEST-698111,2022,Neutral,No,Verified,Without Us
+GOAT000760,Quepem Test,3,760,TSTFSV9337417,Prasad Exampleker,Vikram Exampleker,Exampleker,OBC,Sample-OBC-B,275,93,Male,Active,,TEST-482811,2017,High,No,Verified,With Us
+GOAT000761,Quepem Test,3,761,TSTXTH3681770,Kavita Fictius,Sameer Fictius,Fictius,OBC,Sample-OBC-B,275,92,Female,Active,,TEST-158036,2022,Neutral,No,Verified,With Us
+GOAT000762,Quepem Test,3,762,TSTFPU6086949,Sushmita Fictius,Vikram Fictius,Fictius,OBC,Sample-OBC-A,275,22,Female,Inactive,Not found on verification visit,TEST-749696,2019,High,No,Pending Review,Without Us
+GOAT000763,Quepem Test,3,763,TSTLRS3165000,Milind Testcar,Prasad Testcar,Testcar,ST,Sample-ST-B,275,90,Male,Active,,TEST-525786,2022,Low,No,Verified,Without Us
+GOAT000764,Quepem Test,3,764,TSTETQ1632488,Sagar Trialker,Dattaram Trialker,Trialker,ST,Sample-ST-A,276,37,Male,Active,,TEST-280365,2022,Neutral,Yes,Pending Review,Without Us
+GOAT000765,Quepem Test,3,765,TSTCNH2993853,Rutuja Fictius,Deepak Fictius,Fictius,General,Sample-Gen-A,276,67,Female,Active,,TEST-737393,Never,Neutral,Yes,Verified,With Us
+GOAT000766,Quepem Test,3,766,TSTXDL1860149,Joel Placewad,Manuel Placewad,Placewad,General,Sample-Gen-A,276,50,Male,Active,,TEST-358522,2022,Not Contacted,No,Pending Review,Without Us
+GOAT000767,Quepem Test,3,767,TSTAFW5537801,Rajesh Mockford,Dattaram Mockford,Mockford,OBC,Sample-OBC-A,276,70,Male,Active,,TEST-490213,2019,Neutral,No,Verified,Without Us
+GOAT000768,Quepem Test,3,768,TSTKTG4539375,Milind Sampleton,Joel Sampleton,Sampleton,General,Sample-Gen-C,277,34,Male,Active,,TEST-153018,2022,High,No,Pending Review,Without Us
+GOAT000769,Quepem Test,3,769,TSTTQY3661044,Nilesh Placewad,Yusuf Placewad,Placewad,SC,Sample-SC-A,277/2,28,Male,Active,,TEST-234220,2022,Neutral,No,Pending Review,Without Us
+GOAT000770,Quepem Test,3,770,TSTFSK6643862,Yusuf Demofam,Xavier Demofam,Demofam,OBC,Sample-OBC-B,277,18,Male,Active,,TEST-406761,2017,Not Contacted,Yes,Verified,Without Us
+GOAT000771,Quepem Test,3,771,TSTAAT4395591,Reshma Genname,Yusuf Genname,Genname,OBC,Sample-OBC-A,277,61,Female,Active,,TEST-490213,2017,Low,Yes,Verified,Without Us
+GOAT000772,Quepem Test,3,772,TSTYDC7603373,Sagar Mockford,Yusuf Mockford,Mockford,OBC,Sample-OBC-B,278/2,38,Male,Active,,TEST-843098,2019,High,Yes,Verified,Without Us
+GOAT000773,Quepem Test,3,773,TSTLHL1857804,Meera Exampleker,Yusuf Exampleker,Exampleker,General,Sample-Gen-A,278,39,Female,Active,,TEST-637692,2017,Neutral,Yes,Verified,With Us
+GOAT000774,Quepem Test,3,774,TSTQFS2111473,Vikram Fakewala,Ganesh Fakewala,Fakewala,General,Sample-Gen-C,278/A,66,Male,Active,,TEST-719776,Never,Not Contacted,Yes,Verified,Without Us
+GOAT000775,Quepem Test,3,775,TSTRNC4699124,Xavier Devsurn,Sandeep Devsurn,Devsurn,ST,Sample-ST-A,278,30,Male,Active,,TEST-382642,2019,Not Contacted,No,Verified,With Us
+GOAT000776,Quepem Test,3,776,TSTABD7188875,Milind Dummyji,Sagar Dummyji,Dummyji,General,Sample-Gen-C,279,72,Male,Active,,TEST-668784,Never,Neutral,No,Verified,Neutral
+GOAT000777,Quepem Test,3,777,TSTSQG4915345,Sagar Placewad,Sandeep Placewad,Placewad,General,Sample-Gen-A,279,42,Male,Active,,TEST-470203,Never,Not Contacted,No,Verified,Neutral
+GOAT000778,Quepem Test,3,778,TSTRNB9757726,Sagar Fakewala,Yusuf Fakewala,Fakewala,SC,Sample-SC-A,279,68,Male,Active,,TEST-213878,2017,High,Yes,Verified,With Us
+GOAT000779,Quepem Test,3,779,TSTCKY3448509,Yusuf Mockford,Irfan Mockford,Mockford,ST,Sample-ST-B,279,19,Male,Active,,TEST-443006,2019,Neutral,No,Verified,Without Us
+GOAT000780,Quepem Test,3,780,TSTTEE4403095,Sameer Mockford,Ashwin Mockford,Mockford,OBC,Sample-OBC-A,280,36,Male,Active,,TEST-154845,Never,Neutral,No,Verified,With Us
+GOAT000781,Quepem Test,3,781,TSTJBS5245628,Pooja Fakewala,Yusuf Fakewala,Fakewala,OBC,Sample-OBC-B,280,53,Female,Active,,TEST-236097,2019,Not Contacted,No,Verified,Neutral
+GOAT000782,Quepem Test,3,782,TSTYLZ0589099,Priya Sampleton,Deepak Sampleton,Sampleton,ST,Sample-ST-B,280,31,Female,Active,,TEST-687115,2022,Neutral,Yes,Pending Review,With Us
+GOAT000783,Quepem Test,3,783,TSTUBL0087216,Dattaram Placewad,Joel Placewad,Placewad,OBC,Sample-OBC-A,280,100,Male,Active,,TEST-117691,2017,High,No,Pending Review,Neutral
+GOAT000784,Quepem Test,3,784,TSTKAQ6522207,Ashwini Dummyji,Xavier Dummyji,Dummyji,ST,Sample-ST-B,281,78,Female,Active,,TEST-136337,Never,Not Contacted,Yes,Unreachable,With Us
+GOAT000785,Quepem Test,3,785,TSTSMF0146193,Anjali Testkar,Irfan Testkar,Testkar,OBC,Sample-OBC-B,281,32,Female,Shifted,Moved to another constituency,TEST-572600,2022,High,No,Verified,With Us
+GOAT000786,Quepem Test,3,786,TSTTJX6154022,Vikram Mockford,Rohan Mockford,Mockford,General,Sample-Gen-A,281,30,Male,Active,,TEST-589235,2017,Not Contacted,No,Verified,With Us
+GOAT000787,Quepem Test,3,787,TSTXXZ4108676,Irfan Exampleker,Nilesh Exampleker,Exampleker,OBC,Sample-OBC-A,281,55,Male,Active,,TEST-415352,Never,Low,Yes,Verified,With Us
+GOAT000788,Quepem Test,3,788,TSTEFX8937820,Nilesh Testkar,Irfan Testkar,Testkar,SC,Sample-SC-A,282,18,Male,Active,,TEST-846786,Never,Not Contacted,No,Verified,With Us
+GOAT000789,Quepem Test,3,789,TSTPYU6070224,Aliston Genname,Ashwin Genname,Genname,OBC,Sample-OBC-A,282/A,53,Male,Active,,TEST-169390,2022,Not Contacted,No,Verified,Neutral
+GOAT000790,Quepem Test,3,790,TSTXFZ8096967,Deepak Genname,Rohan Genname,Genname,OBC,Sample-OBC-A,282,27,Male,Active,,TEST-789788,2017,Neutral,Yes,Verified,With Us
+GOAT000791,Quepem Test,3,791,TSTCVL6043865,Trisha Fakewala,Dattaram Fakewala,Fakewala,OBC,Sample-OBC-B,282,78,Female,Deceased,Reported deceased by family,TEST-644867,Never,High,No,Verified,With Us
+GOAT000792,Quepem Test,3,792,TSTRCK8156679,Sandeep Genname,Yusuf Genname,Genname,General,Sample-Gen-C,283,47,Male,Active,,TEST-456061,Never,High,Yes,Verified,With Us
+GOAT000793,Curchorem Test,1,793,TSTAAB7914873,Prasad Fakewala,Sandeep Fakewala,Fakewala,General,Sample-Gen-B,299,32,Male,Active,,TEST-308937,Never,Not Contacted,No,Verified,Without Us
+GOAT000794,Curchorem Test,1,794,TSTEGS1958340,Vikram Fakewala,Yusuf Fakewala,Fakewala,ST,Sample-ST-B,299,63,Male,Active,,TEST-508307,2017,Not Contacted,Yes,Verified,Neutral
+GOAT000795,Curchorem Test,1,795,TSTDWK2153809,Manuel Testcar,Sameer Testcar,Testcar,General,Sample-Gen-A,299/3,25,Male,Active,,TEST-594639,2019,Neutral,No,Verified,With Us
+GOAT000796,Curchorem Test,1,796,TSTRQX6927542,Sagar Placewad,Deepak Placewad,Placewad,ST,Sample-ST-B,299,34,Male,Active,,TEST-470623,2017,Not Contacted,No,Verified,Neutral
+GOAT000797,Curchorem Test,1,797,TSTRYR9688298,Sagar Trialker,Rajesh Trialker,Trialker,General,Sample-Gen-C,300,43,Male,Active,,TEST-685758,2019,Neutral,No,Verified,With Us
+GOAT000798,Curchorem Test,1,798,TSTSWA0737375,Dattaram Devsurn,Yusuf Devsurn,Devsurn,OBC,Sample-OBC-A,300,74,Male,Active,,TEST-663879,2019,Not Contacted,No,Verified,Without Us
+GOAT000799,Curchorem Test,1,799,TSTRSF9015336,Rohan Testcar,Dattaram Testcar,Testcar,General,Sample-Gen-A,300,74,Male,Active,,TEST-985273,Never,Neutral,No,Verified,Neutral
+GOAT000800,Curchorem Test,1,800,TSTTXC2309138,Prasad Testcar,Deepak Testcar,Testcar,ST,Sample-ST-A,300,30,Male,Active,,TEST-876830,2019,Low,No,Verified,Without Us
+GOAT000801,Curchorem Test,1,801,TSTQXB2049383,Irfan Synthson,Deepak Synthson,Synthson,ST,Sample-ST-B,301,18,Male,Active,,TEST-330640,2017,Low,No,Verified,Without Us
+GOAT000802,Curchorem Test,1,802,TSTWEL8145557,Kavita Demofam,Xavier Demofam,Demofam,General,Sample-Gen-A,301,38,Female,Active,,TEST-868347,2019,Not Contacted,No,Verified,With Us
+GOAT000803,Curchorem Test,1,803,TSTQDV9742899,Fatima Mockford,Milind Mockford,Mockford,General,Sample-Gen-C,301/B,58,Female,Inactive,Address locked / no response,TEST-793036,Never,Not Contacted,Yes,Pending Review,Neutral
+GOAT000804,Curchorem Test,1,804,TSTPUF2133316,Celia Synthson,Sandeep Synthson,Synthson,OBC,Sample-OBC-A,301,30,Female,Active,,TEST-162206,2022,Low,Yes,Verified,Neutral
+GOAT000805,Curchorem Test,1,805,TSTSCA1599637,Vaishali Testkar,Sagar Testkar,Testkar,General,Sample-Gen-A,302,38,Female,Active,,TEST-868654,2022,Neutral,No,Verified,Neutral
+GOAT000806,Curchorem Test,1,806,TSTFMU1015406,Deepak Genname,Sameer Genname,Genname,ST,Sample-ST-A,302,46,Male,Active,,TEST-152503,2019,Neutral,No,Verified,Neutral
+GOAT000807,Curchorem Test,1,807,TSTYRX1337060,Pooja Trialker,Manuel Trialker,Trialker,General,Sample-Gen-B,302,25,Female,Active,,TEST-755502,Never,Not Contacted,Yes,Pending Review,With Us
+GOAT000808,Curchorem Test,1,808,TSTWHF2051026,Nazia Mockford,Dattaram Mockford,Mockford,OBC,Sample-OBC-B,302,53,Female,Active,,TEST-088640,2022,Neutral,Yes,Pending Review,With Us
+GOAT000809,Curchorem Test,1,809,TSTFKA7534400,Sandeep Dummyji,Manuel Dummyji,Dummyji,OBC,Sample-OBC-A,303,71,Male,Active,,TEST-256094,2022,Neutral,Yes,Verified,Without Us
+GOAT000810,Curchorem Test,1,810,TSTQVH2361338,Fatima Devsurn,Rohan Devsurn,Devsurn,OBC,Sample-OBC-B,303,33,Female,Active,,TEST-450177,2019,High,No,Verified,With Us
+GOAT000811,Curchorem Test,1,811,TSTFAJ2058429,Meera Devsurn,Dattaram Devsurn,Devsurn,SC,Sample-SC-A,303,53,Female,Active,,TEST-414894,2017,Neutral,Yes,Verified,Neutral
+GOAT000812,Curchorem Test,1,812,TSTHRC1513548,Vaishali Testkar,Irfan Testkar,Testkar,ST,Sample-ST-B,303,31,Female,Active,,TEST-091840,2019,Neutral,No,Verified,With Us
+GOAT000813,Curchorem Test,1,813,TSTWUP1977916,Loretta Trialker,Irfan Trialker,Trialker,OBC,Sample-OBC-B,304,52,Female,Active,,TEST-546642,2017,High,No,Verified,Without Us
+GOAT000814,Curchorem Test,1,814,TSTCSU9684657,Joel Fictius,Rajesh Fictius,Fictius,General,Sample-Gen-B,304,23,Male,Active,,TEST-152110,Never,High,No,Verified,Neutral
+GOAT000815,Curchorem Test,1,815,TSTCQR9800288,Milind Devsurn,Nilesh Devsurn,Devsurn,OBC,Sample-OBC-B,304,45,Male,Inactive,Not found on verification visit,TEST-154345,2022,High,No,Verified,Neutral
+GOAT000816,Curchorem Test,1,816,TSTCWF8768059,Reshma Mockford,Manuel Mockford,Mockford,ST,Sample-ST-A,304,50,Female,Active,,TEST-156295,Never,Low,No,Verified,Without Us
+GOAT000817,Curchorem Test,1,817,TSTUBS8266737,Rohan Devsurn,Rajesh Devsurn,Devsurn,OBC,Sample-OBC-B,305/B,27,Male,Active,,TEST-824835,2022,Neutral,No,Verified,Without Us
+GOAT000818,Curchorem Test,1,818,TSTTHX0799244,Joel Testkar,Ashwin Testkar,Testkar,ST,Sample-ST-A,305,29,Male,Active,,TEST-781806,2017,High,Yes,Unreachable,Neutral
+GOAT000819,Curchorem Test,1,819,TSTUQA7436390,Carmen Dummyji,Manuel Dummyji,Dummyji,OBC,Sample-OBC-A,305,22,Female,Active,,TEST-875303,2022,Neutral,No,Verified,With Us
+GOAT000820,Curchorem Test,1,820,TSTKBX2614061,Milind Genname,Dattaram Genname,Genname,General,Sample-Gen-B,305,65,Male,Active,,TEST-471670,Never,Low,No,Pending Review,With Us
+GOAT000821,Curchorem Test,1,821,TSTCPR3229826,Carmen Fictius,Vikram Fictius,Fictius,OBC,Sample-OBC-A,306/3,59,Female,Active,,TEST-491239,2022,Not Contacted,No,Verified,Neutral
+GOAT000822,Curchorem Test,1,822,TSTQQB1036330,Yusuf Testcar,Ashwin Testcar,Testcar,General,Sample-Gen-B,306/3,36,Male,Active,,TEST-908233,Never,Not Contacted,No,Verified,Neutral
+GOAT000823,Curchorem Test,1,823,TSTYLE1323500,Carmen Mockford,Rajesh Mockford,Mockford,OBC,Sample-OBC-A,306,19,Female,Active,,TEST-092335,2019,High,No,Pending Review,Neutral
+GOAT000824,Curchorem Test,1,824,TSTQYG4195467,Rohan Exampleker,Ashwin Exampleker,Exampleker,SC,Sample-SC-A,306,23,Male,Active,,TEST-514225,2019,Neutral,No,Pending Review,With Us
+GOAT000825,Curchorem Test,1,825,TSTPXN6329460,Nilesh Demofam,Nilesh Demofam,Demofam,General,Sample-Gen-C,307,34,Male,Active,,TEST-280817,2017,High,No,Pending Review,With Us
+GOAT000826,Curchorem Test,2,826,TSTTRS5445544,Manuel Trialker,Ashwin Trialker,Trialker,General,Sample-Gen-B,217,35,Male,Active,,TEST-259222,2017,High,Yes,Pending Review,Neutral
+GOAT000827,Curchorem Test,2,827,TSTKVL7035596,Sneha Exampleker,Ganesh Exampleker,Exampleker,OBC,Sample-OBC-A,217,64,Female,Active,,TEST-729791,2019,Not Contacted,No,Verified,Without Us
+GOAT000828,Curchorem Test,2,828,TSTJBV7215085,Deepak Sampleton,Nilesh Sampleton,Sampleton,OBC,Sample-OBC-B,217,51,Male,Active,,TEST-674772,2022,Neutral,Yes,Verified,Neutral
+GOAT000829,Curchorem Test,2,829,TSTUNG2788615,Nilesh Testcar,Vikram Testcar,Testcar,General,Sample-Gen-C,217,63,Male,Active,,TEST-783904,2019,Neutral,Yes,Pending Review,Neutral
+GOAT000830,Curchorem Test,2,830,TSTJKM8340142,Rajesh Exampleker,Vikram Exampleker,Exampleker,OBC,Sample-OBC-B,218,46,Male,Active,,TEST-653994,2017,High,No,Verified,With Us
+GOAT000831,Curchorem Test,2,831,TSTXHW4814123,Loretta Genname,Ashwin Genname,Genname,OBC,Sample-OBC-A,218/B,33,Female,Active,,TEST-077088,Never,Neutral,No,Verified,Neutral
+GOAT000832,Curchorem Test,2,832,TSTTUX8974452,Rutuja Synthson,Ashwin Synthson,Synthson,OBC,Sample-OBC-B,218,32,Female,Active,,TEST-987131,2019,Low,Yes,Verified,With Us
+GOAT000833,Curchorem Test,2,833,TSTTVJ3522229,Bindiya Mockford,Dattaram Mockford,Mockford,OBC,Sample-OBC-B,218/A,50,Female,Active,,TEST-057608,2019,Not Contacted,No,Verified,Without Us
+GOAT000834,Curchorem Test,2,834,TSTVQU3406557,Joel Trialker,Deepak Trialker,Trialker,ST,Sample-ST-A,219,71,Male,Active,,TEST-209707,2022,Not Contacted,No,Unreachable,Neutral
+GOAT000835,Curchorem Test,2,835,TSTTTK6885167,Sameer Testkar,Prasad Testkar,Testkar,OBC,Sample-OBC-B,219,59,Male,Active,,TEST-957440,Never,Neutral,No,Verified,Without Us
+GOAT000836,Curchorem Test,2,836,TSTMFN1123203,Ashwin Fakewala,Yusuf Fakewala,Fakewala,General,Sample-Gen-C,219,49,Male,Active,,TEST-514202,2019,High,Yes,Verified,Neutral
+GOAT000837,Curchorem Test,2,837,TSTSXF5689576,Joel Sampleton,Sandeep Sampleton,Sampleton,OBC,Sample-OBC-A,219,33,Male,Active,,TEST-032197,2019,Not Contacted,No,Verified,Without Us
+GOAT000838,Curchorem Test,2,838,TSTYYU3115388,Bindiya Devsurn,Nilesh Devsurn,Devsurn,General,Sample-Gen-A,220/B,86,Female,Active,,TEST-294383,2019,Neutral,Yes,Verified,With Us
+GOAT000839,Curchorem Test,2,839,TSTNYC8779902,Rajesh Synthson,Deepak Synthson,Synthson,ST,Sample-ST-B,220,33,Male,Shifted,Moved to another constituency,TEST-715902,2017,Neutral,No,Verified,Neutral
+GOAT000840,Curchorem Test,2,840,TSTHKE0831002,Carmen Fictius,Deepak Fictius,Fictius,General,Sample-Gen-C,220,74,Female,Active,,TEST-151929,2022,Not Contacted,Yes,Pending Review,Neutral
+GOAT000841,Curchorem Test,2,841,TSTVHX1595046,Dattaram Devsurn,Sandeep Devsurn,Devsurn,General,Sample-Gen-C,220,18,Male,Inactive,Address locked / no response,TEST-634772,2017,Neutral,No,Verified,Without Us
+GOAT000842,Curchorem Test,2,842,TSTDGV1545166,Ganesh Fictius,Rajesh Fictius,Fictius,ST,Sample-ST-A,221,18,Male,Active,,TEST-088876,2022,Low,No,Unreachable,With Us
+GOAT000843,Curchorem Test,2,843,TSTYRM7547109,Irfan Exampleker,Ashwin Exampleker,Exampleker,OBC,Sample-OBC-B,221,75,Male,Active,,TEST-705176,2022,Low,No,Unreachable,Without Us
+GOAT000844,Curchorem Test,2,844,TSTRSD6503207,Prasad Fakewala,Xavier Fakewala,Fakewala,SC,Sample-SC-A,221,63,Male,Active,,TEST-170659,2017,High,No,Verified,Without Us
+GOAT000845,Curchorem Test,2,845,TSTZGA9384154,Yusuf Exampleker,Nilesh Exampleker,Exampleker,ST,Sample-ST-B,221,41,Male,Active,,TEST-205754,2022,High,No,Verified,With Us
+GOAT000846,Curchorem Test,2,846,TSTKYM5648762,Loretta Trialker,Ganesh Trialker,Trialker,OBC,Sample-OBC-A,222,21,Female,Active,,TEST-800071,2019,Not Contacted,Yes,Verified,Without Us
+GOAT000847,Curchorem Test,2,847,TSTPQX9420571,Nazia Exampleker,Clive Exampleker,Exampleker,OBC,Sample-OBC-B,222/3,53,Female,Active,,TEST-287924,2022,Low,No,Verified,Without Us
+GOAT000848,Curchorem Test,2,848,TSTXND5075130,Nazia Exampleker,Clive Exampleker,Exampleker,SC,Sample-SC-A,222,63,Female,Active,,TEST-517951,2019,Neutral,No,Verified,Neutral
+GOAT000849,Curchorem Test,2,849,TSTRBM8675156,Nilesh Testkar,Ganesh Testkar,Testkar,OBC,Sample-OBC-B,222/2,53,Male,Active,,TEST-758412,2017,Neutral,Yes,Pending Review,Without Us
+GOAT000850,Curchorem Test,2,850,TSTJGK7036314,Pooja Testkar,Rajesh Testkar,Testkar,SC,Sample-SC-A,223,87,Female,Deceased,Reported deceased by family,TEST-786764,2017,Neutral,No,Verified,Neutral
+GOAT000851,Curchorem Test,2,851,TSTYDN7727644,Sneha Synthson,Aliston Synthson,Synthson,OBC,Sample-OBC-A,223,43,Female,Active,,TEST-807561,2019,Neutral,Yes,Verified,With Us
+GOAT000852,Curchorem Test,2,852,TSTTCJ2402136,Kavita Testkar,Aliston Testkar,Testkar,ST,Sample-ST-A,223/1,28,Female,Active,,TEST-842754,2017,Not Contacted,No,Pending Review,Without Us
+GOAT000853,Curchorem Test,2,853,TSTRSV3098997,Loretta Testkar,Vikram Testkar,Testkar,OBC,Sample-OBC-A,223,48,Female,Active,,TEST-167834,2022,Low,No,Verified,With Us
+GOAT000854,Curchorem Test,2,854,TSTKLQ8880755,Rutuja Sampleton,Rohan Sampleton,Sampleton,OBC,Sample-OBC-B,224,30,Female,Active,,TEST-293452,Never,Neutral,Yes,Verified,Neutral
+GOAT000855,Curchorem Test,2,855,TSTUJP2437500,Yusuf Trialker,Rajesh Trialker,Trialker,General,Sample-Gen-C,224/1,49,Male,Active,,TEST-425562,2022,Neutral,No,Pending Review,Neutral
+GOAT000856,Curchorem Test,2,856,TSTSHC2549619,Manuel Testkar,Nilesh Testkar,Testkar,General,Sample-Gen-B,224/2,42,Male,Active,,TEST-826849,2022,Not Contacted,No,Verified,Neutral
+GOAT000857,Curchorem Test,2,857,TSTTMC5832618,Vaishali Fakewala,Sagar Fakewala,Fakewala,General,Sample-Gen-A,224,59,Female,Active,,TEST-454136,2017,Neutral,No,Unreachable,Without Us
+GOAT000858,Curchorem Test,2,858,TSTUKF7693001,Rohan Exampleker,Milind Exampleker,Exampleker,SC,Sample-SC-A,225,44,Male,Active,,TEST-079726,Never,Low,No,Verified,Neutral
+GOAT000859,Curchorem Test,3,859,TSTAME8103660,Reshma Fictius,Xavier Fictius,Fictius,OBC,Sample-OBC-B,228,48,Female,Active,,TEST-952937,2017,Low,Yes,Pending Review,Neutral
+GOAT000860,Curchorem Test,3,860,TSTYLK2974287,Sushmita Fakewala,Sagar Fakewala,Fakewala,OBC,Sample-OBC-B,228/3,44,Female,Active,,TEST-175767,2019,Neutral,No,Verified,Without Us
+GOAT000861,Curchorem Test,3,861,TSTMHQ4893774,Aliston Devsurn,Vikram Devsurn,Devsurn,General,Sample-Gen-C,228,26,Male,Active,,TEST-601693,2019,Not Contacted,No,Pending Review,Without Us
+GOAT000862,Curchorem Test,3,862,TSTJYS2789771,Nazia Genname,Rohan Genname,Genname,General,Sample-Gen-C,228,18,Female,Active,,TEST-851859,Never,Not Contacted,No,Pending Review,Without Us
+GOAT000863,Curchorem Test,3,863,TSTZWV8373962,Milind Placename,Rajesh Placename,Placename,ST,Sample-ST-A,229,100,Male,Active,,TEST-801465,2019,Neutral,No,Pending Review,Neutral
+GOAT000864,Curchorem Test,3,864,TSTVRC5494307,Prasad Fictius,Nilesh Fictius,Fictius,ST,Sample-ST-A,229,43,Male,Active,,TEST-919612,Never,High,Yes,Verified,Neutral
+GOAT000865,Curchorem Test,3,865,TSTMUY4470464,Irfan Testkar,Vikram Testkar,Testkar,General,Sample-Gen-A,229,33,Male,Active,,TEST-145900,2022,Not Contacted,No,Verified,Without Us
+GOAT000866,Curchorem Test,3,866,TSTHNV2281867,Vikram Dummyji,Ashwin Dummyji,Dummyji,OBC,Sample-OBC-B,229,42,Male,Active,,TEST-405830,2022,High,Yes,Verified,Without Us
+GOAT000867,Curchorem Test,3,867,TSTVZS5610850,Milind Fakewala,Rajesh Fakewala,Fakewala,OBC,Sample-OBC-B,230,48,Male,Active,,TEST-977621,2022,Not Contacted,No,Verified,With Us
+GOAT000868,Curchorem Test,3,868,TSTUPN3208927,Sushmita Testcar,Dattaram Testcar,Testcar,General,Sample-Gen-A,230/B,82,Female,Active,,TEST-940147,2017,Low,No,Verified,With Us
+GOAT000869,Curchorem Test,3,869,TSTDBB8092035,Vaishali Sampleton,Ashwin Sampleton,Sampleton,OBC,Sample-OBC-A,230,42,Female,Active,,TEST-932630,2017,Neutral,No,Pending Review,Without Us
+GOAT000870,Curchorem Test,3,870,TSTGYK3928765,Sneha Synthson,Joel Synthson,Synthson,General,Sample-Gen-C,230,42,Female,Active,,TEST-044050,2019,Low,Yes,Verified,Without Us
+GOAT000871,Curchorem Test,3,871,TSTSFB7702277,Reshma Placewad,Sandeep Placewad,Placewad,OBC,Sample-OBC-B,231,41,Female,Active,,TEST-967576,2017,Neutral,No,Verified,With Us
+GOAT000872,Curchorem Test,3,872,TSTJGM4759872,Bindiya Synthson,Sagar Synthson,Synthson,ST,Sample-ST-B,231,18,Female,Active,,TEST-721030,Never,Low,No,Pending Review,Without Us
+GOAT000873,Curchorem Test,3,873,TSTJYS7562653,Aliston Devsurn,Milind Devsurn,Devsurn,OBC,Sample-OBC-B,231,70,Male,Active,,TEST-571352,2019,Neutral,No,Pending Review,Neutral
+GOAT000874,Curchorem Test,3,874,TSTMUE5812417,Milind Dummyji,Ashwin Dummyji,Dummyji,General,Sample-Gen-C,231/3,51,Male,Active,,TEST-074445,Never,Not Contacted,No,Verified,Neutral
+GOAT000875,Curchorem Test,3,875,TSTFQF2047089,Pooja Testcar,Dattaram Testcar,Testcar,SC,Sample-SC-A,232,22,Female,Active,,TEST-211927,2019,Neutral,No,Unreachable,Neutral
+GOAT000876,Curchorem Test,3,876,TSTYGX5249215,Sneha Mockford,Ashwin Mockford,Mockford,General,Sample-Gen-A,232,32,Female,Active,,TEST-134803,2022,Low,No,Pending Review,Without Us
+GOAT000877,Curchorem Test,3,877,TSTPRL3607912,Nazia Demofam,Yusuf Demofam,Demofam,OBC,Sample-OBC-B,232,73,Female,Active,,TEST-938489,2017,Neutral,Yes,Verified,Without Us
+GOAT000878,Curchorem Test,3,878,TSTDHJ4519531,Pooja Fakewala,Prasad Fakewala,Fakewala,OBC,Sample-OBC-B,232,74,Female,Active,,TEST-184862,Never,Low,Yes,Verified,With Us
+GOAT000879,Curchorem Test,3,879,TSTJJG3566608,Sandeep Genname,Rohan Genname,Genname,OBC,Sample-OBC-A,233/2,25,Male,Active,,TEST-117708,2022,High,No,Verified,Without Us
+GOAT000880,Curchorem Test,3,880,TSTEAZ5496256,Rohan Placewad,Sameer Placewad,Placewad,OBC,Sample-OBC-B,233,54,Male,Active,,TEST-057259,Never,Neutral,No,Pending Review,Without Us
+GOAT000881,Curchorem Test,3,881,TSTQWM1635081,Priya Devsurn,Ashwin Devsurn,Devsurn,General,Sample-Gen-A,233,36,Female,Active,,TEST-640014,2022,Neutral,No,Verified,With Us
+GOAT000882,Curchorem Test,3,882,TSTLFQ4210739,Vikram Fakewala,Dattaram Fakewala,Fakewala,ST,Sample-ST-B,233,48,Male,Active,,TEST-396331,2022,Low,No,Pending Review,Without Us
+GOAT000883,Curchorem Test,3,883,TSTTFY4748213,Riya Test Synthson,Deepak Synthson,Synthson,General,Sample-Gen-B,234,64,Third Gender,Active,,TEST-616999,2019,Low,No,Verified,With Us
+GOAT000884,Curchorem Test,3,884,TSTRRD4896750,Dattaram Genname,Xavier Genname,Genname,General,Sample-Gen-B,234,36,Male,Active,,TEST-865729,2022,Neutral,Yes,Verified,Without Us
+GOAT000885,Curchorem Test,3,885,TSTXSD2914839,Xavier Mockford,Vikram Mockford,Mockford,General,Sample-Gen-A,234/1,37,Male,Active,,TEST-077289,2019,Neutral,Yes,Unreachable,Without Us
+GOAT000886,Curchorem Test,3,886,TSTUUQ6944992,Milind Placewad,Rohan Placewad,Placewad,ST,Sample-ST-A,234,37,Male,Active,,TEST-431527,2017,Not Contacted,No,Pending Review,Without Us
+GOAT000887,Curchorem Test,3,887,TSTLMW7360912,Deepak Dummyji,Nilesh Dummyji,Dummyji,OBC,Sample-OBC-A,235/B,35,Male,Active,,TEST-484863,2022,Low,No,Verified,Without Us
+GOAT000888,Curchorem Test,3,888,TSTQEZ3552427,Aliston Dummyji,Ganesh Dummyji,Dummyji,OBC,Sample-OBC-B,235,59,Male,Active,,TEST-640327,2019,Neutral,No,Pending Review,Neutral
+GOAT000889,Curchorem Test,3,889,TSTVDF3300210,Xavier Sampleton,Sagar Sampleton,Sampleton,General,Sample-Gen-C,235/B,68,Male,Active,,TEST-242651,2019,Not Contacted,Yes,Pending Review,Neutral
+GOAT000890,Curchorem Test,3,890,TSTWDF8045588,Yusuf Trialker,Sandeep Trialker,Trialker,ST,Sample-ST-A,235,59,Male,Active,,TEST-930518,2017,High,No,Pending Review,Without Us
+GOAT000891,Curchorem Test,3,891,TSTFZR1228471,Ashwini Dummyji,Joel Dummyji,Dummyji,SC,Sample-SC-A,236,49,Female,Shifted,Moved outside Goa,TEST-834194,Never,High,No,Verified,Neutral
+GOAT000892,Canacona Test,1,892,TSTEFZ0907009,Kavita Sampleton,Prasad Sampleton,Sampleton,General,Sample-Gen-A,275,36,Female,Active,,TEST-536540,Never,Neutral,No,Verified,With Us
+GOAT000893,Canacona Test,1,893,TSTSTC8345966,Aliston Dummyji,Manuel Dummyji,Dummyji,OBC,Sample-OBC-B,275,63,Male,Active,,TEST-632545,Never,High,No,Unreachable,Neutral
+GOAT000894,Canacona Test,1,894,TSTRLJ2427792,Rutuja Placewad,Deepak Placewad,Placewad,OBC,Sample-OBC-A,275,35,Female,Active,,TEST-791684,2022,High,No,Verified,With Us
+GOAT000895,Canacona Test,1,895,TSTLJW3414306,Celia Placewad,Ashwin Placewad,Placewad,OBC,Sample-OBC-B,275,20,Female,Active,,TEST-245935,2022,Neutral,No,Pending Review,With Us
+GOAT000896,Canacona Test,1,896,TSTKSM5143560,Nilesh Sampleton,Rajesh Sampleton,Sampleton,OBC,Sample-OBC-B,276/A,27,Male,Active,,TEST-244702,2019,Neutral,Yes,Verified,With Us
+GOAT000897,Canacona Test,1,897,TSTKKA7722605,Yusuf Exampleker,Nilesh Exampleker,Exampleker,General,Sample-Gen-A,276,50,Male,Deceased,Reported deceased by family,TEST-546251,2019,Low,Yes,Verified,Neutral
+GOAT000898,Canacona Test,1,898,TSTQKD1760121,Devika Synthson,Joel Synthson,Synthson,ST,Sample-ST-B,276/3,49,Female,Active,,TEST-435410,2017,Neutral,No,Verified,Without Us
+GOAT000899,Canacona Test,1,899,TSTTVW2152260,Dattaram Devsurn,Sameer Devsurn,Devsurn,General,Sample-Gen-A,276,53,Male,Active,,TEST-759344,2019,High,No,Pending Review,Without Us
+GOAT000900,Canacona Test,1,900,TSTWFB3208156,Prasad Demofam,Xavier Demofam,Demofam,OBC,Sample-OBC-B,277,59,Male,Active,,TEST-615810,2017,High,No,Verified,Neutral
+GOAT000901,Canacona Test,1,901,TSTQTW3658745,Reshma Synthson,Sagar Synthson,Synthson,SC,Sample-SC-A,277/A,51,Female,Active,,TEST-857888,2022,Not Contacted,No,Verified,With Us
+GOAT000902,Canacona Test,1,902,TSTSHL5452093,Meera Fictius,Rajesh Fictius,Fictius,General,Sample-Gen-A,277/3,63,Female,Active,,TEST-962318,2017,High,Yes,Verified,Neutral
+GOAT000903,Canacona Test,1,903,TSTAFZ4266946,Celia Sampleton,Rajesh Sampleton,Sampleton,General,Sample-Gen-A,277,30,Female,Active,,TEST-464207,2019,Neutral,Yes,Verified,Without Us
+GOAT000904,Canacona Test,1,904,TSTJYK0809662,Loretta Dummyji,Ashwin Dummyji,Dummyji,General,Sample-Gen-A,278,61,Female,Active,,TEST-483975,2019,High,No,Verified,Neutral
+GOAT000905,Canacona Test,1,905,TSTABX7004986,Aliston Mockford,Nilesh Mockford,Mockford,General,Sample-Gen-B,278,43,Male,Active,,TEST-554828,2017,Not Contacted,No,Unreachable,Neutral
+GOAT000906,Canacona Test,1,906,TSTVJQ4226354,Trisha Exampleker,Aliston Exampleker,Exampleker,OBC,Sample-OBC-A,278,18,Female,Active,,TEST-209229,2022,Not Contacted,No,Verified,Without Us
+GOAT000907,Canacona Test,1,907,TSTQRL1498761,Meera Fakewala,Sameer Fakewala,Fakewala,OBC,Sample-OBC-A,278,58,Female,Inactive,Not found on verification visit,TEST-343779,2019,Neutral,No,Pending Review,Without Us
+GOAT000908,Canacona Test,1,908,TSTPUX4640036,Manuel Placewad,Sandeep Placewad,Placewad,ST,Sample-ST-B,279,58,Male,Active,,TEST-562092,Never,Low,No,Verified,With Us
+GOAT000909,Canacona Test,1,909,TSTAYR6348272,Ashwin Demofam,Sameer Demofam,Demofam,ST,Sample-ST-A,279/3,40,Male,Active,,TEST-734855,2017,Not Contacted,Yes,Verified,With Us
+GOAT000910,Canacona Test,1,910,TSTSTB3005122,Rutuja Mockford,Irfan Mockford,Mockford,ST,Sample-ST-A,279,37,Female,Active,,TEST-300098,2019,Neutral,No,Verified,Without Us
+GOAT000911,Canacona Test,1,911,TSTPKD6206548,Anjali Placename,Joel Placename,Placename,General,Sample-Gen-C,279/B,63,Female,Active,,TEST-867687,Never,Low,No,Unreachable,With Us
+GOAT000912,Canacona Test,1,912,TSTKRR7814764,Ganesh Exampleker,Yusuf Exampleker,Exampleker,ST,Sample-ST-B,280/A,19,Male,Active,,TEST-475981,2022,Not Contacted,Yes,Verified,Without Us
+GOAT000913,Canacona Test,1,913,TSTVVX1825663,Ashwin Fakewala,Rajesh Fakewala,Fakewala,OBC,Sample-OBC-B,280,35,Male,Active,,TEST-691818,2019,Low,No,Unreachable,Neutral
+GOAT000914,Canacona Test,1,914,TSTBGQ5340375,Ashwin Mockford,Sagar Mockford,Mockford,General,Sample-Gen-C,280,38,Male,Active,,TEST-588072,Never,Not Contacted,No,Verified,With Us
+GOAT000915,Canacona Test,1,915,TSTKTF1507136,Loretta Dummyji,Deepak Dummyji,Dummyji,SC,Sample-SC-A,280/1,65,Female,Active,,TEST-994117,2017,High,No,Unreachable,Without Us
+GOAT000916,Canacona Test,1,916,TSTBSZ9425139,Joel Dummyji,Dattaram Dummyji,Dummyji,ST,Sample-ST-A,281,50,Male,Active,,TEST-561720,2022,Not Contacted,No,Verified,Neutral
+GOAT000917,Canacona Test,1,917,TSTRDM9811865,Yusuf Genname,Nilesh Genname,Genname,SC,Sample-SC-A,281,25,Male,Active,,TEST-096512,2019,Neutral,Yes,Verified,Neutral
+GOAT000918,Canacona Test,1,918,TSTSUF3067307,Ganesh Trialker,Nilesh Trialker,Trialker,OBC,Sample-OBC-A,281/A,32,Male,Active,,TEST-526474,2019,Low,Yes,Verified,Without Us
+GOAT000919,Canacona Test,1,919,TSTFSE2182932,Clive Placename,Ashwin Placename,Placename,General,Sample-Gen-C,281/B,57,Male,Active,,TEST-041316,Never,High,Yes,Verified,Without Us
+GOAT000920,Canacona Test,1,920,TSTACK5062730,Rutuja Testcar,Ashwin Testcar,Testcar,General,Sample-Gen-B,282/2,48,Female,Active,,TEST-020390,2017,Low,No,Verified,Neutral
+GOAT000921,Canacona Test,1,921,TSTTEH1312169,Nilesh Demofam,Milind Demofam,Demofam,ST,Sample-ST-A,282/A,44,Male,Active,,TEST-694570,2022,Neutral,No,Verified,Neutral
+GOAT000922,Canacona Test,1,922,TSTCXU8368475,Trisha Devsurn,Dattaram Devsurn,Devsurn,OBC,Sample-OBC-A,282,29,Female,Shifted,Moved outside Goa,TEST-138137,Never,Neutral,Yes,Verified,Without Us
+GOAT000923,Canacona Test,1,923,TSTDQX3797638,Dattaram Fictius,Sandeep Fictius,Fictius,OBC,Sample-OBC-A,282,20,Male,Active,,TEST-150888,Never,Low,Yes,Pending Review,Without Us
+GOAT000924,Canacona Test,1,924,TSTSCK5989590,Ganesh Devsurn,Prasad Devsurn,Devsurn,OBC,Sample-OBC-A,283,19,Male,Deceased,Reported deceased by family,TEST-749427,2017,High,No,Pending Review,Neutral
+GOAT000925,Canacona Test,2,925,TSTFWQ6585469,Manuel Sampleton,Irfan Sampleton,Sampleton,SC,Sample-SC-A,86/2,22,Male,Active,,TEST-094311,2019,High,No,Unreachable,Neutral
+GOAT000926,Canacona Test,2,926,TSTBXP6442567,Meera Sampleton,Clive Sampleton,Sampleton,OBC,Sample-OBC-B,86,67,Female,Active,,TEST-577946,2022,Neutral,No,Pending Review,Without Us
+GOAT000927,Canacona Test,2,927,TSTJPS0823659,Priya Devsurn,Sagar Devsurn,Devsurn,ST,Sample-ST-B,86,25,Female,Active,,TEST-373624,2019,Low,No,Unreachable,Without Us
+GOAT000928,Canacona Test,2,928,TSTWSB4688438,Farheen Dummyji,Aliston Dummyji,Dummyji,OBC,Sample-OBC-B,86,40,Female,Active,,TEST-359230,2022,Neutral,No,Pending Review,Neutral
+GOAT000929,Canacona Test,2,929,TSTUTF7996314,Rohan Testkar,Rohan Testkar,Testkar,OBC,Sample-OBC-A,87/B,37,Male,Active,,TEST-945393,2019,Neutral,No,Verified,Without Us
+GOAT000930,Canacona Test,2,930,TSTJLZ9101219,Sameer Fictius,Ashwin Fictius,Fictius,OBC,Sample-OBC-B,87/B,45,Male,Active,,TEST-468573,2017,Neutral,Yes,Unreachable,Without Us
+GOAT000931,Canacona Test,2,931,TSTKXE1966632,Sagar Placewad,Xavier Placewad,Placewad,SC,Sample-SC-A,87,56,Male,Active,,TEST-477834,2019,Not Contacted,No,Verified,Without Us
+GOAT000932,Canacona Test,2,932,TSTVFD4956280,Rohan Synthson,Sagar Synthson,Synthson,OBC,Sample-OBC-B,87,60,Male,Active,,TEST-444583,2017,Neutral,No,Verified,Without Us
+GOAT000933,Canacona Test,2,933,TSTUAR9079610,Loretta Fakewala,Irfan Fakewala,Fakewala,SC,Sample-SC-A,88,71,Female,Active,,TEST-153301,2019,Not Contacted,No,Verified,With Us
+GOAT000934,Canacona Test,2,934,TSTUQC8241900,Aliston Devsurn,Ganesh Devsurn,Devsurn,OBC,Sample-OBC-A,88/A,71,Male,Active,,TEST-568719,2019,Low,No,Pending Review,With Us
+GOAT000935,Canacona Test,2,935,TSTABZ4502445,Sushmita Devsurn,Sagar Devsurn,Devsurn,General,Sample-Gen-A,88,34,Female,Active,,TEST-011687,2019,Not Contacted,No,Pending Review,Neutral
+GOAT000936,Canacona Test,2,936,TSTXGL8623470,Ganesh Testcar,Milind Testcar,Testcar,OBC,Sample-OBC-A,88,49,Male,Active,,TEST-144424,2017,Not Contacted,No,Verified,With Us
+GOAT000937,Canacona Test,2,937,TSTAJW0543735,Celia Fakewala,Dattaram Fakewala,Fakewala,ST,Sample-ST-A,89,37,Female,Active,,TEST-860631,2019,Neutral,No,Verified,Without Us
+GOAT000938,Canacona Test,2,938,TSTKAP0665507,Loretta Mockford,Nilesh Mockford,Mockford,ST,Sample-ST-B,89,47,Female,Active,,TEST-162360,2017,Not Contacted,No,Verified,With Us
+GOAT000939,Canacona Test,2,939,TSTDXK6300890,Loretta Devsurn,Sameer Devsurn,Devsurn,OBC,Sample-OBC-A,89,36,Female,Active,,TEST-295754,2019,High,No,Pending Review,Neutral
+GOAT000940,Canacona Test,2,940,TSTQQG4669684,Ashwini Testcar,Deepak Testcar,Testcar,General,Sample-Gen-A,89,29,Female,Active,,TEST-006683,2019,Low,No,Pending Review,Neutral
+GOAT000941,Canacona Test,2,941,TSTUWC8147624,Nilesh Fictius,Deepak Fictius,Fictius,General,Sample-Gen-B,90,54,Male,Active,,TEST-417229,2022,High,No,Pending Review,Neutral
+GOAT000942,Canacona Test,2,942,TSTNGQ0097517,Devika Devsurn,Irfan Devsurn,Devsurn,OBC,Sample-OBC-B,90,55,Female,Active,,TEST-367563,Never,Not Contacted,No,Verified,With Us
+GOAT000943,Canacona Test,2,943,TSTSBN4455932,Rohan Fakewala,Ashwin Fakewala,Fakewala,OBC,Sample-OBC-B,90,29,Male,Active,,TEST-016073,2022,Not Contacted,Yes,Verified,With Us
+GOAT000944,Canacona Test,2,944,TSTQYR1335158,Kavita Placename,Clive Placename,Placename,OBC,Sample-OBC-A,90,62,Female,Active,,TEST-801641,2022,Low,No,Unreachable,With Us
+GOAT000945,Canacona Test,2,945,TSTYSZ8044458,Reshma Dummyji,Ashwin Dummyji,Dummyji,General,Sample-Gen-A,91,59,Female,Active,,TEST-012417,Never,Neutral,No,Verified,Neutral
+GOAT000946,Canacona Test,2,946,TSTGCQ9756299,Carmen Mockford,Dattaram Mockford,Mockford,ST,Sample-ST-B,91,53,Female,Active,,TEST-232420,2017,Not Contacted,No,Unreachable,Without Us
+GOAT000947,Canacona Test,2,947,TSTYBJ5477289,Dattaram Trialker,Rajesh Trialker,Trialker,ST,Sample-ST-A,91,28,Male,Active,,TEST-742764,2017,Not Contacted,No,Verified,Without Us
+GOAT000948,Canacona Test,2,948,TSTRUM5612831,Ashwin Fictius,Clive Fictius,Fictius,General,Sample-Gen-B,91,78,Male,Active,,TEST-208918,2017,Neutral,Yes,Pending Review,Neutral
+GOAT000949,Canacona Test,2,949,TSTKJH8091861,Rajesh Sampleton,Sandeep Sampleton,Sampleton,OBC,Sample-OBC-B,92,37,Male,Active,,TEST-062655,Never,Not Contacted,Yes,Unreachable,Neutral
+GOAT000950,Canacona Test,2,950,TSTXHB0268584,Celia Dummyji,Sandeep Dummyji,Dummyji,OBC,Sample-OBC-A,92,70,Female,Active,,TEST-151652,2017,Low,No,Pending Review,Neutral
+GOAT000951,Canacona Test,2,951,TSTDMK0209458,Deepak Synthson,Rohan Synthson,Synthson,General,Sample-Gen-B,92,73,Male,Active,,TEST-519771,Never,Not Contacted,No,Verified,Neutral
+GOAT000952,Canacona Test,2,952,TSTMTA2257401,Kavita Demofam,Sandeep Demofam,Demofam,General,Sample-Gen-A,92,30,Female,Active,,TEST-819188,2017,Neutral,No,Pending Review,Without Us
+GOAT000953,Canacona Test,2,953,TSTFPL9401495,Anjali Demofam,Sandeep Demofam,Demofam,General,Sample-Gen-B,93,65,Female,Active,,TEST-339577,2019,High,No,Verified,With Us
+GOAT000954,Canacona Test,2,954,TSTBSG6346064,Vaishali Mockford,Dattaram Mockford,Mockford,General,Sample-Gen-B,93,60,Female,Active,,TEST-747276,2017,Neutral,Yes,Verified,With Us
+GOAT000955,Canacona Test,2,955,TSTNSF9483524,Prasad Fakewala,Milind Fakewala,Fakewala,OBC,Sample-OBC-B,93,88,Male,Active,,TEST-209082,2017,Low,No,Verified,Without Us
+GOAT000956,Canacona Test,2,956,TSTHKQ6365834,Pooja Testcar,Sandeep Testcar,Testcar,OBC,Sample-OBC-A,93,38,Female,Active,,TEST-064170,Never,Neutral,No,Verified,With Us
+GOAT000957,Canacona Test,2,957,TSTWXD9987657,Yusuf Testcar,Prasad Testcar,Testcar,General,Sample-Gen-C,94/A,31,Male,Active,,TEST-856961,2017,Neutral,Yes,Verified,Without Us
+GOAT000958,Canacona Test,3,958,TSTUDY1762701,Devika Testkar,Deepak Testkar,Testkar,General,Sample-Gen-B,50,39,Female,Active,,TEST-436225,2019,High,No,Pending Review,With Us
+GOAT000959,Canacona Test,3,959,TSTSGV6219213,Deepak Fakewala,Manuel Fakewala,Fakewala,ST,Sample-ST-B,50,25,Male,Active,,TEST-381435,2022,Not Contacted,Yes,Verified,Without Us
+GOAT000960,Canacona Test,3,960,TSTVCC0106202,Reshma Sampleton,Nilesh Sampleton,Sampleton,SC,Sample-SC-A,50,33,Female,Active,,TEST-684412,Never,Neutral,Yes,Verified,With Us
+GOAT000961,Canacona Test,3,961,TSTDSE3582417,Aliston Demofam,Ashwin Demofam,Demofam,OBC,Sample-OBC-A,50,53,Male,Active,,TEST-115680,2017,Neutral,No,Verified,Neutral
+GOAT000962,Canacona Test,3,962,TSTAXF9230425,Nilesh Synthson,Rajesh Synthson,Synthson,ST,Sample-ST-A,51,23,Male,Active,,TEST-238177,Never,Low,No,Verified,Neutral
+GOAT000963,Canacona Test,3,963,TSTWTU3879997,Bindiya Devsurn,Yusuf Devsurn,Devsurn,SC,Sample-SC-A,51/A,42,Female,Active,,TEST-869506,2022,High,No,Verified,With Us
+GOAT000964,Canacona Test,3,964,TSTCSN0049204,Fatima Mockford,Irfan Mockford,Mockford,ST,Sample-ST-A,51,22,Female,Active,,TEST-817240,2019,Neutral,Yes,Verified,Without Us
+GOAT000965,Canacona Test,3,965,TSTWHP6653238,Rohan Placewad,Irfan Placewad,Placewad,General,Sample-Gen-C,51,59,Male,Active,,TEST-237841,2019,Low,Yes,Pending Review,With Us
+GOAT000966,Canacona Test,3,966,TSTFAG2233475,Kavita Placewad,Rohan Placewad,Placewad,ST,Sample-ST-B,52,37,Female,Active,,TEST-543561,2019,Neutral,No,Unreachable,With Us
+GOAT000967,Canacona Test,3,967,TSTUGB4577780,Irfan Sampleton,Xavier Sampleton,Sampleton,SC,Sample-SC-A,52/1,19,Male,Active,,TEST-313351,Never,Low,No,Verified,Neutral
+GOAT000968,Canacona Test,3,968,TSTNGW7824981,Rohan Exampleker,Manuel Exampleker,Exampleker,ST,Sample-ST-A,52/A,22,Male,Active,,TEST-332752,2017,Neutral,No,Verified,Without Us
+GOAT000969,Canacona Test,3,969,TSTVMG1089482,Priya Fictius,Prasad Fictius,Fictius,ST,Sample-ST-B,52/B,51,Female,Deceased,Reported deceased by family,TEST-614125,Never,High,No,Verified,Neutral
+GOAT000970,Canacona Test,3,970,TSTUYF8651744,Aliston Fakewala,Prasad Fakewala,Fakewala,ST,Sample-ST-B,53,24,Male,Active,,TEST-011878,2017,Neutral,Yes,Verified,With Us
+GOAT000971,Canacona Test,3,971,TSTZWD3591979,Farheen Trialker,Milind Trialker,Trialker,General,Sample-Gen-C,53/1,24,Female,Active,,TEST-289746,2017,Neutral,No,Pending Review,Neutral
+GOAT000972,Canacona Test,3,972,TSTNMC9804491,Sushmita Sampleton,Sagar Sampleton,Sampleton,General,Sample-Gen-C,53,49,Female,Active,,TEST-875849,2022,Neutral,No,Verified,Without Us
+GOAT000973,Canacona Test,3,973,TSTFTU7882215,Priya Devsurn,Irfan Devsurn,Devsurn,ST,Sample-ST-A,53,20,Female,Active,,TEST-681768,2022,Low,No,Verified,With Us
+GOAT000974,Canacona Test,3,974,TSTWWZ9655070,Xavier Fakewala,Sandeep Fakewala,Fakewala,General,Sample-Gen-A,54,19,Male,Active,,TEST-005179,Never,Low,No,Verified,With Us
+GOAT000975,Canacona Test,3,975,TSTTUN5637296,Reshma Placename,Nilesh Placename,Placename,ST,Sample-ST-B,54,26,Female,Deceased,Reported deceased by family,TEST-337392,Never,High,No,Verified,Neutral
+GOAT000976,Canacona Test,3,976,TSTUKP5664053,Bindiya Devsurn,Rohan Devsurn,Devsurn,General,Sample-Gen-C,54,46,Female,Active,,TEST-177509,2022,Neutral,No,Verified,Without Us
+GOAT000977,Canacona Test,3,977,TSTLVM7557974,Riya Test Devsurn,Rajesh Devsurn,Devsurn,OBC,Sample-OBC-B,54/A,63,Third Gender,Active,,TEST-670759,2019,Not Contacted,No,Verified,Without Us
+GOAT000978,Canacona Test,3,978,TSTMGW8344360,Xavier Placewad,Aliston Placewad,Placewad,OBC,Sample-OBC-A,55,29,Male,Active,,TEST-589140,2017,Neutral,No,Verified,Without Us
+GOAT000979,Canacona Test,3,979,TSTWKY2199209,Milind Fictius,Xavier Fictius,Fictius,OBC,Sample-OBC-B,55/1,24,Male,Active,,TEST-193922,2022,Not Contacted,No,Unreachable,Without Us
+GOAT000980,Canacona Test,3,980,TSTPZB7883949,Sagar Placewad,Aliston Placewad,Placewad,SC,Sample-SC-A,55,31,Male,Active,,TEST-731727,Never,Neutral,Yes,Verified,Without Us
+GOAT000981,Canacona Test,3,981,TSTFMU6806362,Sagar Demofam,Vikram Demofam,Demofam,OBC,Sample-OBC-B,55,47,Male,Active,,TEST-413512,2019,Neutral,No,Verified,With Us
+GOAT000982,Canacona Test,3,982,TSTLQV6396446,Sagar Sampleton,Manuel Sampleton,Sampleton,General,Sample-Gen-A,56,53,Male,Active,,TEST-168604,2022,Neutral,No,Pending Review,With Us
+GOAT000983,Canacona Test,3,983,TSTZZL5629556,Loretta Fictius,Yusuf Fictius,Fictius,ST,Sample-ST-B,56/2,27,Female,Active,,TEST-402181,2019,Neutral,No,Verified,Without Us
+GOAT000984,Canacona Test,3,984,TSTALX7567449,Ashwin Devsurn,Clive Devsurn,Devsurn,ST,Sample-ST-A,56/B,20,Male,Active,,TEST-977671,Never,Not Contacted,No,Verified,Without Us
+GOAT000985,Canacona Test,3,985,TSTUFS2592669,Farheen Fakewala,Sandeep Fakewala,Fakewala,OBC,Sample-OBC-A,56,50,Female,Active,,TEST-114113,2017,Neutral,Yes,Verified,With Us
+GOAT000986,Canacona Test,3,986,TSTESF7176478,Priya Placewad,Nilesh Placewad,Placewad,OBC,Sample-OBC-B,57/2,60,Female,Active,,TEST-180184,2022,Neutral,Yes,Pending Review,With Us
+GOAT000987,Canacona Test,3,987,TSTWDH9478614,Clive Devsurn,Sagar Devsurn,Devsurn,OBC,Sample-OBC-A,57/A,41,Male,Active,,TEST-547772,2017,Low,No,Verified,Without Us
+GOAT000988,Canacona Test,3,988,TSTPHX7695787,Pooja Devsurn,Ganesh Devsurn,Devsurn,SC,Sample-SC-A,57/2,52,Female,Active,,TEST-034224,2022,Low,No,Unreachable,Without Us
+GOAT000989,Canacona Test,3,989,TSTVJQ4320131,Clive Fakewala,Rohan Fakewala,Fakewala,OBC,Sample-OBC-B,57,36,Male,Active,,TEST-057592,Never,Low,Yes,Pending Review,With Us
+GOAT000990,Canacona Test,3,990,TSTVNB5033630,Loretta Fictius,Irfan Fictius,Fictius,ST,Sample-ST-A,58,28,Female,Active,,TEST-511863,Never,Neutral,Yes,Pending Review,Neutral
